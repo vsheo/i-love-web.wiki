@@ -11,6 +11,7 @@ Waar moet je op letten als je een breakdown schets maakt?
 notie van wat je nog wilt doen of uitzoeken.
 ----------------------------------------------------
 9/4/24
+
 vandaag heb ik een breakdown schets gemaakt
 dat is een schets van de website die ik wil bouwen.
 met daarin elementen die ik zou kunnen gebruiken.
