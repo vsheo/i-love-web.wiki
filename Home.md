@@ -40,6 +40,7 @@ uitzoeken:
 profile picture op de juiste plaats krijgen
 programming skills list aanpassen voor telefoons
 JavaScript flip functie werkend krrijgen
+op telefoon wil ik de flip functie uitzetten
 
 
 
