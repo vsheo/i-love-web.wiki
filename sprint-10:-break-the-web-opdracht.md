@@ -18,10 +18,11 @@ zonder afbeeldingen:
 - slow 4G: 68
 - 3G: 89
 
-de website bestaat heeft veel afbeeldingen.
+de website bestaat heeft veel afbeeldingen, deze afbeeldingen hebben geen alt teksten.
 afbeeldingen op deze website zijn niet belangrijk.
 de informatie die voor de gebruiker belangrijk is is in tekst geschreven.
 de website ziet er wel leeg uit.
+als afbeeldingen uiot zijn dan zou het beter geweest zijn als deze ruimte er niet was, of alt tekst gebruiken zodat de gebruiker ziet dat de afbeeldingen niet ingeladen worden
 
 de websiet is niet heel groot, het is 1 pagina.
 ik denk dat het daarom zo hoog scored op performance.
