@@ -131,6 +131,8 @@ als er een parse error state voorkomt dan gaat het gewoon naar de volgende state
 
 dat betekent dat dit mag
 <a<a<a>dit is een tag</a<a<a>
+dit is een tag maar geen html tag
+de browser zal dit gewoon renderen
 
 zolang de eerste letter een ascii letter is maakt het njiet uit wat erachter staat
 
