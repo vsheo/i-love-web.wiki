@@ -57,6 +57,8 @@ het concept van resiliance was hierin al aanwezig
 dat conecpt had tim burners lee
 the webdeveloper toen al bedacht
 
+oude website die life staat
+https://info.cern.ch/hypertext/WWW/TheProject.html
 
 de websites van toen werken nog steeds op moderne browsers
 waarom werkt dat
@@ -135,6 +137,90 @@ dit is een tag maar geen html tag
 de browser zal dit gewoon renderen
 
 zolang de eerste letter een ascii letter is maakt het njiet uit wat erachter staat
+
+
+<a href="#">
+een figure space tussen a en href zal ervoor zorgen dat het geen tag is
+checvk als dit kklopt
+
+zolang je tag met een notrmale letter begint ookal zijn er emojis erna
+enm stylen met css
+
+
+
+mhtml
+van google dat is te herkennen met een emoji in de html tag
+
+dit is een knop
+<button>
+niet dit
+<my-button></mybutton>
+of dit
+<div class="my-button"></div>
+
+
+
+
+de tree builde
+maakt de dom tree
+de tokenizer geneereed 3 dingen
+de open tag de info en de closing tag
+
+de tree builder maakrt ook nieuwe ontbrekende elementen aan
+dingen die verplicht zijn in jou html
+
+het maakt eerst de htmlhtml element
+daarna de htmlheadelement
+daasrna htmlbodyelement
+en daarna htmlanchorelement
+
+voor de browser maakt het niet uit als jde de html tag erbij zet, zoals hirboven maakt de browser dat zelf aan
+
+
+
+fouten herstellen
+
+de tree builder een html deel tegenkomt dat mniet goed genest is, dan lost hij dat op
+
+
+in xhtml als er een fout is in html dan krijg je een fout meldimng.
+daarom is xhtml er niet meer
+
+verkeerde nest in html:
+<b> 1 <i> 2 </b> 3 </i>
+wat is resultaat?
+de browser maakt een nieuwe i element aan
+dus nu hebben we 2
+het genereed extra elementen om de fout op te vangen.
+
+als je een oude browser door html haalt dan zijn er fouten
+https://info.cern.ch/hypertext/WWW/TheProject.html
+maar de website komt nog steeds op beeld
+
+
+hij wordt een beetje verdirieting als niemand meer een persoonlijke website heft.
+hij haalt aan meeste mensen delen via facebook instagram of twitter
+hij denkt dat webdevelopment te moeilijk is geworden
+de meeste mensen zijn tegenwoordig afhankelijk van platform
+deze mensen bapalen dus wat je ziet en wat acceptabel is
+
+
+bruce lawson
+world wide web, not
+whealty western web
+
+na 20 jaar heeft hij weer zijn eigen website online gezet
+het werkt zelf op een browseerr uit 1997
+
+
+een noscript tag in een noscript tag
+de tweede is geen tag omdat alles tussen de eerste open en de laaste close behoort tot deze tag
+
+je kan geen  noscript stylen
+definitie van noscript is dat het niet gerenderd woerdt het enige html element dat niet doet
+
+script tag in noscript werkt ook niet
+
 
 
 
