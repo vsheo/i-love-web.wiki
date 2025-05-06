@@ -1,3 +1,5 @@
 workshop van vandaag: https://github.com/fdnd-task/user-experience-enhanced-website/blob/main/docs/client-side-scripting-for-ux.md
 
 viewtransition uitleg: https://daverupert.com/2023/05/getting-started-view-transitions/
+
+viewtransitions verfijnen: https://jakearchibald.com/2024/view-transitions-handling-aspect-ratio-changes/
