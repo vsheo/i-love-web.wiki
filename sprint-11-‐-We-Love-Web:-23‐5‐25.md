@@ -66,5 +66,7 @@ een goed design systeem aanleveren was een van zijn grootste problemen die hij t
 
 
 
+hij gebruikt geen ai voor zijn designs, alleen voor het beantwoorden vamn zij emails
 
+hij denk dat ai geen creatifiteit ka n namaken. je ziet alstijd wel iets dat levenloos is
 
