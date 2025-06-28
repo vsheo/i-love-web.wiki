@@ -7,19 +7,26 @@
 - [5: Lerend vermogen](#5-Lerend-vermogen)
 
 
-Gedragscriteria: Beschrijft wat je moet beheersen
+_**Gedragscriteria: Beschrijft wat je moet beheersen**_
+- _**de titels zijn gedrags criteria**_
 
-Indicatoren: Zijn duidelijke voorbeelden die aangeven dat je voldoet aan het gedragscriterium
+_**Indicatoren: Zijn duidelijke voorbeelden die aangeven dat je voldoet aan het gedragscriterium**_
+- **wat onder de titels staat zijn indicatoren**
 
+_**Principes: zijn richtlijnen die beschrijven wat belangrijk is**_
+
+_**standaarden: geven aan hoe je die richtlijnen volgt**_
 
 
 ## 1: Methodisch handelen
 ### 2.1.1 Kiest binnen projecten passende fases van de development-lifecycle
-
+- In deze pull request ben ik meerdere keren door integreren, testen en bouwen gegaan voordat ik mijn branch met main heb gemerged. Elke keer dat ik feedback kreeg, heb ik mijn code aangepast en opnieuw voor feedback gevraagd<br>
+[sprint 11 carrousel issue](https://github.com/vsheo/pleasurable-ui/issues/80)<br>
+[sprint 11 carrousel pull request](https://github.com/vsheo/pleasurable-ui/pull/84)<br>
 
 
 ### 2.1.2 Combineert aangeboden principes en standaarden op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
-
+- 
 
 
 ### 2.1.3 Houdt in beginnende mate rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
