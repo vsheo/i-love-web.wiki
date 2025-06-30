@@ -83,11 +83,16 @@ pull request: [css toegevoed en kleine aanpassingen liquid](https://github.com/v
 ik documenteer in mijn isses bij elke commit wat ik werkend heb gekregen, als het iets moeilijks was, of iets is dat ik niet vaak gebruik of zal gebruiken dan leg ik da ook uit hoe het werkt<br>
 in deze issue heb ik een carrousel gemaakt en ook gedocumenteerd hoe het werkt<br>
 issue: [prototypes - viresh - carrousel](https://github.com/vsheo/pleasurable-ui/issues/80)
+issue: [visual response time](https://github.com/vsheo/user-experience-enhanced-website/issues/13)
 
 
 
 ## 4: Probleemoplossend vermogen
 ### 2.4.1 Analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting.
+Hier zag ik dat het lang zal duren voor de pagina om in te laden. daarom heb ik ervoor gekozen om alle data lokaal op te slaan zodat het daarna sneller kan inladen.
+voordat ik hiermee begon heb ik proberen uit te werken hoe ik dit kan doen. ik heb ook aan Krijn en Justus gevraagd hoe ik dit zou kunnen doen. Nadat ik een plan had ben ik begonnen met coderen.
+issue: [index fetch data](https://github.com/vsheo/proof-of-concept/issues/5)
+
 
 
 ### 2.4.2 Schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen.
@@ -95,18 +100,27 @@ hier heb ik eerst in een schets helemaal uitgewerkt hoe mn carrousel zou moeten 
 issue: [prototypes - viresh - carrousel](https://github.com/vsheo/pleasurable-ui/issues/80)
 
 
-### 2.4.3 Bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases.
 
+### 2.4.3 Bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases.
+Op mn index pagina heb ik de pokemon types die uit de database komen tot een liquid variable gemaakt.
+in CSS heb ik voor elke type een kleur, hiervoor heb ik custom properties gemaakt, waar de naam van de custom property overeen komt met de naam van de type.
+dus in de HTML voeg ik de naam van de type die uit de API komt toe aan de fill in de svg, zodat de kleuren overeen komen met de pokemon
+github readme: [dynamische background colors](https://github.com/vsheo/proof-of-concept?tab=readme-ov-file#dynamische-background-colors)
 
 
 
 
 ## 5: Lerend vermogen
 ### 2.5.1 Volgt aangeboden internationale ontwikkelingen in het vakgebied.
+- om mn telefoon heb ik een RSS reader app waar ik CSS ticks en code pen RSS feed volg
 
 ### 2.5.2 Maakt aangeboden en zelf gevonden materie eigen en gebruikt dit bij leertaken, deelt ervaring binnen de squad.
+- in sprint 9 hadden we een client side fetch script gekregen. In sprint 12 heb ik deze om te werken voor een searchbar
+readme: [client- side fetch - search](https://github.com/vsheo/proof-of-concept?tab=readme-ov-file#client-side-fetch---search)
+
 
 ### 2.5.3 Kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar.
+
 
 
 
