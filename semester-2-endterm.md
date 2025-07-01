@@ -26,6 +26,10 @@ _**standaarden: geven aan hoe je die richtlijnen volgt**_
 - In deze pull request ben ik meerdere keren door integreren, testen en bouwen gegaan voordat ik mijn branch met main heb gemerged. Elke keer dat ik feedback kreeg, heb ik mijn code aangepast en opnieuw voor feedback gevraagd<br>
 [sprint 11 carrousel issue](https://github.com/vsheo/pleasurable-ui/issues/80)<br>
 [sprint 11 carrousel pull request](https://github.com/vsheo/pleasurable-ui/pull/84)<br>
+- [htlm first index](https://github.com/vsheo/proof-of-concept/issues/14) > [one column index](https://github.com/vsheo/proof-of-concept/issues/23) > [fetch data index](https://github.com/vsheo/proof-of-concept/issues/5) > [mobile first to desktop](https://github.com/vsheo/proof-of-concept/issues/2)
+<br>daarna:<br>
+[html first detail](https://github.com/vsheo/proof-of-concept/issues/15) > [one column detail](https://github.com/vsheo/proof-of-concept/issues/24) > [fetch data detail](https://github.com/vsheo/proof-of-concept/issues/34) > [mobile first to desktop](https://github.com/vsheo/proof-of-concept/issues/33)
+
 
 
 ### 2.1.2 Combineert aangeboden principes en standaarden op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
