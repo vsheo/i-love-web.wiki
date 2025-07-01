@@ -125,7 +125,8 @@ readme: [client- side fetch - search](https://github.com/vsheo/proof-of-concept?
 
 ### 2.5.3 Kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar.
 
-
+-  [amber geholpen met herhalende code](https://github.com/ambersr/proof-of-concept/issues/10#event-18024621491)
+- 
 
 
 
