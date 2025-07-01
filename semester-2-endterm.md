@@ -40,7 +40,7 @@ Wat later heb ik in een nieuw issue de search functie werkend gemaakt door de te
 issue: [index search route](https://github.com/vsheo/proof-of-concept/issues/37)<br>
 Tegen het eind van de sprint heb ik een view transition toegevoegd aan de search functie, zodat de pagina niet refreshed en de resultaten met een slide animatie naar boven schuiven wanneer er een search plaatsvindt<br>
 https://github.com/vsheo/proof-of-concept/issues/44
-- 
+- html first > one colum layout/mobile first > mobile first to desktop
 
 
 ### 2.1.3 Houdt in beginnende mate rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
