@@ -8,7 +8,7 @@ deze workshop heeft goede uitleg over DLC met wat er voor elke stap gedaan kan w
 - Hoe zorg ik ervoor dat ik de deeltaken goed bijhoud?
 - Hoe kan ik ervoor zorgen dat ik beter word in Figma?
 
-## Team leervragen
+## Team leervragen (van mij)
 - Hoe zorgen wij ervoor dat code conventies nageleed worden?
 
 
