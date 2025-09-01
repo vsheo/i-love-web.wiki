@@ -10,4 +10,9 @@ deze workshop heeft goede uitleg over DLC met wat er voor elke stap gedaan kan w
 
 ## Team leervragen
 - Hoe zorgen wij ervoor dat code conventies nageleed worden?
-- 
+
+
+## Team canvas
+Team gemaakt met Dylan en Colin
+
+Daarna samen een [team canvas gemaakt](https://www.figma.com/design/VAnJoPJ1NNv5uSKrQIsjCX/Untitled?node-id=0-1&t=P9aAtzVCjG04TP7Y-1)
