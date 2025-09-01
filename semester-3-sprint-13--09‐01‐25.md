@@ -4,9 +4,9 @@ deze workshop heeft goede uitleg over DLC met wat er voor elke stap gedaan kan w
 
 
 ## leer vragen sprint 13
-- Hoe kan ik svelte kit onder de knie krijgen?
-- Hoe zorg ik ervoor dat ik Js funfdamentals deeltaak goed bijhoud?
-- Hoe kan ik ervoor zorgen dat ik beter wordt met Figma?
+- Hoe leer ik SvelteKit het snelst en het beste?
+- Hoe zorg ik ervoor dat ik de deeltaken goed bijhoud?
+- Hoe kan ik ervoor zorgen dat ik beter word in Figma?
 
 ## Team leervragen
 - Hoe zorgen wij ervoor dat code conventies nageleed worden?
