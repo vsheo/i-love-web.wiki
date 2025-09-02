@@ -16,3 +16,47 @@ deze workshop heeft goede uitleg over DLC met wat er voor elke stap gedaan kan w
 Team gemaakt met Dylan en Colin
 
 Daarna samen een [team canvas gemaakt](https://www.figma.com/design/VAnJoPJ1NNv5uSKrQIsjCX/Untitled?node-id=0-1&t=P9aAtzVCjG04TP7Y-1)
+
+
+## wat is content inventory?
+[content inventory article](https://www.nngroup.com/articles/content-audits/)
+nadenken over wat je allemaal op de website wilt hebben voordat je designs maakt
+- images en format daarvan
+- CMS tools (directus)
+
+### Inventory attributes to have in your spreadsheet include, but aren’t limited to:
+
+- Name or title of the piece of content (not the page title, the actual name or title); if it doesn’t have one, give it a clear name or - summarize what it is
+- URL or link to where it lives
+- Author, owner, or source (who wrote or created it, who owns it, is it user-generated, fed in from somewhere else, etc.)
+- Subject matter or topic it relates to
+- Format (article, video, image, web part or component, webpage type, PDF)
+- Creation or last-modified date
+- Metadata (page title, meta description, alt text, etc.)
+- Where raw files reside, internally
+
+### The set of evaluation criteria for the auditing process is usually twofold. It includes, but isn’t limited to:
+
+Industry best practices for web writing and other content formats
+- [Plain language](https://www.nngroup.com/articles/web-writing-use-search-keywords/)
+- [Clear headings](https://www.nngroup.com/articles/headings-pickup-lines/), subheadings, and [link text](https://www.nngroup.com/articles/writing-links/)
+- [Chunking](https://www.nngroup.com/articles/chunking/) and white space
+- Bolding of main ideas and concepts
+- Bullets and numbered lists
+- [Proper contrast](https://www.nngroup.com/articles/low-contrast/) between background and text
+- No text embedded in an image
+- No video that automatically plays
+
+An organization’s own set of content standards, user needs, goals, and performance metrics; for example
+- User needs
+- Content standards
+- Goals and performance metrics
+
+[meer info hierover](https://www.nngroup.com/articles/content-audits/#:~:text=The%20set%20of%20evaluation%20criteria%20for%20the%20auditing%20process%20is%20usually%20twofold.%20It%20includes%2C%20but%20isn%E2%80%99t%20limited%20to%3A)
+
+
+
+## huiswerk
+- sveltekit interactive tutorial
+- getting started & core concepts van de sveltekit documentatie(bij build en deploy gebruik netlify)
+- pro tip doe dit in de visitekaart repo
