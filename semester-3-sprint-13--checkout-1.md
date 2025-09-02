@@ -62,3 +62,6 @@ An organization’s own set of content standards, user needs, goals, and perform
 - sveltekit interactive tutorial
 - getting started & core concepts van de sveltekit documentatie(bij build en deploy gebruik netlify)
 - pro tip doe dit in de visitekaart repo
+
+
+## [voorgestelde aanpak](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/sprint-planning.md#voorgestelde-aanpak-squadpage)
