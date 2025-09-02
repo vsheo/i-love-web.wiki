@@ -23,10 +23,10 @@ Daarna samen een [team canvas gemaakt](https://www.figma.com/design/VAnJoPJ1NNv5
 
 
 ## wat is content inventory?
-[content inventory article](https://www.nngroup.com/articles/content-audits/)
-nadenken over wat je allemaal op de website wilt hebben voordat je designs maakt
-- images en format daarvan
-- CMS tools (directus)
+[Content Inventory and Auditing 101](https://www.nngroup.com/articles/content-audits/)
+
+- Een content inventory: is een overzicht van alle digitale content die je hebt, vastgelegd op pagina of assets, inclusief kenmerken van elk onderdeel.
+- Een content audit: beoordeelt en evalueert de kwaliteit van de content in die inventory. Daarbij wordt gekeken welke content moet worden bijgewerkt, welke content behouden we, en welke stukken verwijderd kunnen worden.
 
 ### Inventory attributes to have in your spreadsheet include, but aren’t limited to:
 
