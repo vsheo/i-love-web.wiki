@@ -1,4 +1,4 @@
-# 09‐01‐25
+# 01‐09‐25
 
 [workshop sprint planning](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/sprint-planning.md)
 deze workshop heeft goede uitleg over DLC met wat er voor elke stap gedaan kan worden
