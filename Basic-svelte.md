@@ -4,7 +4,7 @@
 
 ### [svelte - Props & logic](https://github.com/vsheo/i-love-web/wiki/svelte-%E2%80%90-Props-&-logic)
 
-### svelte - Events
+### [svelte - Events](https://github.com/vsheo/i-love-web/wiki/svelte-%E2%80%90-Events)
 
 ### svelte - Bindings
 
