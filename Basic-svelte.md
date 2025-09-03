@@ -15,3 +15,5 @@
 ### svelte - Actions
 
 ### svelte - Transitions
+
+## [sveltekit - build & deploy](https://github.com/vsheo/i-love-web/wiki/sveltekit-%E2%80%90-build-&-deploy)
