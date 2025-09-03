@@ -6,7 +6,7 @@
 
 ### [svelte - Events](https://github.com/vsheo/i-love-web/wiki/svelte-%E2%80%90-Events)
 
-### svelte - Bindings
+### [svelte - Bindings](https://github.com/vsheo/i-love-web/wiki/svelte-%E2%80%90-Bindings)
 
 ### svelte - Classes & Styles
 
