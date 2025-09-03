@@ -1,5 +1,6 @@
 [build & deploy uitleg](https://svelte.dev/docs/kit/building-your-app)
 
+hieruit alleen `building your app`, `addapters` en `netlify gevolgd`
 
 
 ## commands in volgorde
