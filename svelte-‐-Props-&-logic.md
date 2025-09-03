@@ -11,6 +11,7 @@ file 1:
 
 <p>The answer is {answer}</p>
 ```
+
 file 2:
 ```svelte
 <script>
@@ -23,7 +24,7 @@ file 2:
 
 ## [logic](https://svelte.dev/tutorial/svelte/if-blocks)
 In svelte kan je ook if/else statement en loops maken
-````svelte
+```svelte
 {#if count > 10}
 	<p>{count} is greater than 10</p>
 {/if}
@@ -39,7 +40,7 @@ In svelte kan je ook if/else statement en loops maken
 {/if}
 ```
 
-## else if
+## [else if](https://svelte.dev/tutorial/svelte/else-if-blocks)
 ```svelte
 {#if count > 10}
 	<p>{count} is greater than 10</p>
@@ -50,3 +51,21 @@ In svelte kan je ook if/else statement en loops maken
 {/if}
 ```
 
+## [each blocks](https://svelte.dev/tutorial/svelte/each-blocks)
+Each blocks in svelte zijn loop, die gebruikt worden om over iet te itereren
+
+```svelte
+<div>
+	{#each colors as color, i}
+		<button
+			style="background: {color}"
+			aria-label={color}
+			aria-current={selected === color}
+			onclick={() => selected = color}
+		>{i + 1}</button>
+	{/each}
+</div>
+```
+
+## [keyed each blocks](https://svelte.dev/tutorial/svelte/keyed-each-blocks)
+ik kan deze niet uitleggen,... gebruik link
