@@ -22,3 +22,28 @@ of
 
 
 ## svelte code along v Dorien
+- `npx sv create live-rendering`
+door de interface gaan en kiezen wat je nodig hebt
+
+- `cd live-rendering`
+
+### data uit directus ophalen
+
+in route map maakt je je routes map, maakt een nieuwe pagina aan op je site
+
+om data op te halen moeten we een server bestant aan maken:
+- `+page.server.js`
+- en daarna met `$props()` data naar je page file te brengen
+
+map maken die naar details pagina gaat
+- `[id]`
+omdat het gaat naar de detail pagina van die persoon met deze id, dit is een eigen code conventie
+
+
+
+
+
+
+
+
+
