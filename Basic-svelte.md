@@ -2,7 +2,7 @@
 
 ### [svelte - Reactivity](https://github.com/vsheo/i-love-web/wiki/Basic-svelte-%E2%80%90-Reactivity)
 
-### svelte - Props
+### [svelte - Props](https://github.com/vsheo/i-love-web/wiki/svelte-%E2%80%90-Props)
 
 ### svelte - Logic
 
