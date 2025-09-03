@@ -69,3 +69,13 @@ Each blocks in svelte zijn loop, die gebruikt worden om over iet te itereren
 
 ## [keyed each blocks](https://svelte.dev/tutorial/svelte/keyed-each-blocks)
 ik kan deze niet uitleggen,... gebruik link
+
+
+## [await](https://svelte.dev/tutorial/svelte/await-blocks)
+await wordt in svelte ook gebruik als je op asynchronous data moet wachten.
+zie voorbeeld in link
+
+
+
+
+
