@@ -13,3 +13,18 @@ als de naam van de value hetzelfde is al de naam van de protery dan kan je het s
 </div>
 ```
 
+## [inline handlers](https://svelte.dev/tutorial/svelte/inline-handlers)
+je kan ook de functie in line schrijven ipv in een Script tag
+
+
+## [Capturing](https://svelte.dev/tutorial/svelte/capturing)
+ik begrijp niks van dit
+
+## [Component events](https://svelte.dev/tutorial/svelte/component-events)
+event handlers kan je door sturen net als $props
+
+event handler is iets dat uitgevoerd wordt in response van een event. bijvoorbleed onclick, en dan gebeurt er iets.
+
+
+## [Spreading events](https://svelte.dev/tutorial/svelte/spreading-events)
+
