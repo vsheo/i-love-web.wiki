@@ -17,7 +17,9 @@ Hoe bereid je een degelijke feedbacksessie voor?
 - 
 
 Hoe geef je jouw feedback?
-- 
+- ik probeer zo objectief als mogelijk te reageren. ik geef tips als iets beter gechreven kan worden, bijvoorbeeld om duplicate code te voorkomen.
+en ik link naar hulpbronnen als dat nodig is.
 
 Hoe verwerk je ontvangen feedback?
-- 
+- ik probeer eerst te begrijpen als wat de feedback is, en stel vragen als ik iets niet zeker weet of niet zo goed begrijp.
+daarna ga ik de feedback verwerken. in de issue bedank ik de persoon voor de feedback en meld ik ook als het feedback verwerkt is.
