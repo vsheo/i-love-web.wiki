@@ -7,3 +7,6 @@ toen dat af was heb ik gelijk HTML first van de details pagina geschreven en een
 Nadat die goed gekeurd was, heb ik de one column layout voor de details pagina gemaakt.
 Dylan heeft daarna de details pagina responsive gemaakt.
 
+- [styleguide](https://github.com/DivaniNL/your-tribe-for-life-squad-page/issues/13)
+- [details html first](https://github.com/DivaniNL/your-tribe-for-life-squad-page/issues/21)
+- [details one column layout](https://github.com/DivaniNL/your-tribe-for-life-squad-page/issues/27)
