@@ -3,3 +3,8 @@
 - [feedback geven web blog](https://uxplanet.org/design-critique-framework-bab9692ac996)
 
 ## 
+- [code & design review voorbereiding](https://github.com/DivaniNL/your-tribe-for-life-squad-page/issues/35)
+
+issues die ik met mn team geschreven hebben:
+- [Saif zn team](https://github.com/Lutrian1/your-tribe-for-life-squad-page/issues/27)
+- [Kim haar team](https://github.com/irisvw/your-tribe-for-life-squad-page/issues/25)
