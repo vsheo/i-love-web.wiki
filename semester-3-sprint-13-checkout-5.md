@@ -14,7 +14,13 @@ issues die ik met mn team geschreven hebben:
 Zet de antwoorden in je learning journal.
 
 Hoe bereid je een degelijke feedbacksessie voor?
-- 
+- in de workshop heb ik deze vragen meegekregen:
+    - `Wie is de doelgroep voor dit product?`
+    - `Welk gebruikersprobleem lost dit product voor hen op?`
+    - `Wat is de kernwaarde voor gebruikers?`
+
+deze vragen laat je goed nadenken voor wie de website bedoeld is en wat je als gebruiker op de website zou willen zien/doen.
+deze vragen zal ik meenemen naar de volgende code en design review
 
 Hoe geef je jouw feedback?
 - ik probeer zo objectief als mogelijk te reageren. ik geef tips als iets beter gechreven kan worden, bijvoorbeeld om duplicate code te voorkomen.
