@@ -8,3 +8,16 @@
 issues die ik met mn team geschreven hebben:
 - [Saif zn team](https://github.com/Lutrian1/your-tribe-for-life-squad-page/issues/27)
 - [Kim haar team](https://github.com/irisvw/your-tribe-for-life-squad-page/issues/25)
+
+
+## Leervragen
+Zet de antwoorden in je learning journal.
+
+Hoe bereid je een degelijke feedbacksessie voor?
+- 
+
+Hoe geef je jouw feedback?
+- 
+
+Hoe verwerk je ontvangen feedback?
+- 
