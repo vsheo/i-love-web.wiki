@@ -1,0 +1,6 @@
+08/09/2025
+
+workshop [creative coding](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/creative-coding.md)
+
+
+
