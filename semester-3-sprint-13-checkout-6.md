@@ -4,3 +4,9 @@ workshop [creative coding](https://github.com/fdnd-task/your-tribe-for-life-squa
 
 [creative coding github repo](https://github.com/vsheo/creative-coding-sprint-13)
 
+
+
+welke bronnen heb je gebruikt en op welke manier heb je die verwerkt?
+
+bewijsast toevoegen
+S13: Creative coding & inspiratie
