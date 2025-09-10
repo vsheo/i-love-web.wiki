@@ -11,3 +11,10 @@ Zet de antwoorden in je learning journal.
     - 
 - Wat neem je mee uit deze workshop voor de volgende sprint?
     - 
+
+
+## DLO
+hoe heb je mbv prioriteren en planning poker een plan gemaakt voor het werkt van je project?
+
+link naar het projectboard(zorg dat het publiek beschikbaar is)
+noem het: `S13: User stories in het project board`
