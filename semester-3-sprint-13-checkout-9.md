@@ -4,6 +4,7 @@ workshop: [componenten](https://github.com/fdnd-task/your-tribe-for-life-squad-p
 
 
 ## [news fndnd](https://news.fdnd.nl/)
+- [github repo](https://github.com/fdnd/news.fdnd.nl)
 dit is als de general kanaal in discord, waar er interesante links gepost worden.
 maar deze kan je ook gebruiken nadat je bent afgestudeerd.
 teams kicked je uit de discord als je gen studenmt meer bent
