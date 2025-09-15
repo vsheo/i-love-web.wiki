@@ -19,3 +19,14 @@ in news fdnd zijn voorbeelden hiervan:
 
 - lezen over `graphQl` fetchen naar directus
 
+
+## leervragen
+- Wat zijn sveltekit layouts en hoe kan je die toepassen in een web project?
+- Wat zijn componenten en hoe kan je die toepassen in een web project?
+- Kies een van de principes: file-based routing, load functions, runes (reactivity hack) of forms en actions. Leg uit hoe je het gekozen principe kunt toepassen in een web project.
+
+
+## portflow
+`S13: Layout & Components`
+tenminste 1 link naar door jou gemaakte layout file
+en 1 link naar component
