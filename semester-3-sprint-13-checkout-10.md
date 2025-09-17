@@ -44,3 +44,6 @@ Wat moet er in de oplevering zitten?
 - User test
 - Responsive + Device test
 - Html validator
+
+
+## [fdnd agency code conventies](https://docs.fdnd.nl/conventies.html)
