@@ -2,3 +2,45 @@
 
 [workshop over wrap up](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/wrapup.md)
 
+## oplevering checklist
+### 1. Oplevering
+
+We gaan samen aan de slag met het maken van een oplever todo lijst, deze kun je dan verwerken in de `CONTRIBUTING.md`. 
+
+#### Oplever todo's:
+
+Wat moet er in de oplevering zitten?
+
+- [`README.md`](#readme)
+- [Alles moet getest zijn](#testen)
+- [Projectboard](#projectboard)
+- Live staan + live link
+- Geen open pull requests
+
+##### Projectboard
+- Moscow is toegepast
+- Issues in juiste fase
+- Issues sluiten
+- Backlog met issues die niet opgepakt worden
+
+##### Refactor
+- Structuur van je mappen
+- Netjes uitlijnen van code
+- Ongebruikte code is verwijderd
+- Ongebruikte files zijn verwijderd
+- Comments in code
+- Comments met bronnen
+- Conventies uit `CONTRIBUTING.md` zijn gehandhaafd
+
+##### README
+- Informatie voor installatie
+- Omschrijving van het project
+- Ontwerpkeuzes uitleggen
+- Functionaliteiten uitleg
+
+##### Testen
+- Performance
+- A11y, tab, kleur, screenreader
+- User test
+- Responsive + Device test
+- Html validator
