@@ -49,3 +49,9 @@ Wat moet er in de oplevering zitten?
 ## [fdnd agency code conventies](https://docs.fdnd.nl/conventies.html)
 
 - [post CSS](https://rodneylab.com/sveltekit-postcss-tutorial/#video-camera-sveltekit-postcss-tutorial-video) om nested css terug te zetten naar platte css 
+
+
+## leervragen
+- Hoe verschilde jouw conventies met die van de FDND Agency?
+- Welke conventies zou je willen toevoegen aan die van de FDND Agency? Schiet ook een issue in s.v.p.
+- Wat waren de belangrijkste punten uit de kampvuursessie?
