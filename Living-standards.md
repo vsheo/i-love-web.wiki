@@ -22,6 +22,15 @@ Beschikbare vormen:
 - notch – een vierkant stukje eruit
 - squircle (hier zie ik niet echt vershil met de default)
 
+Je kunt ook de `border-radius` aanpassen om de vorm van de corner-shape te veranderen.
+bijvoorbeeld met:
+- border-top-left-radius: 50px;
+- border-top-right-radius: 48px 50%;
+- border-bottom-left-radius: 16px;
+- border-bottom-right-radius: 80px;
+- border-radius: 16px 48px 48px 16px;
+- border-radius: 25% 10%;
+
 
 ## Interactie & animatie
 ### Pseudo-elementen
