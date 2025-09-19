@@ -8,7 +8,7 @@ is een CSS-property die samenwerkt met border-radius. Zonder border-radius heeft
 Net als bij border-radius kun je per hoek een andere waarde instellen:
 `corner-shape: notch round notch round;`
 
-De volgorde is (met de klok mee):
+De volgorde is (van links naar rechts):
 - top-left
 - top-right
 - bottom-right
