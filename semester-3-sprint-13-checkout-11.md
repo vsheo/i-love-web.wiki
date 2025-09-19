@@ -1,5 +1,8 @@
 # 19/09/2025
 
+## https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/retrospect.md
+gaat over hoe we bewijslast in dit semester gaan mappen aan criteria
+
 ## portflow mapping
 Team canvas
 Samenwerken  3
