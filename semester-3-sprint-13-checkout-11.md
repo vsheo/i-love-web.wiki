@@ -1,2 +1,37 @@
 # 19/09/2025
 
+## portflow mapping
+Team canvas
+Samenwerken  3
+
+Kampvuur sessie
+Samenwerking 1
+
+Projectboard
+Methodisch handelen 1
+
+REST verbinding naar de directus API
+Probleemoplossend vermogen 3 ->alles van s1 s2 en s3 die samen komen, daarvoor is deze, html, css, responsive, en progressive enhanced, als alles in 1 stukje voorkomt
+Methodisch handelen 2
+
+
+Code en design review
+Communiceren 1
+Methodish handelen 3: uitvoerige test met mensen
+Samenwerken 2
+
+
+Creative coding
+Lerend vermogen 2
+
+S13: user stories & projectboard 
+Methodisch handelen 1
+Probleemoplossend vermogen 1
+
+Layout en component
+Probleemoplossend vermogen 3
+
+
+## leervragen
+Wat neem je mee uit deze sprint dat je direct wilt toepassen in de volgende?
+Wat neem je mee uit de expertgroepen presentaties?
