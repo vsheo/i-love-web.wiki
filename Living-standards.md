@@ -39,7 +39,7 @@ Met `::before` en `::after` kan je extra lagen toevoegen aan hetzelfde element. 
 <img width="452" height="344" alt="image" src="https://github.com/user-attachments/assets/251d3374-5528-4d6b-a9db-23720eeba491" />
 
 ## Border
-Als een element een border heeft, volgt de border automatisch de vorm die door corner-shape genaakt is.
+Als een element een border heeft, volgt de border automatisch de vorm die door corner-shape gemaakt is.
 
 <img width="385" height="156" alt="image" src="https://github.com/user-attachments/assets/021f13a2-5ce8-4bc2-85fa-c13c527652ea" />
 <img width="409" height="287" alt="image" src="https://github.com/user-attachments/assets/72a4cff1-b4fb-4cfe-bc9a-72881d5d2201" />
