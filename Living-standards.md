@@ -34,26 +34,26 @@ bijvoorbeeld met:
 
 ## Interactie & animatie
 ### Pseudo-elementen
-Met `::before` en `::after` kan je extra lagen toevoegen aan hetzelfde element. Die pseudo-elementen kunnen hun eigen corner-shape krijgen, zodat je verschillende combinaties en creatieve vormen kunt maken.
+Met `::before` en `::after` kan je extra lagen toevoegen aan hetzelfde element. Die pseudo-elementen kunnen hun eigen corner-shape krijgen, zodat je verschillende combinaties en creatieve vormen kan maken.
 
 <img width="452" height="344" alt="image" src="https://github.com/user-attachments/assets/251d3374-5528-4d6b-a9db-23720eeba491" />
 
 ## Border
-Als een element een border heeft, volgt de border automatisch de vorm die door corner-shape.
+Als een element een border heeft, volgt de border automatisch de vorm die door corner-shape genaakt is.
 
 <img width="385" height="156" alt="image" src="https://github.com/user-attachments/assets/021f13a2-5ce8-4bc2-85fa-c13c527652ea" />
 <img width="409" height="287" alt="image" src="https://github.com/user-attachments/assets/72a4cff1-b4fb-4cfe-bc9a-72881d5d2201" />
 
 
-### Je kan in een `:hover` en `:active` state de corners een andere corner-shape geven.
-Op deze overgang kanje een transition toevoegen.
+### Je kan in een `:hover` of `:active` state de corners een andere corner vorm geven.
+Op deze overgang kan je ook een transitions toevoegen.
 
 [2025-09-19 18-56-07.webm](https://github.com/user-attachments/assets/51411d7f-4151-483f-a30f-50621037dec3)
 
 [2025-09-19 19-09-13.webm](https://github.com/user-attachments/assets/970e65b0-40ee-463d-bbf9-5483d6358795)
 
 
-### Ook met @keyframes kun je de corner-shape animeren.
+### Met @keyframes kan je de corner-shape animeren.
 [2025-09-19 18-58-30.webm](https://github.com/user-attachments/assets/44331e22-e7d3-4a84-9954-d065028d07a7)
 
 ## breadcrumb menu
@@ -70,9 +70,9 @@ In elk li kan je een link plaatsen. De corner-shape met bevel vormt dan een pijl
 Na ongeveer een uurtje te experimenteren merk ik dat corner-shape heel eenvoudig te leren is. Het is een super handig om elementen meer karakter te geven, en ik ga het zeker vaker gebruiken.
 
 Voor nu zie ik deze toepassingen:
-- Buttons een andere vorm geven, ipv mijn de standaard border-radius om de randen wat ronder te maken
-- Aandacht trekken naar buttons door een keyframe animatie toe te passen die corner-shape laat veranderen.
- - mischien ook een loading state op de button plaatsen, nadat het geklikt wordt
+- Buttons een andere vorm geven, ipv mijn standaard border-radius om de randen wat ronder te maken
+- Aandacht trekken naar buttons mbv een keyframe animaties
+ - misschien ook een loading state op de button plaatsen, nadat het geklikt wordt
 - een active effect die de vorm van de button veranderd als de gebruiker erop klikt
 - Breadcrumbs-menu’s mooier te maken.
 
