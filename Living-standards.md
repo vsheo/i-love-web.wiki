@@ -45,7 +45,7 @@ Als een element een border heeft, volgt de border automatisch de vorm die door c
 <img width="409" height="287" alt="image" src="https://github.com/user-attachments/assets/72a4cff1-b4fb-4cfe-bc9a-72881d5d2201" />
 
 
-### Je kan in een `:hover` of `:active` state de corners een andere corner vorm geven.
+### Je kan met `:hover` of `:active` states de corners een andere vorm geven.
 Op deze overgang kan je ook een transitions toevoegen.
 
 [2025-09-19 18-56-07.webm](https://github.com/user-attachments/assets/51411d7f-4151-483f-a30f-50621037dec3)
