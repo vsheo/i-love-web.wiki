@@ -11,3 +11,6 @@ Vraag klas- of oud teamgenoten om hulp als je er niet uitkomt.
 Protip: Denk aan de gedragscriteria én aan technische uitdaging.
 - hoe zorg ik ervoor dat 
 
+
+## auto branches
+[deze link](https://github.com/fdnd-agency/.github/issues/10) heeft uitleg voor het vanzelf maken van een branch als een issue gemaakt wordt
