@@ -39,4 +39,3 @@ Probleemoplossend vermogen 3
 - Wat neem je mee uit deze sprint dat je direct wilt toepassen in de volgende?
   - betere tijd verdeling maken, deze sprint is het gelukt om aan 2 opdrachten te werken(visitekaartje en squadpage). volgende sprint wil ik ook meer tijd maken voor een derde opdracht(JavaScript)
 - Wat neem je mee uit de expertgroepen presentaties?
-- tijdens het designen hebben we rekening gehouden met de tijd die we hadden voor de squadpage en visitekaartje. daarom hebben we 
