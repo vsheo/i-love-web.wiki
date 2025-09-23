@@ -53,5 +53,9 @@ Wat moet er in de oplevering zitten?
 
 ## leervragen
 - Hoe verschilde jouw conventies met die van de FDND Agency?
+  - namen volledig uitschrijven nipv afkortingen
+  - de git workflow(werken met een dev branch)
 - Welke conventies zou je willen toevoegen aan die van de FDND Agency? Schiet ook een issue in s.v.p.
+  - op dit moment niks, maar als ik iets bedenkt dat anders kan, dan maak ik wel een issue aan.
 - Wat waren de belangrijkste punten uit de kampvuursessie?
+  - terug kijken naar hoe de samenwerking ging, en feedback meenemen/toepassen in het volgend project 
