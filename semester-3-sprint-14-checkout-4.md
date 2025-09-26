@@ -16,6 +16,8 @@ feedback op design
 - https://github.com/KeBiemen/the-client-website/issues/1#issuecomment-3337633262
 - https://github.com/Chewsy/the-client-website/issues/1#issuecomment-3337706795
 - https://github.com/Mete2004/the-client-website/issues/3#issuecomment-3337769744
+- https://github.com/meemo99/the-client-website/issues/3
+- https://github.com/Mete2004/the-client-website/issues/4
 
 
 
