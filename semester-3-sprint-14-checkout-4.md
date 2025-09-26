@@ -4,6 +4,20 @@
 eerste dag als mentor voor FDND eerste jaars
 [hun workshop](https://github.com/fdnd-task/the-client-website/blob/main/docs/code-design-review-prototype-en-html.md)
 
+feedback gegeven samen met 1ste jaars:
+- https://github.com/Kurollos/the-client-website/issues/5
+- https://github.com/MathijsN/the-client-website/issues/4
+- https://github.com/Svenvandijk22/the-client-website/issues/7
+- https://github.com/MaartentePoele/the-client-website/issues/9#event-19939093902
+
+studenten aan mijn tafel hadden nog geen HTML geschreven
+feedback op design
+- https://github.com/KeBiemen/the-client-website/issues/1#issuecomment-3337633262
+- https://github.com/Chewsy/the-client-website/issues/1#issuecomment-3337706795
+
+- verder heb ik de studenten aan geholpen met HTML vragen (aangewezen dat div niet nodig is)
+- en laten zien hoe je uitfigma images en svgs kan halen
+
 
 
 ## mijn les
