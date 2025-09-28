@@ -30,3 +30,4 @@ uitgelegd wat je nodig hebt in HTML voor een hamburger menu
 ## mijn les
 [workshop Content modelling](https://github.com/fdnd-task/lose-your-head-the-client-case/blob/main/docs/code-design-review-week-1.md)
 feedback geven en ontvangen op de setup van de project
+
