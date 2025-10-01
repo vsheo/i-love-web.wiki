@@ -7,4 +7,6 @@ goede voorbeelden van hoe je dat doet plus light en dark mode.
 
 [in code pen v1](https://codepen.io/vrsh/pen/dPGXLdK)
 
-in code pen v2
+[in code pen v2](https://codepen.io/vrsh/pen/RNrRmJW?editors=0100)
+
+## [worhshop van vandaag](https://github.com/fdnd-task/lose-your-head-the-client-case/blob/main/docs/projectinrichting.md)
