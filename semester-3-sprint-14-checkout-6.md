@@ -107,13 +107,20 @@ blijf overal waar je betrokken wordt je technische expertise feedback te geven a
 
 
 
-
-
-
-
-
-
-
-
 ## mijn les
 workshop [Design Critique](https://github.com/fdnd-task/lose-your-head-the-client-case/blob/main/docs/code-design-review-week-2.md)
+
+## portflow
+voeg een portflow item toe en doe een reflectie maximaal 1 a4
+
+welke nieuwe inzichten over het onderbouwen van je ontwerpkeuzes heb je opgedaan tijdens de presentatie
+
+vrij tekstveld met een foto dat je presenteert
+
+S14: Design Critique
+
+## leervragen
+Zet de antwoorden in je learning journal.
+
+Wat betekenen de Good Design principes 4, 8 en 10 in je eigen woorden?
+Hoe hebben ze geholpen je ontwerp beter te maken?
