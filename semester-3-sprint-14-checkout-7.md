@@ -20,6 +20,6 @@ tijdens de workshop heb ik error handler van sveltekit uitgezocht en een [gist g
 
 
 ## portflow
-levernd vermogen en delen van kennis
+lerend vermogen en delen van kennis
 S14: sveltekit principe gist
 
