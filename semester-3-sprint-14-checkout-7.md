@@ -13,4 +13,7 @@ tijdens de workshop heb ik error handler van sveltekit uitgezocht en een [gist g
   - door eerst `best practices in svelte` op te zoeken
   - daarna per "practice" meer informatie opzoeken
 - Welke SvelteKit principes en best-practices heb je geleerd te gebruiken?
-  - 
+  - splitting code: maak componenten van code die je vaker gaat gebruiken
+  - +error.svelte: svelte heeft een ingeboude error handler om een error pagina te maken
+  - bind: om variables te sturen naar een parrent file/folder
+  - props: om data door te sturen naar componenten
