@@ -17,3 +17,9 @@ tijdens de workshop heb ik error handler van sveltekit uitgezocht en een [gist g
   - +error.svelte: svelte heeft een ingeboude error handler om een error pagina te maken
   - bind: om variables te sturen naar een parrent file/folder
   - props: om data door te sturen naar componenten
+
+
+## portflow
+levernd vermogen en delen van kennis
+S14: sveltekit principe gist
+
