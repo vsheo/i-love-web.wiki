@@ -21,5 +21,6 @@ tijdens de workshop heb ik error handler van sveltekit uitgezocht en een [gist g
 
 ## portflow
 lerend vermogen en delen van kennis
+
 S14: sveltekit principe gist
 
