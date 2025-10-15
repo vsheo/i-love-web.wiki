@@ -27,4 +27,4 @@ verbeter puntjes: eerder vragen als de eerstejaars vast zitten
   - en nette CSS schrijven en slim gebruik maken van custom properties en classes
 
 
-## mijn workshop
+## [project inrichting workshop](https://github.com/fdnd-task/choices-choices-the-tech-stack/blob/main/docs/projectinrichting.md) 
