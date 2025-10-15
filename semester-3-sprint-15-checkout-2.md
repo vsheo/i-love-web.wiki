@@ -27,4 +27,13 @@ verbeter puntjes: eerder vragen als de eerstejaars vast zitten
   - en nette CSS schrijven en slim gebruik maken van custom properties en classes
 
 
-## [project inrichting workshop](https://github.com/fdnd-task/choices-choices-the-tech-stack/blob/main/docs/projectinrichting.md) 
+## [project inrichting workshop](https://github.com/fdnd-task/choices-choices-the-tech-stack/blob/main/docs/projectinrichting.md)
+
+### definition of Ready
+- De Definition of Ready is de verzameling afspraken die het Scrum Team maakt om te bepalen welke items klaar zijn om door de Developers te worden verwerkt
+- Door goede afspraken te maken over de kwaliteit van de [User Stories,](https://agilescrumgroup.nl/wat-is-een-user-story/) kunnen de Developers deze User Stories sneller oppakken en sneller opleveren
+
+### definition of Done
+- Definition of Done is een checklist die aangeeft wanneer een product of onderdeel daarvan af is. Het voorkomt discussies over wat “af” betekent en zorgt voor duidelijkheid binnen het Scrum Team
+- De checklist helpt de kwaliteit te bewaken en maakt afspraken over wat minimaal nodig is om werk opgeleverd te noemen.
+
