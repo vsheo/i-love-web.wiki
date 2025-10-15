@@ -24,3 +24,10 @@ lerend vermogen en delen van kennis
 
 S14: sveltekit principe gist
 
+
+## leervragen van de dag erna
+ik was er niet bij omdat mn verstands kiezen
+
+Beschrijf hoe het format heeft geholpen bij je retrospective?
+Benoem de inzichten die je hebt en die je voortaan anders wilt aanpakken
+Wat heb je geleerd van je living standards?
