@@ -5,13 +5,13 @@
 ### retromat #121
 
 The Good
-- Ik vind het leuk om dingen uit te leggen en advies te geven over wat ik weet
+  - Ik vind het leuk om dingen uit te leggen en advies te geven over wat ik weet
 
 The Bad
-- Ik vraag niet vaak genoeg of de studenten ergens vastlopen of hulp nodig hebben. Of ik wacht te lang voordat ik iets vraag, meestal blijkt dat ze wel hulp nodig hebben als ik het doe
+  - Ik vraag niet vaak genoeg of de studenten ergens vastlopen of hulp nodig hebben. Of ik wacht te lang voordat ik iets vraag, meestal blijkt dat ze wel hulp nodig hebben als ik het doe
 
 The Ugly
-- Ik praat niet veel, tenzij iemand tegen mij praat.
+  - Ik praat niet veel, tenzij iemand tegen mij praat.
 
 
 ### Mentor leervragen
