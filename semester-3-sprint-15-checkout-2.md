@@ -14,9 +14,12 @@ The Ugly
   - Ik praat niet veel, tenzij iemand tegen mij praat.
 
 
+verbeter puntjes: eerder vragen als de eerstejaars vast zitten
+
 ### Mentor leervragen
-- Hoe gaat reflecteren op je mentor rol je helpen met het verbeteren van je skills?
-  -
+
+- Hoe gaat het reflecteren op je mentor rol je helpen met verbeteren van je skills?
+  - na het reflecteren heb ik verbeter punten die ik in gedachten kan houden tijdens de volgende les
 - Wat maakt een goede mentor?
   - ik kan goed uitleggen
 - Hoe zie jij je in de toekomst developers opleiden?
