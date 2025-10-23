@@ -1,10 +1,3 @@
----
-title: sprint 13 checkout 1
-layout: base.njk
-templateEngineOverride: njk,md
----
-{% include "postlist.njk" %}
-
 # 01‐09‐25
 
 [workshop sprint planning](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/sprint-planning.md)
