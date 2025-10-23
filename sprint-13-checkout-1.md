@@ -24,7 +24,8 @@ Daarna samen een [team canvas gemaakt](https://www.figma.com/design/VAnJoPJ1NNv5
 - Een content inventory: is een overzicht van alle digitale content die je hebt, vastgelegd op pagina of assets, inclusief kenmerken van elk onderdeel.
 - Een content audit: beoordeelt en evalueert de kwaliteit van de content in die inventory. Daarbij wordt gekeken welke content moet worden bijgewerkt, welke content behouden we, en welke stukken verwijderd kunnen worden.
 
-### Inventory attributes to have in your spreadsheet include, but aren’t limited to:
+### Inventory attributes
+to have in your spreadsheet include, but aren’t limited to:
 - Name or title of the piece of content (not the page title, the actual name or title); if it doesn’t have one, give it a clear name or - summarize what it is
 - URL or link to where it lives
 - Author, owner, or source (who wrote or created it, who owns it, is it user-generated, fed in from somewhere else, etc.)
@@ -34,8 +35,9 @@ Daarna samen een [team canvas gemaakt](https://www.figma.com/design/VAnJoPJ1NNv5
 - Metadata (page title, meta description, alt text, etc.)
 - Where raw files reside, internally
 
-### The set of evaluation criteria for the auditing process is usually twofold. It includes, but isn’t limited to:
-Industry best practices for web writing and other content formats
+### The set of evaluation criteria
+for the auditing process is usually twofold. It includes, but isn’t limited to:  
+(Industry best practices for web writing and other content formats)
 - [Plain language](https://www.nngroup.com/articles/web-writing-use-search-keywords/)
 - [Clear headings](https://www.nngroup.com/articles/headings-pickup-lines/), subheadings, and [link text](https://www.nngroup.com/articles/writing-links/)
 - [Chunking](https://www.nngroup.com/articles/chunking/) and white space
