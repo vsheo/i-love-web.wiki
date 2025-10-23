@@ -2,10 +2,8 @@
 
 [workshop sprint planning](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/sprint-planning.md)
 deze workshop heeft goede uitleg over DLC met wat er voor elke stap gedaan kan worden
-<img width="400" height="400" alt="dev-lifecycle" src="https://github.com/user-attachments/assets/601db995-9698-47c3-ab11-f201f7645f81" />
-
+<img width="400" height="400" alt="dev-lifecycle" src="https://github.com/user-attachments/assets/601db995-9698-47c3-ab11-f201f7645f81" />  
 [voorgestelde aanpak](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/sprint-planning.md#voorgestelde-aanpak-squadpage)
-
 
 ## leer vragen sprint 13
 - Hoe leer ik SvelteKit het snelst en het beste?
@@ -17,10 +15,8 @@ deze workshop heeft goede uitleg over DLC met wat er voor elke stap gedaan kan w
 
 
 ## Team canvas
-Team gemaakt met Dylan en Colin
-
+Team gemaakt met Dylan en Colin  
 Daarna samen een [team canvas gemaakt](https://www.figma.com/design/VAnJoPJ1NNv5uSKrQIsjCX/Untitled?node-id=0-1&t=P9aAtzVCjG04TP7Y-1)
-
 
 ## wat is content inventory?
 [Content Inventory and Auditing 101](https://www.nngroup.com/articles/content-audits/)
@@ -29,7 +25,6 @@ Daarna samen een [team canvas gemaakt](https://www.figma.com/design/VAnJoPJ1NNv5
 - Een content audit: beoordeelt en evalueert de kwaliteit van de content in die inventory. Daarbij wordt gekeken welke content moet worden bijgewerkt, welke content behouden we, en welke stukken verwijderd kunnen worden.
 
 ### Inventory attributes to have in your spreadsheet include, but aren’t limited to:
-
 - Name or title of the piece of content (not the page title, the actual name or title); if it doesn’t have one, give it a clear name or - summarize what it is
 - URL or link to where it lives
 - Author, owner, or source (who wrote or created it, who owns it, is it user-generated, fed in from somewhere else, etc.)
@@ -40,7 +35,6 @@ Daarna samen een [team canvas gemaakt](https://www.figma.com/design/VAnJoPJ1NNv5
 - Where raw files reside, internally
 
 ### The set of evaluation criteria for the auditing process is usually twofold. It includes, but isn’t limited to:
-
 Industry best practices for web writing and other content formats
 - [Plain language](https://www.nngroup.com/articles/web-writing-use-search-keywords/)
 - [Clear headings](https://www.nngroup.com/articles/headings-pickup-lines/), subheadings, and [link text](https://www.nngroup.com/articles/writing-links/)
@@ -54,11 +48,8 @@ Industry best practices for web writing and other content formats
 An organization’s own set of content standards, user needs, goals, and performance metrics; for example
 - User needs
 - Content standards
-- Goals and performance metrics
-
+- Goals and performance metrics  
 [meer info hierover](https://www.nngroup.com/articles/content-audits/#:~:text=The%20set%20of%20evaluation%20criteria%20for%20the%20auditing%20process%20is%20usually%20twofold.%20It%20includes%2C%20but%20isn%E2%80%99t%20limited%20to%3A)
-
-
 
 ## huiswerk
 - sveltekit interactive tutorial
