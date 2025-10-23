@@ -5,19 +5,19 @@ eerste dag als mentor voor FDND eerste jaars
 [hun workshop](https://github.com/fdnd-task/the-client-website/blob/main/docs/code-design-review-prototype-en-html.md)
 
 feedback gegeven samen met 1ste jaars:
-- https://github.com/Kurollos/the-client-website/issues/5
-- https://github.com/MathijsN/the-client-website/issues/4
-- https://github.com/Svenvandijk22/the-client-website/issues/7
-- https://github.com/MaartentePoele/the-client-website/issues/9#event-19939093902
+- <p>https://github.com/Kurollos/the-client-website/issues/5</p>
+- <p>https://github.com/MathijsN/the-client-website/issues/4</p>
+- <p>https://github.com/Svenvandijk22/the-client-website/issues/7</p>
+- <p>https://github.com/MaartentePoele/the-client-website/issues/9#event-19939093902</p>
 
 
 studenten aan mijn tafel hadden nog geen HTML geschreven
 feedback op design
-- https://github.com/KeBiemen/the-client-website/issues/1#issuecomment-3337633262
-- https://github.com/Chewsy/the-client-website/issues/1#issuecomment-3337706795
-- https://github.com/Mete2004/the-client-website/issues/3#issuecomment-3337769744
-- https://github.com/meemo99/the-client-website/issues/3
-- https://github.com/Mete2004/the-client-website/issues/4
+- <p>https://github.com/KeBiemen/the-client-website/issues/1#issuecomment-3337633262</p>
+- <p>https://github.com/Chewsy/the-client-website/issues/1#issuecomment-3337706795</p>
+- <p>https://github.com/Mete2004/the-client-website/issues/3#issuecomment-3337769744</p>
+- <p>https://github.com/meemo99/the-client-website/issues/3</p>
+- <p>https://github.com/Mete2004/the-client-website/issues/4</p>
 
 
 
