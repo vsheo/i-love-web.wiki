@@ -1,5 +1,5 @@
 # 01‐09‐25
-<img width="400" height="400" alt="dev-lifecycle" src="https://github.com/user-attachments/assets/601db995-9698-47c3-ab11-f201f7645f81" />  
+<img width="270" height="270" alt="dev-lifecycle" src="https://github.com/user-attachments/assets/601db995-9698-47c3-ab11-f201f7645f81" />  
 
 [workshop sprint planning](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/sprint-planning.md)  
 deze workshop heeft goede uitleg over DLC met wat er voor elke stap gedaan kan worden  
