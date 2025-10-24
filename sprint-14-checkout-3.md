@@ -14,7 +14,7 @@ fetch('https://raw.githubusercontent.com/wiki/vsheo/i-love-web/Home.md')
     .then(text => console.log(text))
 ```
 
-## 11ty syntax highlighter test
+## 11ty [syntax highlighter](https://www.11ty.dev/docs/plugins/syntaxhighlight/) test
 dit is om de pre code blokken te testen en stylen
 ```HTML
 <article class="neutral">
