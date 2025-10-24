@@ -15,7 +15,7 @@ fetch('https://raw.githubusercontent.com/wiki/vsheo/i-love-web/Home.md')
 ```
 
 ## 11ty syntax highlighter test
-dit is om de pre code blokken te testen en strylen
+dit is om de pre code blokken te testen en stylen
 ```HTML
 <article class="neutral">
     <h2>wat is content inventory?</h2>
