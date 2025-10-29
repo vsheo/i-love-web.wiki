@@ -8,15 +8,19 @@ ik zal wel de argumenten maken, [deze workshop](https://github.com/fdnd-task/cho
 ### website van de opdrachtgever
 wij moeten ook een argument maken voor welke tech stack het best is voor deze website
 Formuleer een standpunt en selecteer argumenten
-- 11ty kan beter voor de website van de opdracht gever. omdat het voornamelijk gaat over text die op de pagina te zien moet zijn
-- op de hoofdpagina is er een optie om te filteren, dit zal wel wat moeilijker zijn voor de developer om te maken.
-- het is mogelijk om de hoofdpagina voor het grootste deel in HTML te schrijven en de kaartjes voor de projecten in te laden als nunjucks component
-- dit is handig voor de oprdacht gever omdat zij haar tekst in notion als md kan schrijven. en wij developers kunnen dan ervoor zorgen dat haar md files gefetched worden en op de website terecht komen.
-  - in directus is het ook simpel, maar heeft in het begin wel veel uitleg nodig. in markdown is veel makkelijker om aan te leren.
-- md en notion zorgt ervoor dat de opdrachtgever zelf haar website op to date kan houden.
--  wij devbelopers moeten ervoor zorgen dat de website regelmatig fetches uitvoert om de website op to date te hopuden
-- interactieve elementen is moeilijker te maken in 11ty
-- de bedoelling van de website is dat ontwerpers van beeldherkenning kunnen lezen wat het publiek van de technology vindt.
+- A: 11ty kan beter voor de website van de opdracht gever. omdat het voornamelijk gaat over text die op de pagina te zien moet zijn
+- B: op de hoofdpagina is er een optie om te filteren, Maar dit zal wel wat moeilijker zijn voor de developer om te maken.
+- C: het is mogelijk om de hoofdpagina voor het grootste deel in HTML te schrijven en de kaartjes voor de projecten in te laden als nunjucks component
+- D: dit is handig voor de oprdacht gever omdat zij haar tekst in notion als md kan schrijven.
+- E: Wij developers kunnen dan ervoor zorgen dat haar md files gefetched worden en op de website terecht komen.
+- F: in directus is het ook simpel, maar heeft in het begin wel veel uitleg nodig. in markdown is veel makkelijker om aan te leren.
+- G: md en notion zorgt ervoor dat de opdrachtgever zelf haar website op to date kan houden.
+- H: wij devbelopers moeten ervoor zorgen dat de website regelmatig fetches uitvoert om de website op to date te hopuden
+- I: interactieve elementen is moeilijker te maken in 11ty
+- J: de bedoelling van de website is dat ontwerpers van beeldherkenning kunnen lezen wat het publiek van de technology vindt.
+
+Maak een argumentatieschema
+
 
 
 
