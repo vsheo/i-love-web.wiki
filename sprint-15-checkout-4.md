@@ -24,25 +24,39 @@ Formuleer een standpunt en selecteer argumenten
 de eerste jaars hebben feedback geschreven voor de mentoren.
 wat wij hiermee moeten doen [staat hier](https://github.com/fdnd-task/choices-choices-the-tech-stack/blob/main/docs/wrap-up.md#mentor-feedback) beschreven
 
-Je bent één keer per week aanwezig op het afgesproken moment
-Tekort ----------Moed------------------ Teveel
+Je bent één keer per week aanwezig op het afgesproken moment  
+Tekort ----------Moed------------------ Teveel  
 ik ben op vrijdag mentor, 1 keer was ik niet aanwezig omdat mn verstandskiezen die dag getrokken werden. die dag heb ik ingehaald, Krijn had mij gevraag om op de woensdag te komen
 
 
-Je stapt actief op eerstejaars studenten af om ze te helpen
-Tekort ---------------------moed------- Teveel
+Je stapt actief op eerstejaars studenten af om ze te helpen  
+Tekort ---------------------moed------- Teveel  
 vaak stellen ze geen vragen, maar als ik zie dat ze vast zitten of als het lang stil is. vraag ikw el als het lukt, als ze vast zitten of als ze hulp nodig hebben.
 
-Je luistert, vat samen en vraagt door bij het helpen van studenten
-Tekort -------Moed--------------------- Teveel
-tijdens mijn mentor momenten heb ik in gedachten gehouden om dit te doen
+Je luistert, vat samen en vraagt door bij het helpen van studenten  
+Tekort -------Moed--------------------- Teveel  
+tijdens mijn mentor momenten heb ik in gedachten gehouden om dit te doen. ik heb wel feel feedback gegeven, dus het zou kunnen dat ik het onbewust heb gedaan in issues, dit moet ik even na kijken
 
-Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen
-Je beantwoordt vragen over HTML, CSS en JS
-Je doet code/design reviews op leertaken
-Je geeft feedback in issues van eerstejaars
-Optioneel: Als je het leuk vindt, mag je zelf een workshop of presentatie geven
+Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen  
+Tekort ---------------Moed------------- Teveel  
+voor de les lees ik wel door de workshops heen. ik ben mentor op de feedback dag dus zelf hoef ik niet veel voor te bereiden, zoals maandag en woensdag waar je de workshops zelf kan doen als refresh
 
+
+Je beantwoordt vragen over HTML, CSS en JS  
+Tekort -----------------------Moed----- Teveel  
+ik heb heel veel vragen over HTML en CSS beantwoord in issues maar ook verbaal, de eerste jaars waren nog niet zoveel bezeig geweest met JS
+
+Je doet code/design reviews op leertaken  
+Tekort ---------------------------Moed- Teveel  
+Ik heb bijna elke week feedback zitten geven op code en designs
+
+Je geeft feedback in issues van eerstejaars  
+Tekort -----------------------Moed----- Teveel  
+Veel van mijn Feedback is in issues geschreven
+
+Optioneel: Als je het leuk vindt, mag je zelf een workshop of presentatie geven  
+Tekort Moed---------------------------- Teveel  
+dit heb ik niet gedaan
 
 ## [voorbereiding retrospect](https://github.com/fdnd-task/choices-choices-the-tech-stack/blob/main/docs/wrap-up.md#voorbereiding-retrospect)
 als vorig sprint moeten we zelf een retrospect voorbereiden.
