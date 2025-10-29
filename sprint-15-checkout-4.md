@@ -23,3 +23,29 @@ Formuleer een standpunt en selecteer argumenten
 ## Mentor feedback
 de eerste jaars hebben feedback geschreven voor de mentoren.
 wat wij hiermee moeten doen [staat hier](https://github.com/fdnd-task/choices-choices-the-tech-stack/blob/main/docs/wrap-up.md#mentor-feedback) beschreven
+
+Je bent één keer per week aanwezig op het afgesproken moment
+Tekort ----------Moed------------------ Teveel
+ik ben op vrijdag mentor, 1 keer was ik niet aanwezig omdat mn verstandskiezen die dag getrokken werden. die dag heb ik ingehaald, Krijn had mij gevraag om op de woensdag te komen
+
+
+Je stapt actief op eerstejaars studenten af om ze te helpen
+Tekort ---------------------moed------- Teveel
+vaak stellen ze geen vragen, maar als ik zie dat ze vast zitten of als het lang stil is. vraag ikw el als het lukt, als ze vast zitten of als ze hulp nodig hebben.
+
+Je luistert, vat samen en vraagt door bij het helpen van studenten
+Tekort -------Moed--------------------- Teveel
+tijdens mijn mentor momenten heb ik in gedachten gehouden om dit te doen
+
+Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen
+Je beantwoordt vragen over HTML, CSS en JS
+Je doet code/design reviews op leertaken
+Je geeft feedback in issues van eerstejaars
+Optioneel: Als je het leuk vindt, mag je zelf een workshop of presentatie geven
+
+
+## [voorbereiding retrospect](https://github.com/fdnd-task/choices-choices-the-tech-stack/blob/main/docs/wrap-up.md#voorbereiding-retrospect)
+als vorig sprint moeten we zelf een retrospect voorbereiden.
+dit moet klaar staan voor vrijdag. op vrijdag gaan we zie uitvoeren met de team
+
+
