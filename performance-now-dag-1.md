@@ -274,6 +274,77 @@ de kleuren varanders van de website, de api checkt de conditions van elektricite
 
 
 ## Umar Hansa
+interest in developer tooling
+get familier with modern tooling
+about diagnosing instead of fixing (debugging)
+
+1 Lesser known tools
+- insights plane in performance pannel (dev tools)
+- timespan reports also in dev tools lighthouse
+  - challenges, repeatibility, observability, continuity
+  - met recorder kan je een set van user interactions opnemen, en dan kan je replay gebruiken om het opniew af te spelen
+  - in performance panel kan je de set van interactions codify, om het na te doen, dit kan bv ook op github workflow
+  - site wide throttle, maar indiv throttle op alleen fotn bv kan je zien als er daar problemen zijn
+    - in de request conditions bij network in dev tools kan je ook kiezen voor 3g, 4g en 5g
+    - voor nu alleen in canary
+
+2 State of performance debugging with AI
+uit de 5 step mile stap 4 en 5:
+- tool calling IA
+- Agentic AI
+
+AI assistent pannel in dev tools
+- explain the purpose, explain the slowness etc
+- met links in answers
+
+3 code suggestions in dev tools, moet je zelf aan zetten in setting
+
+workspaces, in sources connect je dev tools naar je folders
+
+
+4 playwright / devtools MCP server
+devtools MCP
+mcp.json file in VSCode vscode is dan de mcp server
+
+first pass
+- instruct a LLM to continually go to your website
+  - every page journy user interaction
+- instruct LLm  to dump findings to md file
+  - elements selectors journey steps
+-  ...
+
+5 lighthouse timepsans
+eerder codify en run in github workflows, maar je moet dat handmatig doen
+- Feature File: foto in telefoon
+  - laat een LLM de test uitvoeren als die user
+  - highlevel overview van waar perf verbeterd kan worden
+dit is automated lighthouse reports
+zet het in een tool als lighthous  ci, dit is op github als open source project
+
+6 automation github actions
+automated user testing
+dynamic perf prompts
+- afhankelijk van de pull request laat de prompts aangepast daaraan zijn, zodat getest wordt wat gesubmit wordt
+  - instruct wat getest moet worden, en geef aan wat gefaald moet worden
+
+Umar gaat de prompts die hij gebruikt delen
+
+in  github actions repost kan je aangeven waar het gesaved wordt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Ethan Gardner
