@@ -260,6 +260,16 @@ WSG images
 - benefits
 - reporting
 - measuring impact
+- can we put this into practise
+  - she thinks we can
+  - with progressive enhancement
+  - perefers reduced motion, prefers-colo-scheme, data saving mode on, navigator.connection.downlink and battery API
+- carbon aware: electricity maps provides carbon intensity
+
+API that changes based on user conditions: Asustainable internet for all - issue 9 summer 2025  
+van green web foundations
+de kleuren varanders van de website, de api checkt de conditions van elektriciteit hoe schoon het is, de website is anders afhankelijk van dat
+
 
 
 
