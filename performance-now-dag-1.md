@@ -194,12 +194,65 @@ cybress otr jess for automated testing
 
 
 
-
-
-
-
-
 ## Michael Hladky
+big data, zero JS
+cross-browser virtual scrolling
+
+render performance concepts
+- border-box
+- vivible-boundary: limit area
+- screen viewport: where on the screen
+
+CSS trigers optimise CSS
+https://csstriggers.com/
+https://css-triggers.com/
+
+lab measurement in dev tool bij performance en record button. doe je interaction en stop record.
+
+css property:
+- contain
+  - contain: layout; 
+  - contain: paint; 
+  - contain: size; 
+- content
+
+performance impact
+- skip child nodes fomr layouting
+- shield from outer layout
+
+design impact
+- layout relative to border-box
+
+layout
+to geuestimate kan je in dev recordfen en dan de page refreshen en kijken waar het paars is, dat kan je proberen te optimisen in css
+- in dev tools bij performance de record button klikken en stoppen nadat je interactei klaar is
+- laat paint weg in je record door width op 0 en overflow hidden en daarna recorden, dan neem je alleen layout op, alleen paars
+
+Paint
+- design impact: if you have something cut of, because you reduce the pain surface
+- 
+
+size not good performance impact, because you have to specify the height and width
+
+short hand
+contain: content; layout and paint
+contain: layout paint size
+
+content visibility supported in every browser easy to use
+is native ... scrolling without JS
+
+you put it on an element and it be be recognized if its on screen also height and with
+track element, if its out of viewport you can remove css example
+
+content-visibility; auto;
+promises everything layout, paint and stict does
+promises to detec nodes, and removes CSS when it goes off screen
+
+contnent-visibility: auto
+contain-intrinsic-size: strict
+
+
+
 
 
 ## Ines Akrap
