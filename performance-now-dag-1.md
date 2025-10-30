@@ -36,6 +36,13 @@ your users
 kara perniceusers can spend a long time on your site, you could think the users are engaging your site. but it could also mean the user is lost.
 
 
+pragmatic is unuq to your site
+magical is aiming for 100ms
+pragmagical is in the middle
+know eho yore trying to please
+never stop monitoring
+do usibility testing
+always err on the side of creating an exper that isnt just enjoyiable
 
 
 
