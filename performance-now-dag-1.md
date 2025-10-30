@@ -383,6 +383,13 @@ team working agreement document
 
 contributing.md files en how we work repo op github opzoeken
 
+op zijn website blog
+whar i do when im approached with a lighthouse score
+
+books:
+- get to the point, joe scharzberg
+- lisa marshal, smart talk
+
 
 
 
