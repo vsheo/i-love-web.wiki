@@ -253,9 +253,14 @@ contain-intrinsic-size: strict
 
 
 
-
-
 ## Ines Akrap
+google developer, sutainability, web performance specialist
+WSG images
+-  do we need images
+- benefits
+- reporting
+- measuring impact
+
 
 
 ## Umar Hansa
