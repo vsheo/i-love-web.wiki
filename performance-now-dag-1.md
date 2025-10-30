@@ -335,17 +335,59 @@ in  github actions repost kan je aangeven waar het gesaved wordt
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Ethan Gardner
+full stack engineer,
+ethaangardner.com
+
+soft skills gaps in egineers:
+comm, teamwork, creativity& problem sloving, proj manage & organizatrion and documentation
+these stay with you through your carreer
+
+communication & teamwork
+- dont say no, say not right now. the door stays open
+- think like a marketer, executive, sales person etc
+  - marketing opens new doors, performance keeps it open
+- making your message heard: if you cant measure it, you cant improve it
+  - measure: time on task, or user error rate
+- get to know you questions
+  - has there been friction working with engineers?
+
+creativity & problem solving
+- who are the competitors
+- product competitors, make a report, show your CEO where they are ranked on the list
+- people love when you solve problems for them / come with ideas
+
+
+slow ads
+ads can load for a long time omdat het soms 100 requests moet maken
+
+Present a hypothesis
+we believe that ...
+so if we ...
+we will see ...
+
+voorbeeld ze haddeen partner A en B
+A gaf minder per add B meer.
+maar de respone van A blokeerde B waardoor minder geld binnen kwam van ads
+oplossing cut A en mischien zoek andere partners
+
+required reading: make numbers count
+
+miliseconds takes millions, but dont make sense
+
+team working agreement document
+-  how to handle dissagreements
+- parameter of the relationships
+- expectations
+- when to reavaluate
+
+contributing.md files en how we work repo op github opzoeken
+
+
+
+
+
+
+
+
+
