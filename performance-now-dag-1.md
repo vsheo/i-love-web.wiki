@@ -158,6 +158,44 @@ https://csswizardry.com/services/
 
 
 ## Marcy Sutton Todd
+accesibilty and performance
+bit.ly/ally-perfnow2025
+
+marcysutton.com/accessibility-and-performance
+
+wat doet ze:
+seniot front end engineer
+testing accessibility, testing library, wonder blocks project
+
+skeleton loaders
+- gray scale placeholders to show whats the end wil be
+accesibility trere, DOM maar voor accesibility, staat in de dev tools
+
+in eentsx file heeft ze script geschreven met aria dat uitgelezen wordt.
+de locale bepaald welke taal uitgelezen wordt
+
+key wcag mobile web success criteria, voor goede mobile sites
+van marcy opzoeken (dit is een deel)
+- use of color
+- bypass blockd
+- keyboard
+- link purpose
+- no keybaord trap
+- focus vidible
+
+kthe keystroke-level model for user...  paper van 1980
+- skip link
+- forced to inactive widgets
+- can you tab through a page
+- can user find keyboard shortcuts
+
+
+cybress otr jess for automated testing
+
+
+
+
+
 
 
 
