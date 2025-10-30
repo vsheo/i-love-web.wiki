@@ -48,6 +48,112 @@ always err on the side of creating an exper that isnt just enjoyiable
 
 
 ## Harry Roberts
+performance consultant
+How to think like a performance engineer
+his ethos of how he takes on performance
+
+he build obs.js to make your site faster
+
+tools of the trade, everythin is free
+- crux: chrome user experience report. lets you know how fast your site is.
+- treo: graphical way of looking at the data that crux lacks. for early annayses of the sit, spy on other sites.
+- dev tools
+- webpagetest: old but the rules are still good, like hyper version of dev tools
+
+
+the metrics that matter
+- agree on what youre benchmarking
+  - which number on which dashboard youre agreeing on
+- recomended: core web vitals very ellagant, imperfect, most ellegand to measure performance
+- how quickly can you see the page (lcp)
+- iinteractive inp
+- do things move cls
+
+enabler metrics
+- time to first byte: its a milestone timing
+  - bad first byte website is bad
+  - fast, wont notice
+  - its a blackhole, because there are alot of thing to do to optimise this
+- domcontentloaded
+  - single page app, youll have to lean on crux
+  - all your defferd JS is finished running
+  - there is no good metric, in seconds, for this
+  - good way for seeing app avaiboility and ointeractivity
+
+the 75th percentile
+- make the site fast for 75% of users
+- 75% percentile is not ambicious, for BBC that would be 365 million users would not be happy
+- aim for p95, 95% percentile
+
+reliable, realistic, repeatable
+build, structure test ans share outputs
+test conditions
+- 4 options: urls, device types, connection speed and
+-  know which urls to test, depends on your site
+  - some one unsubscribing, make those pages slower
+- test appropiatly for device types, mobile/ desktop
+- performace
+  - lighthouse not accurate, is might be 7 times faster inreality
+- most tools run too slowly
+  - lighthouse runs slow 4g, devices in europe could can run 5g
+- find a test result that comes close to where you want to be p75 p95
+- webpagetest
+  - run load of test at different connection speed, untill you get a test that match you audience, use that through the whole projedct as ..
+
+most tools defauls are pessimistic, make it good for your audience
+
+globally this matters if you make a website global
+-  tweak geoprhic loacl and test using brazil testing speeds 
+
+cold start scenarios
+- over focus on the worst case scenario
+- most tools have the poorest baseline
+- but its not the most user would experience
+- we test most paging with clear cache, but almost no user checks that box
+- its better to measure the first ever visit
+- 
+
+test scenarios
+p25 represents diverse scenarios
+
+
+dev tools
+- local storage
+- session storage
+- 
+
+cookie banner
+- any tool off the sghelf gives you a coockie banner, test sees the banner multiple times.
+- in webpage test script pannel you can add a script to accept coockies, 
+
+shopping cars
+- once per day would check a empty checkout page
+- in webpagetes only test the ceckout page if it has items inside
+- eben this isnt worthwile, cause the custemer would land on the checkout page without going to the product page
+
+realistic test is faster, this would be a user journy
+
+his experience, time to first byte shot through the roof
+this is back end problem not fronmt end.
+tried to replicate that in testing, but nothing would replicat the same result
+redirect on page
+he went through the page like an actual user
+and found the problem
+test just paste url and test then
+users go through redirects
+
+single page apps
+harder to test because webpage cant test spa properly,
+youd have to test like a real user going through it,user journy
+in phone screenshot of how to make a more relistic webpage test
+
+design test that suits your context
+
+
+
+
+
+
 
 
 ## Marcy Sutton Todd
