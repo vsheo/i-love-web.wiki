@@ -305,6 +305,7 @@ workspaces, in sources connect je dev tools naar je folders
 4 playwright / devtools MCP server
 devtools MCP
 mcp.json file in VSCode vscode is dan de mcp server
+umaar.com / @umaar on x / UmarHansa YT
 
 first pass
 - instruct a LLM to continually go to your website
