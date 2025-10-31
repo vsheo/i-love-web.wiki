@@ -182,13 +182,130 @@ server components bundle size
 
 
 
-
-
-
-
-
 ## Barry Pollard
+@tunetheweb on most socials
 
+loading=lazy
+- cross browser avaible
+- simple and works
+- works on img but also iframes
+
+fetchpriority=high
+- gives hint to browser - this is high priority, fetch it earlier - add to lcp
+- also can but in on link element, put it on link and img if its neccesary
+
+scheduler.yield()
+- its gives the browser time to breathe, and do something else
+
+await globalThis.scheduler?.yield()
+- not avaible every where, but is progressively enhanced
+
+
+the extensible web Manifesto - github
+
+APIs:
+- service workers - workbox api - he doesnt like it
+- web components Lit - doesnt get udes often
+- indexedDb - idb
+
+most people do npm install and never upgrade
+- they get no bug fixes, upgrades etc
+
+
+link rel=prefetch
+chrome & firefox had ik for years
+- rails/turbolinks
+- quicklink
+- instant.page
+
+Speculation Rules API
+lets you write rules in JSON
+example pre fetch all links, and even say no to leave some out
+
+eagerness setting
+- immediate
+- eager
+- moderate
+- conservative
+met dit - prefetch link on hover prefetch
+
+ttfb is main cost for slow lcp
+
+you can even load a whole page on hover
+the same code as before but with prerender - JS frameworks prerender
+
+scalemates.com - aggresively added prerender
+
+speculation rules are meant for document rules not spa's
+
+speculation rules risks
+- server loasd
+- cdn costs
+- client costs
+- logout links - confusing to prefetch
+- add to carst/ add to cart links
+- stale content
+
+prerender has all those risks and more
+- client cost ++
+- analytics
+- ads
+- alters client side state
+- stale content++
+
+https://csswizardry.com/2024/12/a-layered-approach-to-speculation-rules/
+
+cost mitigations
+- you only keep 3 in memory, if you hover another one the last one in the list gets removed
+- cross origin iframes are not prerenderd
+- save data , energy saver, low memory and background
+- http code
+- server side detection and rejection
+
+prefetch less risky than prerender
+
+measurement mitigations
+- most rum previders
+
+side effects miti
+- exclude urls with where directive
+- detect speculations
+
+stale content
+- clear site data: prefetchchache, prerendercache
+- prerenderingchange event
+
+prefetch: low risk low reward
+prerender: high risk high reword
+* because of JS*
+
+prerender until script
+- prefetch document
+- start render
+- pause render when scripts are encounterd
+- script are not executed
+- preload
+
+vanaf 2026 prerender_until_script avaible
+
+hover goed voor desktop, niet mobile
+
+mobile viewport heuristics - moderate
+- ready in chrome 138
+- links worden prerenderd als je laan naar tekst kijkt met een link, (vb je leest iets)
+- any anchor fully in viewport
+- we wait 100ms 
+
+eagerness levels  
+prerender links die vaak geklikt worden door gebruikers
+
+chrome heeft het, firefox heeft het nu ook, bugzilla werkt eraan. tegen perf.now() is het waarschijnlijk cross browser
+
+check speculation rules
+website sneller maken
+- maak het sneller
+- cheat en start eerder men loaden
+- maak je website shittier zodat het sneller laad
 
 
 ##  Vinicius Dallacqua
