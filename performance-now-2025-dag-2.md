@@ -28,6 +28,32 @@ Agentic web
 
 
 ## Andy Davies
+scripts: download size doesnt relate to impact  
+we use download size as a proxy of how good JS works on a browser  
+runtime costs are hidden  
+
+long tasks API: measures tasks that is longer than 50s  
+Lo-AF: long animation frames - measures how long it takes to show a frame to a visitor/user
+- from frame start to paintinfg starts - measured
+- after dcomes time to presentation -> paint, commit, GPU, presented
+
+loaf: start time, render start, style and latyout start, start time + duration
+
+loaf occurs across the page lifecycle
+usually at least 1 loaf before lcp
+often 1 long frmae before DOM content loaded
+
+measure loaf in RUM
+
+loaf can go beyond 20.000 - the worst case he found - in the span of 1 hours - 85% of the time was spend on long frames
+
+observe with an abserver in JS
+entries are only created for visible tabs
+
+the longest loaf =  maximun potential input delay
+
+loaf can be used to meassure frame rates
+
 
 
 
