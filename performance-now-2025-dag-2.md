@@ -109,9 +109,66 @@ bloomberg container-timing explainer op github
 
 
 
-
-
 ## Nadia makarevich
+react rendering and performance
+developerway - blog site
+
+react server components (rsc), zegt dit te doen/ oplossen
+- push more werkt to srver
+- faster initial load
+
+
+investigate 
+client side rendering
+when your browser request, de server responds with an empty page, only meta data
+browser has to do alot of work
+
+csr
+- cheap
+- easy
+- SPA transitions
+- unbeatable in terms of speed
+downside performance
+- cost of initial load
+- depends on JS
+- lcp, seo and social media will suffer
+
+SSR
+instead of sending a div and asking browser to render.
+the server renders and sends static site
+any react code starts with a enrty, like a tree hierarch, the one calls the next until you have a page
+
+- no need to wait for JS anymore, LCP sneller
+- browser moet nogsteeds alles downloaden
+- maar de page is te zien voordat JS/react helemaal gedownload is
+  - op dit moment kan je geen interactions doen
+
+op dit moment is de data fetching nog steeds vanuit de browser
+maar omdat we al op de server bezig zijn waarom doen we dat niet daar?
+
+op de sever await for data als wat we in sem 2 hebben geleed alleen doet zij het in react
+door dit te doen is de lcp wat langer dan alleen html op ssr doen. maar wanneer de lcp te zien is werkt alles gelijk (interacties)
+de lcp is ietjes langer maar de interactive elements die werkend krijgen is veel sneller
+
+
+next app router ssr with data fetching:
+Next.js better with code splitting
+JS load is delayed, css load much fatser
+lcp is loaded fastest
+there is a gap with 
+
+reacts ships code in JS omfdat, ookals heb je alleen statisch HTMl het heeft JS nodig om naar de browser te gaan.
+
+client side
+- cant be async
+cant fetch data in the body
+
+sespence in react handles hoe je chukcs handled
+
+
+
+
+
 
 
 
