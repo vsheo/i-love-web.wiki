@@ -71,6 +71,8 @@ webperf-snippets: loaf
 [LoAF Helpers: Advanced Debugging in DevTools](https://webperf-snippets.nucliweb.net/Interaction/Long-Animation-Frames)
 op github
 
+slides online
+
 ## Michal Mocny
 
 
