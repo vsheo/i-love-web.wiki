@@ -330,15 +330,49 @@ mcp to connect agents with
 - specialized - performance - insights
 
 
+talk was iets over AI
+
 
 ## Rich Harris
+fine grained everything
+rich-harris.dev
+
+ryansolid.bsky.social
+- optimal perf is fine graind interactivity
+
+astro is gefocused op andere problemen te fixen
+
+rendering is een solved problem  
+data niet
+
+ssr is about performance and resillience nier seo
+
+* useserver* & *use client* directive - react
+
+.remote file tells svelte it only need to run on the server
+
+valibot een validation api - type safety
+zodat niemand slechte dingen probeer op je server
+
+sveltekit inspector, die gelijk naar de code gaat in vscode
+
+wat gelooft sveltekit team:
+- components should manage their data
+- async work should be coordinated
+- data should be typed and validated
+- it should be easy to use
+- it should be fast
+
+svelte support remote functions en async in components
+
+sveltekit.dev/playground
+
+$derived(await getPost(slug)) -> in component
+slug komt uit dezelfde component
 
 
 
 
-
-
-
-
-
+------------------------------------------------------------------------------------
+[image & video api](https://imagekit.io/)
 
