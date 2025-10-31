@@ -53,6 +53,18 @@ entries are only created for visible tabs
 the longest loaf =  maximun potential input delay
 
 loaf can be used to meassure frame rates
+60 frames per sec is smooth
+met loaf kan je uitzoeken welke langer duren dan 60 fps kijken waar de oorzaak is
+
+aggregate data ,.. roll up the data
+wat slowed down de page;
+- script
+- als je Next gebruikt is het vaak een oorzaak waarom website traag is
+
+LoAF gebruikt worden om debug slow interaction
+
+use timestamps to map scripts to phases
+geen aan wanneer welke script uitgevoerd moet worden
 
 
 
