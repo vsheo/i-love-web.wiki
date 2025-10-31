@@ -309,6 +309,20 @@ website sneller maken
 
 
 ##  Vinicius Dallacqua
+teaching agents about performance insights
+
+
+[perfAgent](https://agent.perflab.io/)
+als een soort companion die je helpt on performance te verbeteren, maakt niet uit hoeveel je weet
+
+[cursor ai](https://cursor.com/)
+
+hij heeft [perflab](https://perflab.io/) gemaakt
+
+solving perf with ai
+- devtools
+
+the trace file: from noise to signal
 
 
 
