@@ -73,7 +73,41 @@ op github
 
 slides online
 
+
 ## Michal Mocny
+werk aan chrome speed metrics
+web perf timeline API
+
+responsiveness of interactios & loading of performance
+
+topic talk: interaction & (soft) navigations
+
+talks gaat over view transitions op multi page sites
+- same document navigations
+
+performace observer
+- event:
+  - (eerst) de timeline - start and end of the enteraction everything within it
+  - soft-navigation
+  - new perf entry: interaction-contenful-paint
+
+hard navigations (simplified): perv URL, de event -> nextr URL, de lcp. time orgin begint met de lcp
+- dit is ook hoe inp werkt
+
+voor pre render:
+- time orgin begint eerder, bij de perv URL
+- lcp begint dan bij activation start met tellen
+
+
+soft navigations
+- alleen wanneer de huidige .. af is. begint de v ...
+routestart heet het begin van de soft lcp dan
+
+async context for javascript op github - proposaol async context
+
+bloomberg container-timing explainer op github
+
+
 
 
 
