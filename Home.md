@@ -12,6 +12,7 @@ als youtube shorts, subway surfers underaan de scherm.
 
 
 functionaliteit
+github ap to get from repos my latest used langueges an ranked them on portfolio
 
 journal page dat chronogisch alle daily check outs heeft
 - als ik, bijvoorbeeld, op sprint 2 click gaat het in  de journal naar waar sprint 2 begint
