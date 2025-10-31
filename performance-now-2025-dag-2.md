@@ -324,6 +324,21 @@ solving perf with ai
 
 the trace file: from noise to signal
 
+dev tools has different agent in different part that specialise in that part
+
+mcp to connect agents with
+- specialized - performance - insights
+
 
 
 ## Rich Harris
+
+
+
+
+
+
+
+
+
+
