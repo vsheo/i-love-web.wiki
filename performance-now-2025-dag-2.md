@@ -165,6 +165,21 @@ cant fetch data in the body
 
 sespence in react handles hoe je chukcs handled
 
+next app router RSC with suspense -> best voor lcp, interactive components
+
+CSr - brow krijgt empty shel brow download de data en rnderd daarna
+Simple SSR - sneller lcp- gap: no interact net nadet de site op scherm is
+ssr with data fetching - lcp iets sneller gap nog steed omdat het van JS afhangt
+
+server components
+- stay op server
+- can be async, can fetch data en keep data op server
+- pair with streaming, in theory this kan leiden nar ... . belangrijk de suspence component niet vergeten
+zonder suspence zijn er geen chunck, waardoor alles als 1 gestuurd wordt, en dan zie je geen verschil/improvement
+
+server components bundle size
+- alleen zonder client components is er een grote reduce in down,oad size
+
 
 
 
