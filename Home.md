@@ -52,3 +52,11 @@ Inspiratie:
 TO DO
 - zet de screenshots bij de bijbehorende repository ipv de i love web repository
 - link naar de fotos
+
+
+
+
+Developer side rendering
+Generate een statishe website en push dat naar de seever.
+Server denkt dat het alleen html css en js is
+Op de developer laptop wordt het gerenderd
