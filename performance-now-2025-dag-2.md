@@ -67,7 +67,9 @@ use timestamps to map scripts to phases
 geen aan wanneer welke script uitgevoerd moet worden
 
 
-
+webperf-snippets: loaf
+[LoAF Helpers: Advanced Debugging in DevTools](https://webperf-snippets.nucliweb.net/Interaction/Long-Animation-Frames)
+op github
 
 ## Michal Mocny
 
