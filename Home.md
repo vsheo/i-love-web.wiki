@@ -12,9 +12,9 @@ als youtube shorts, subway surfers underaan de scherm.
 
 
 functionaliteit
-- github ap to get from repos my latest used langueges an ranked them on portfolio
+- github api to get from repos my latest used langueges an ranked them on portfolio
 - browserline, een commandline maar om door mn website gaan
-
+- iets waarmee ik kan presenteren, dis powerpoint maar in de web, en dan kan je in dev tools de css en js aanpassen als dat nodig is/kan
 
 journal page dat chronogisch alle daily check outs heeft
 - als ik, bijvoorbeeld, op sprint 2 click gaat het in  de journal naar waar sprint 2 begint
