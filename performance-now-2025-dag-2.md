@@ -356,6 +356,7 @@ zodat niemand slechte dingen probeer op je server
 
 sveltekit inspector, die gelijk naar de code gaat in vscode
 
+
 wat gelooft sveltekit team:
 - components should manage their data
 - async work should be coordinated
@@ -369,6 +370,7 @@ sveltekit.dev/playground
 
 $derived(await getPost(slug)) -> in component
 slug komt uit dezelfde component
+
 
 
 
