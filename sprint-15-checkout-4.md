@@ -20,6 +20,8 @@ Formuleer een standpunt en selecteer argumenten
 - I: Wij developers moeten ervoor zorgen dat de website regelmatig de bestanden ophaalt zodat de content up to date blijft.
 - J: Interactieve elementen zijn moeilijker te maken in 11ty.
 - K: De bedoeling van de website is dat ontwerpers van beeldherkenning kunnen zien wat het publiek van de technologie vindt.
+- L: 11ty heeft geen server-side fetching, alles gebeurt client-side
+- M: Er komen op dit moment niet heel veel onderzoeken op de website (het zijn er momenteel 8), dus de gebruiker kan er gemakkelijk doorheen scrollen.
 
 Maak een argumentatieschema:
 Enkelvoudige:  
@@ -28,14 +30,29 @@ A
 Meervoudige:  
 C -> A  
 D -> A  
+L -> B
 
 Nevenschikkende:  
 B & J -> A
 
 Onderschikkende:  
 G -> E -> F
-H -> E
-I -> H
+I -> H -> E -> F
+
+Standpunt:
+De meest geschikte stack voor de opdrachtgever is 11ty gecombineerd met Notion, omdat dit het eenvoudig maakt voor de opdrachtgever om zelf haar onderzoeken te schrijven in Markdown. 11ty zet dit vervolgens om naar een website.
+
+Meervoudige argumenten:
+De hoofdpagina kan je makkelijk maken door het grotendeels in HTML te schrijven. De detailpagina wordt door 11ty gegenereerd, je kan zelf aangeven om welke elementen je een container wilt, zoals een section of article, om de detailpagina makkelijker te stylen. 11ty heeft geen server side rendering, dus filteren zal moeilijker worden, dat moet op de client side gedaan worden. Als JavaScript uit staat, kan er niet gefilterd worden.
+
+Nevenschikkende argumenten:
+De filter zal moeilijker zijn voor de developer om te implementeren, omdat deze volledig client side moet gebeuren. Interactieve elementen zoals dropdowns, sliders en tabs met live feedback zijn moeilijker te maken in 11ty, omdat het een static site generator is, het heeft geen interactiviteit zoals React of Svelte. Maar omdat de site heel simpel is, is dit niet nodig. Voor deze site kan dit gezien worden als enhancements.
+
+Onderschikkende argumenten:
+Het is handiger voor de opdrachtgever om haar teksten in Markdown te schrijven, omdat Markdown makkelijk op te pakken is. Directus is ook een optie, maar dat vereist uitleg over hoe het werkt. Ook is het mogelijk dat de opdrachtgever per ongeluk iets aanpast en niet weet hoe ze terug kan gaan. In Notion schrijft de opdrachtgever gewoon tekst, en er is minder kans dat er iets misgaat. Het nadeel van Notion is dat het vanzelf niet direct de nieuwste versie doorstuurt naar de website, hiervoor moeten de developers iets bedenken.
+
+Conclusie:
+11ty in combinatie met Notion en Markdown is de meest geschikte stack voor deze website. De argumenten tonen aan dat deze keuze efficiënt en praktisch is voor de behoeften van de opdrachtgever. Voor developers is het wel wat moeilijker om op te zetten, maar daarna kan de opdrachtgever zelf eenvoudig content toevoegen en aanpassen.
 
 
 ## Mentor feedback
