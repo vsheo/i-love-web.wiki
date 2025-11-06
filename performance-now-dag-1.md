@@ -2,195 +2,166 @@
 
 ## Tammy Everts
 How fast is fast enough?
-1.2 seconds?
 [catherineJue.com/fast](https://www.catherinejue.com/fast)
 giving content you wanted before it even renders, is a magical feeling
 
-flip side: fast is pragmatic
-make it fast enough to make improve metrics
+How fast is fast enough? 1.2 seconds?
+Giving content before it even renders is a magical feeling.
+Fast is pragmatic: make it fast enough to improve metrics.
+If there is no ROI, is that enough?
+Pragmatic vs magical → pragmagical.
 
-if there is no ROI is that enough
-pragmatic vs magical
-pragmagical?
-as small as posible
+First ask who you are trying to please.
+A/B testing or multivariate testing: people who got the throttled version during the test failed to come back as the other cohorts did.
 
-first ask who are trying to please?
+LCP conversion rate = 6.2% correlated in 1s.
+Perf plateau starts at 2.8s.
+1.1s is the goal, but 2.8s is the threshold; 1.1s is not for everything, that’s just for a site.
 
-A/B testing or multivariate testing
-people who got the throtelled version during the test failed to come back as the other cohorts did
+Good Core Web Vitals is a starting point, not a finish line.
+Google threshold is not your threshold.
+Google: 200ms is good, but maybe your site could be done in 50ms.
 
-LCp conversiont rate = 6.2% correltated in 1s
+Your users: they can spend a long time on your site, you could think they are engaging, but they could also be lost.
+Pragmatic is unique to your site.
+Magical is aiming for 100ms.
+Pragmagical is in the middle.
 
-perf plateu starts at 2.8s
-1.1 s is the goal, but 2.8s is the threshold, dus niet langer dan dat
-1.1s is niet voor alles, dat is gewoon van een site
-
-
-good core web vital is a starting point not a finishline
-ggogle threshold is not your threshold
- your doing your site a dis service when you try to get within google thresholds
-
-google: 200ms is gooed, but matbe your site could be done in 50ms
-
-your users
-kara perniceusers can spend a long time on your site, you could think the users are engaging your site. but it could also mean the user is lost.
-
-
-pragmatic is unuq to your site
-magical is aiming for 100ms
-pragmagical is in the middle
-know eho yore trying to please
-never stop monitoring
-do usibility testing
-always err on the side of creating an exper that isnt just enjoyiable
-
-
+Know who you’re trying to please.
+Never stop monitoring.
+Do usability testing.
+Always err on the side of creating an experience that isn’t just enjoyable.
 
 
 ## Harry Roberts
 performance consultant
 How to think like a performance engineer
 his ethos of how he takes on performance
-
 he build obs.js to make your site faster
 
-tools of the trade, everythin is free
-- crux: chrome user experience report. lets you know how fast your site is.
-- treo: graphical way of looking at the data that crux lacks. for early annayses of the sit, spy on other sites.
-- dev tools
-- webpagetest: old but the rules are still good, like hyper version of dev tools
+Tools of the trade, everything is free:
+- CrUX: Chrome User Experience Report, lets you know how fast your site is.
+- Treo: graphical way of looking at the data that CrUX lacks; for early analysis of the site and spying on other sites.
 
+DevTools.
+- WebPageTest: old but the rules are still good, like a hyper-version of DevTools.
 
-the metrics that matter
-- agree on what youre benchmarking
-  - which number on which dashboard youre agreeing on
-- recomended: core web vitals very ellagant, imperfect, most ellegand to measure performance
-- how quickly can you see the page (lcp)
-- iinteractive inp
-- do things move cls
+The metrics that matter:
+- Agree on what you’re benchmarking and which number on which dashboard you’re agreeing on.
+- Recommended: Core Web Vitals — very elegant, imperfect, the most elegant way to measure performance.
+- How quickly you can see the page (LCP).
+- Interactive (INP).
+- Do things move (CLS).
 
-enabler metrics
-- time to first byte: its a milestone timing
-  - bad first byte website is bad
-  - fast, wont notice
-  - its a blackhole, because there are alot of thing to do to optimise this
-- domcontentloaded
-  - single page app, youll have to lean on crux
-  - all your defferd JS is finished running
-  - there is no good metric, in seconds, for this
-  - good way for seeing app avaiboility and ointeractivity
+Enabler metrics:
+- Time to First Byte: it’s a milestone timing.
+- Bad first byte means a bad website.
+- If it’s fast, you won’t notice.
+- It’s a black hole because there are a lot of things to do to optimize this.
 
-the 75th percentile
-- make the site fast for 75% of users
-- 75% percentile is not ambicious, for BBC that would be 365 million users would not be happy
-- aim for p95, 95% percentile
+DOMContentLoaded:
+- For a single-page app you’ll have to lean on CrUX.
+- All your deferred JS is finished running.
+- There is no good metric, in seconds, for this.
+- Good for seeing app availability and interactivity.
 
-reliable, realistic, repeatable
-build, structure test ans share outputs
-test conditions
-- 4 options: urls, device types, connection speed and
--  know which urls to test, depends on your site
-  - some one unsubscribing, make those pages slower
-- test appropiatly for device types, mobile/ desktop
-- performace
-  - lighthouse not accurate, is might be 7 times faster inreality
-- most tools run too slowly
-  - lighthouse runs slow 4g, devices in europe could can run 5g
-- find a test result that comes close to where you want to be p75 p95
-- webpagetest
-  - run load of test at different connection speed, untill you get a test that match you audience, use that through the whole projedct as ..
+The 75th percentile:
+- Make the site fast for 75% of users.
+- 75th percentile is not ambitious; for the BBC that would mean 365 million users not happy.
+- Aim for p95, the 95th percentile.
+- Reliable, realistic, repeatable:
 
-most tools defauls are pessimistic, make it good for your audience
+Build, structure tests, and share outputs.  
+Test conditions:
+- Four options: URLs, device types, connection speed, and…
+- Know which URLs to test; it depends on your site.
+- Someone unsubscribing, make those pages slower.
+- Test appropriately for device types, mobile/desktop.
 
-globally this matters if you make a website global
--  tweak geoprhic loacl and test using brazil testing speeds 
+Performance:
+- Lighthouse not accurate; it might be seven times faster in reality.
+- Most tools run too slowly.
+- Lighthouse runs slow 4G; devices in Europe could run 5G.
+- Find a test result that comes close to where you want to be (p75 or p95).
 
-cold start scenarios
-- over focus on the worst case scenario
-- most tools have the poorest baseline
-- but its not the most user would experience
-- we test most paging with clear cache, but almost no user checks that box
-- its better to measure the first ever visit
-- 
+WebPageTest:
+- Run loads of tests at different connection speeds until you get a test that matches your audience, and use that through the whole project as your baseline.
+- Most tools’ defaults are pessimistic; make it good for your audience.
 
-test scenarios
-p25 represents diverse scenarios
+Globally this matters if you make a website global:
+- Tweak geographic location and test using Brazil testing speeds.
 
+Cold-start scenarios:
+- Over-focus on the worst-case scenario.
+- Most tools have the poorest baseline.
+- It’s not what most users would experience.
+- We test most pages with clear cache, but almost no user checks that box.
+- It’s better to measure the first-ever visit.
 
-dev tools
-- local storage
-- session storage
-- 
+Test scenarios:
+- p25 represents diverse scenarios.
 
-cookie banner
-- any tool off the sghelf gives you a coockie banner, test sees the banner multiple times.
-- in webpage test script pannel you can add a script to accept coockies, 
+DevTools:
+- Local storage.
+- Session storage.
 
-shopping cars
-- once per day would check a empty checkout page
-- in webpagetes only test the ceckout page if it has items inside
-- eben this isnt worthwile, cause the custemer would land on the checkout page without going to the product page
+Cookie banner:
+- Any off-the-shelf tool gives you a cookie banner; tests see the banner multiple times.
+- In WebPageTest’s script panel you can add a script to accept cookies.
 
-realistic test is faster, this would be a user journy
+Shopping carts:
+- Once per day you would check an empty checkout page.
+- In WebPageTest only test the checkout page if it has items inside.
+- Even this isn’t worthwhile because the customer would land on the checkout page without going to the product page.
 
-his experience, time to first byte shot through the roof
-this is back end problem not fronmt end.
-tried to replicate that in testing, but nothing would replicat the same result
-redirect on page
-he went through the page like an actual user
-and found the problem
-test just paste url and test then
-users go through redirects
+Realistic tests are faster; this should be a user journey.  
+His experience:
+- time to first byte shot through the roof.
+- This is a backend problem, not frontend.
+- Tried to replicate that in testing, but nothing matched.
+- Redirect on the page.
+- He went through the page like an actual user and found the problem.
+- Tests just paste the URL and run, but users go through redirects.
 
-single page apps
-harder to test because webpage cant test spa properly,
-youd have to test like a real user going through it,user journy
-in phone screenshot of how to make a more relistic webpage test
+Single-page apps:
+- Harder to test because WebPageTest can’t test SPA properly.
+- You have to test like a real user going through it, a user journey.
+- A phone screenshot showed how to make a more realistic WebPageTest.
 
-design test that suits your context
+Design tests that suit your context.
 
 https://csswizardry.com/services/
-
-
-
-
-
 
 
 ## Marcy Sutton Todd
 accesibilty and performance
 bit.ly/ally-perfnow2025
-
 marcysutton.com/accessibility-and-performance
 
-wat doet ze:
-seniot front end engineer
-testing accessibility, testing library, wonder blocks project
+She is a senior front-end engineer, testing accessibility, working with a testing library, and on the Wonder Blocks project.
 
-skeleton loaders
-- gray scale placeholders to show whats the end wil be
-accesibility trere, DOM maar voor accesibility, staat in de dev tools
+Skeleton loaders:
+- Gray-scale placeholders to show what the end will be.
 
-in eentsx file heeft ze script geschreven met aria dat uitgelezen wordt.
-de locale bepaald welke taal uitgelezen wordt
+Accessibility is there, the DOM exists for accessibility and appears in DevTools.
 
-key wcag mobile web success criteria, voor goede mobile sites
-van marcy opzoeken (dit is een deel)
-- use of color
-- bypass blockd
-- keyboard
-- link purpose
-- no keybaord trap
-- focus vidible
+In an .tsx file she wrote a script with ARIA that gets read out.
+The local area determines which language is read.
 
-kthe keystroke-level model for user...  paper van 1980
-- skip link
-- forced to inactive widgets
-- can you tab through a page
-- can user find keyboard shortcuts
+Key WCAG mobile web success criteria for good mobile sites (part of the list from Marcy):
+- Use of color
+- Bypass blocks
+- Keyboard
+- Link purpose
+- No keyboard trap
+- Focus visible
+- The keystroke-level model for user … a paper from 1980:
+- Skip link
+- Forced to inactive widgets
+- Can you tab through a page
+- Can users find keyboard shortcuts
 
-
-cybress otr jess for automated testing
+Cypress or Jest for automated testing.
 
 
 
@@ -198,78 +169,77 @@ cybress otr jess for automated testing
 big data, zero JS
 cross-browser virtual scrolling
 
-render performance concepts
-- border-box
-- vivible-boundary: limit area
-- screen viewport: where on the screen
+Render performance concepts:
+- Border-box
+- Visible-boundary: limit area
+- Screen viewport: where on the screen
 
-CSS trigers optimise CSS
-https://csstriggers.com/
-https://css-triggers.com/
+CSS triggers optimize CSS:
+- https://csstriggers.com/
+- https://css-triggers.com/
 
-lab measurement in dev tool bij performance en record button. doe je interaction en stop record.
+Lab measurement in DevTools using the Performance panel and the record button: do your interaction and stop recording.
 
-css property:
+CSS property:
 - contain
-  - contain: layout; 
-  - contain: paint; 
-  - contain: size; 
+- contain: layout
+- contain: paint
+- contain: size
 - content
 
-performance impact
-- skip child nodes fomr layouting
-- shield from outer layout
+Performance impact:
+- Skip child nodes from layouting
+- Shield from outer layout
 
-design impact
-- layout relative to border-box
+Design impact:
+- Layout relative to border-box
 
-layout
-to geuestimate kan je in dev recordfen en dan de page refreshen en kijken waar het paars is, dat kan je proberen te optimisen in css
-- in dev tools bij performance de record button klikken en stoppen nadat je interactei klaar is
-- laat paint weg in je record door width op 0 en overflow hidden en daarna recorden, dan neem je alleen layout op, alleen paars
+Layout:
+- To guesstimate, record in DevTools and refresh the page; look for the purple areas and try to optimize them in CSS.
+- In DevTools, click the Performance record button and stop after your interaction.
+- Remove paint in your recording by setting width to 0 and overflow hidden, then record again; this captures layout only (just purple).
 
-Paint
-- design impact: if you have something cut of, because you reduce the pain surface
-- 
+Paint:
+- Design impact: if you have something cut off, it’s because you reduce the paint surface.
 
-size not good performance impact, because you have to specify the height and width
+Size:
+- Not a good performance impact because you have to specify height and width.
 
-short hand
-contain: content; layout and paint
-contain: layout paint size
+Shorthand:
+- contain: content; layout and paint
+- contain: layout paint size
 
-content visibility supported in every browser easy to use
-is native ... scrolling without JS
+content-visibility is supported in every browser and easy to use.  
+It is native scrolling without JS.  
+You put it on an element and it can be recognized when it’s on screen; also height and width are tracked.
+Track the element, if it’s out of the viewport you can remove CSS.
 
-you put it on an element and it be be recognized if its on screen also height and with
-track element, if its out of viewport you can remove css example
+content-visibility: auto;  
+Promises everything layout, paint, and strict does.  
+Promises to detect nodes and remove CSS when it goes off-screen.
 
-content-visibility; auto;
-promises everything layout, paint and stict does
-promises to detec nodes, and removes CSS when it goes off screen
-
-contnent-visibility: auto
-contain-intrinsic-size: strict
+contain-intrinsic-size: strict.
 
 
 
 ## Ines Akrap
 google developer, sutainability, web performance specialist
-WSG images
--  do we need images
-- benefits
-- reporting
-- measuring impact
-- can we put this into practise
-  - she thinks we can
-  - with progressive enhancement
-  - perefers reduced motion, prefers-colo-scheme, data saving mode on, navigator.connection.downlink and battery API
-- carbon aware: electricity maps provides carbon intensity
+WSG images:
+- Do we need images?
+- Benefits
+- Reporting
+- Measuring impact
 
-API that changes based on user conditions: Asustainable internet for all - issue 9 summer 2025  
-van green web foundations
-de kleuren varanders van de website, de api checkt de conditions van elektriciteit hoe schoon het is, de website is anders afhankelijk van dat
+Can we put this into practice?  
+She thinks we can  
+With progressive enhancement
+prefers-reduced-motion, prefers-color-scheme, data-saving mode on, navigator.connection.downlink, and the Battery API
 
+Carbon-aware: Electricity Maps provides carbon intensity
+
+An API that changes based on user conditions: A Sustainable Internet for All – Issue 9, Summer 2025
+From Green Web Foundation.
+The colors of the website change, the API checks the electricity conditions and how clean it is, and the website is different depending on that.
 
 
 
@@ -278,123 +248,114 @@ interest in developer tooling
 get familier with modern tooling
 about diagnosing instead of fixing (debugging)
 
-1 Lesser known tools
-- insights plane in performance pannel (dev tools)
-- timespan reports also in dev tools lighthouse
-  - challenges, repeatibility, observability, continuity
-  - met recorder kan je een set van user interactions opnemen, en dan kan je replay gebruiken om het opniew af te spelen
-  - in performance panel kan je de set van interactions codify, om het na te doen, dit kan bv ook op github workflow
-  - site wide throttle, maar indiv throttle op alleen fotn bv kan je zien als er daar problemen zijn
-    - in de request conditions bij network in dev tools kan je ook kiezen voor 3g, 4g en 5g
-    - voor nu alleen in canary
+1: Lesser known tools
+- Insights pane in the Performance panel (DevTools).
+- Timespan reports in DevTools Lighthouse.
+- Challenges: repeatability, observability, continuity.
+- With Recorder you can capture a set of user interactions, then use Replay to run them again.
+- In the Performance panel you can codify a set of interactions to reproduce them; this can also run in a GitHub workflow.
+- Site-wide throttle exists, but individual throttling (for fonts, for example) lets you see isolated issues.
+- In Request Conditions under Network you can choose 3G, 4G, and 5G.
+  -For now only in Canary.
 
-2 State of performance debugging with AI
-uit de 5 step mile stap 4 en 5:
-- tool calling IA
+2: State of performance debugging with AI  
+From the 5-step mile, steps 4 and 5:
+- Tool-calling AI
 - Agentic AI
 
-AI assistent pannel in dev tools
-- explain the purpose, explain the slowness etc
-- met links in answers
+AI Assistant panel in DevTools:
+- Explain the purpose, explain slowness, etc.
+- Includes links in answers.
 
-3 code suggestions in dev tools, moet je zelf aan zetten in setting
+3: Code suggestions in DevTools
+- You must enable it manually in Settings.
+- Workspaces: in Sources you connect DevTools to your folders.
 
-workspaces, in sources connect je dev tools naar je folders
+4: Playwright / DevTools MCP server
+- DevTools MCP.
+  - mcp.json file in VS Code; VS Code becomes the MCP server.
+  - umaar.com / @umaar on X / UmarHansa on YouTube.
 
+First pass:
+- Instruct an LLM to continually go to your website.
+- Every page journey and user interaction.
+- Instruct the LLM to dump findings to an MD file:
+- Element selectors, journey steps.
 
-4 playwright / devtools MCP server
-devtools MCP
-mcp.json file in VSCode vscode is dan de mcp server
-umaar.com / @umaar on x / UmarHansa YT
+5: Lighthouse timespans
+Previously you could codify and run this in GitHub workflows, but you had to do it manually.  
+- Feature file (shown on a phone screenshot):
+- Let an LLM perform the test as that user.
+- High-level overview of where performance can be improved.
+- This is automated Lighthouse reports.
+  - Put it in a tool like Lighthouse CI, available on GitHub as an open-source project.
 
-first pass
-- instruct a LLM to continually go to your website
-  - every page journy user interaction
-- instruct LLm  to dump findings to md file
-  - elements selectors journey steps
--  ...
-
-5 lighthouse timepsans
-eerder codify en run in github workflows, maar je moet dat handmatig doen
-- Feature File: foto in telefoon
-  - laat een LLM de test uitvoeren als die user
-  - highlevel overview van waar perf verbeterd kan worden
-dit is automated lighthouse reports
-zet het in een tool als lighthous  ci, dit is op github als open source project
-
-6 automation github actions
-automated user testing
-dynamic perf prompts
-- afhankelijk van de pull request laat de prompts aangepast daaraan zijn, zodat getest wordt wat gesubmit wordt
-  - instruct wat getest moet worden, en geef aan wat gefaald moet worden
-
-Umar gaat de prompts die hij gebruikt delen
-
-in  github actions repost kan je aangeven waar het gesaved wordt
+6: Automation with GitHub Actions
+- Automated user testing.
+- Dynamic performance prompts:
+- Based on the pull request, prompts adjust so the test focuses on what was submitted.
+- Instruct what must be tested and what must fail.
 
 
+Umar will share the prompts he uses.
+
+In GitHub Actions repos you can specify where results are saved.
 
 
 ## Ethan Gardner
-full stack engineer,
-ethaangardner.com
+Full stack engineer — ethaangardner.com
 
-soft skills gaps in egineers:
-comm, teamwork, creativity& problem sloving, proj manage & organizatrion and documentation
-these stay with you through your carreer
+Soft-skills gaps in engineers:
+- Communication
+- Teamwork
+- Creativity & problem solving
+- Project management & organization
+- Documentation
+These stay with you throughout your career.
 
-communication & teamwork
-- dont say no, say not right now. the door stays open
-- think like a marketer, executive, sales person etc
-  - marketing opens new doors, performance keeps it open
-- making your message heard: if you cant measure it, you cant improve it
-  - measure: time on task, or user error rate
-- get to know you questions
-  - has there been friction working with engineers?
+Communication & teamwork
+- Don’t say no, say not right now — the door stays open.
+- Think like a marketer, executive, salesperson, etc.
+  - Marketing opens new doors, performance keeps them open.
+- Making your message heard: if you can’t measure it, you can’t improve it.
+  - Measure time on task or user error rate.
+- Get-to-know-you questions:
+  - Has there been friction working with engineers?
 
-creativity & problem solving
-- who are the competitors
-- product competitors, make a report, show your CEO where they are ranked on the list
-- people love when you solve problems for them / come with ideas
+Creativity & problem solving
+- Who are the competitors?
+- Product competitors — make a report and show your CEO where they are ranked.
+- People love when you solve problems for them or come with ideas.
 
 
-slow ads
-ads can load for a long time omdat het soms 100 requests moet maken
+Slow ads
+- Ads can load for a long time because they sometimes make 100 requests.
+
 
 Present a hypothesis
-we believe that ...
-so if we ...
-we will see ...
+- We believe that …
+- So if we …
+- We will see …
 
-voorbeeld ze haddeen partner A en B
-A gaf minder per add B meer.
-maar de respone van A blokeerde B waardoor minder geld binnen kwam van ads
-oplossing cut A en mischien zoek andere partners
-
-required reading: make numbers count
-
-miliseconds takes millions, but dont make sense
-
-team working agreement document
--  how to handle dissagreements
-- parameter of the relationships
-- expectations
-- when to reavaluate
-
-contributing.md files en how we work repo op github opzoeken
-
-op zijn website blog
-whar i do when im approached with a lighthouse score
-
-books:
-- get to the point, joe scharzberg
-- lisa marshal, smart talk
+Example: they had partner A and B.
+A paid less per ad, B paid more.
+But A’s response blocked B, so less ad money came through.
+Solution: cut A and maybe look for other partners.
+Required reading: Make Numbers Count.
+Milliseconds take millions, but don’t make sense.
+Team working agreement document
 
 
+How to handle disagreements
+- Parameters of the relationships
+- Expectations
+- When to re-evaluate
 
+Contributing.md files and “how we work” repos on GitHub to look up.
+On his website blog: “What I do when I’m approached with a Lighthouse score.”
 
-
-
-
+Books:
+- Get to the Point — Joe Schwarzberg
+- Smart Talk — Lisa Marshall
 
 
