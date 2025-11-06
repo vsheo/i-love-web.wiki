@@ -1,5 +1,69 @@
 # Spiekbrief
 
+## PORTFLOW
+### Methodisch handelen
+- s13: projectboard
+  - 3.1.1: omdat het gaat over het organiseren van een project volgens een gestructureerde workflow
+- s13: code & design review w2
+  - 3.4.1: 
+- s13: rest verbinding maken met directus api
+  - 3.1.2: laat zien dat je methodisch te werk gaat en best practices toepast
+- s14: project inrichting
+  - 3.1.1: project structureert, in overleg werkt en de development-lifecycle voorbereidt en organiseert
+- s14: styleguide
+  - 3.1.2: principes en standaarden toepast om een gestructureerde en bruikbare oplossing te realiseren
+
+### Samenwerken
+- s13: team afspraken
+  - 3.2.3: omdat het gaat over respectvol samenwerken, waarderen van diversiteit en gezamenlijk beslissingen nemen
+- s13: kampvuur sessie
+  - 3.2.1: gaat om het organiseren van samenwerking en het nadenken over efficiëntere werkprocessen
+- s14: code & design review w1
+  - 3.2.1
+- s14: standup
+  - 3.2.2: eigen resultaten als die van het team benoemt en deelt, en dit actief communiceert binnen het team
+- s15: refinement
+  - 3.2.1: organiseren van samenwerking, het vastleggen van processen en het signaleren van verbeterpunten om de efficiëntie te verhogen
+- s15: mentorschap
+  - 3.2.3: omdat het gaat om reflectie op je rol, rekening houden met anderen en respectvol handelen binnen een teamcontext
+- s15: code & design review w1
+  - 3.2.1: organiseren van samenwerking en het verbeteren van teamprocessen
+
+
+### Communiceren
+- s14: sprint review
+  - 3.3.1: actief luisteren, verifiëren van informatie en zorgen dat de boodschap correct wordt verwerkt en toegepast
+- s14: design critique
+  - 3.3.2: gaat om het overtuigend overbrengen van ontwerpkeuzes en het onderbouwen van je beslissingen aan belanghebbenden
+- s14: color generator
+- 3.3.3: gaat om het professioneel documenteren van werk, zorgen dat het team het kan gebruiken, en communiceren van oplossingen en voortgang
+
+
+### Probleemoplossend vermogen
+- s13: layouts & components
+  - 3.4.3: Bedenkt en implementeert complexe frontend code
+- s14: datamodel
+  - 3.4.1: analyse en oplossingsrichting en 3.4.2: schetsen van gedachten en processen
+- s15: techstack beargumentatie
+  - 3.4.1 & 3.4.2: 
+- s14: color generator
+  - 3.4.1 & 3.4.3: 3.4.1 en 3.4.3, omdat je een probleem analyseert, een systematische oplossing bedenkt en implementeert die zowel efficiënt als herbruikbaar
+
+
+### Lerend vermogen
+- s13: creative coding & inspiratie
+  - 3.5.2: omdat je de geleerde materie zelfstandig toepast, ervaring opdoet, problemen analyseert en jezelf voorbereidt om dit beter te doen in de toekomst
+- s13: living standards
+  - 3.5.2, omdat je nieuwe kennis zelfstandig onderzoekt, eigen maakt, toepast en documenteert voor toekomstig gebruik
+- s14: svelte principe gist
+  - 3.5.2: omdat je zelfstandig materie onderzoekt, eigen maakt, documenteert en reflecteert op verdere toepassing
+- s15: performance now
+  - 3.5.1, omdat je internationale vakontwikkelingen volgt, informatie verwerkt en keuzes maakt om je eigen kennis en vaardigheden verder te ontwikkelen
+
+
+
+
+
 ## Methodisch handelen
 ### 3.1.1 Richt in overleg projecten in volgens de development-lifecycle.
 - [user-story](https://github.com/fdnd-agency/designingforrecognition/issues/73)
