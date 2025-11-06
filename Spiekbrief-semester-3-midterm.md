@@ -40,12 +40,20 @@
 - als ik niet aanwezzig kan zijn, dan meld ik dat optijd
 
 
+
 ## Communiceren
 ### 3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
+- [sprint review notes](https://docs.google.com/document/d/16YHfHRR1KZUtSo1DnBd9UUtTft9ifPG6e_3LImPG0Nk/edit?tab=t.0)\
+- debriefing in downloads
 
 ### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
+- [codepen playground area waar teamleden kunnen oefenen/kijken hoe onze kleuren werken](https://codepen.io/vrsh/pen/GgoNRgZ?editors=0100)
+- [frameworks samenvatting instalatie & project inrichting](https://github.com/vsheo/jam-staq-stakk-and-stack-archive/wiki)
+  - [framework UX & DX plus en min punten](https://gist.github.com/vsheo)
 
 ### 3.3.3 Documenteert op professionele wijze en bespreekt voortgang binnen het team.
+- [testing issues](https://github.com/fdnd-agency/designingforrecognition/issues/63)
+  - documenteerd de problemen en hoe ik die opgelost heb
 
 
 
