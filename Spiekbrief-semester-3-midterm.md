@@ -59,16 +59,38 @@
 
 ## Probleemoplossend vermogen
 ### 3.4.1 Analyseert een vraag, signaleert knelpunten en kiest onderbouwd een oplossingsrichting.
+- [directus add html elementen aan tekst](https://github.com/fdnd-agency/designingforrecognition/issues/76)
 
 ### 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
+- [shets 1](https://github.com/fdnd-agency/designingforrecognition/issues/3#issuecomment-3325437106)
+- [schets 2](https://github.com/fdnd-agency/designingforrecognition/issues/16#issuecomment-3325440878)
+- [schets 3](https://github.com/fdnd-agency/designingforrecognition/issues/19)
+- [schets 4](https://github.com/fdnd-agency/designingforrecognition/issues/33)
 
 ### 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
+- [component](https://github.com/fdnd-agency/designingforrecognition/blob/dev/src/lib/components/ContainerProjectCard.svelte)
+- [CSS: color function & color-mix](https://github.com/fdnd-agency/designingforrecognition/blob/dev/static/styles/styleguide.css)
+- [index.js export](https://github.com/fdnd-agency/designingforrecognition/blob/dev/src/lib/index.js)
+  - [page import](https://github.com/fdnd-agency/designingforrecognition/blob/dev/src/routes/%2Bpage.svelte)
+
 
 
 ## Lerend vermogen
 ### 3.5.1 Volgt aangeboden internationale ontwikkelingen in het vakgebied en maakt onder begeleiding keuzes over eigen ontwikkeling.
+- [perf now bijgewoond en aantekeningen gemaakt zodat ik later zelf verder kan onderzoeken](https://github.com/vsheo/i-love-web/wiki/performance-now-dag-1)
+- [materie eigen gemaakt CSS](https://github.com/fdnd-agency/designingforrecognition/issues/35)
+- [materie eigen gemaakt svelte structuur](https://github.com/fdnd-agency/designingforrecognition/issues/19)
+  - [samenvatting mappen en files](https://github.com/vsheo/your-tribe-for-life-profile-card/issues/21)
+- [corner-shape uitgezocht](https://codepen.io/vrsh/pen/bNEGMJO)
+  - [wiki samenvatting](https://github.com/vsheo/i-love-web/wiki/Living-standards-S14)
+
 
 ### 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
+- [frameworks opzetten samenvattingen](https://github.com/vsheo/jam-staq-stakk-and-stack-archive/wiki)
+- [codepen nav to id](https://codepen.io/vrsh/pen/myVKYWp)
+- [codepen intersection ob vb](https://codepen.io/vrsh/pen/myVWJJL)
+- [codepen form voorbeeld](https://codepen.io/vrsh/pen/dPGOOWQ)
+- [codepen slider vb](https://codepen.io/vrsh/pen/Ggojboj)
 
 ### 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
 
