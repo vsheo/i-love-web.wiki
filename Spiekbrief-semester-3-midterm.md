@@ -2,18 +2,42 @@
 
 ## Methodisch handelen
 ### 3.1.1 Richt in overleg projecten in volgens de development-lifecycle.
+- [user-story](https://github.com/fdnd-agency/designingforrecognition/issues/73)
+- [user-story](https://github.com/fdnd-agency/designingforrecognition/issues/13)
+  - in subissues is dlc
+- [pull request](https://github.com/fdnd-agency/designingforrecognition/pull/81)
 
 ### 3.1.2 Combineert onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
+- [sveltekit structuur](https://github.com/fdnd-agency/designingforrecognition/issues/19)
+  - [profile card structuur](https://github.com/vsheo/your-tribe-for-life-profile-card/issues/21)
+- [mappen structuur na feedback](https://github.com/fdnd-agency/designingforrecognition/issues/44)
+- [dry code: colors](https://github.com/fdnd-agency/designingforrecognition/issues/35)
+
 
 ### 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
+- [component testing 1](https://github.com/fdnd-agency/designingforrecognition/issues/63)
+- [component testing 2](https://github.com/fdnd-agency/designingforrecognition/issues/71)
+- [PR team heeft component getest en ik heb feedback verwerkt](https://github.com/fdnd-agency/designingforrecognition/pull/65)
+
 
 
 ## Samenwerken
 ### 3.2.1 Organiseert samenwerking en signaleert verbeterpunten op gebied van efficiëntie en effectiviteit.
+- [issues toewijzen](https://github.com/orgs/fdnd-agency/projects/81/views/1)
+  - [issues toewijzen](https://github.com/fdnd-agency/designingforrecognition/blob/dev/CONTRIBUTING.md#issues-toegewezen)
+- [feedback PR 1](https://github.com/fdnd-agency/designingforrecognition/pull/79)
+- [feedback PR 2](https://github.com/fdnd-agency/designingforrecognition/pull/83)
+- [feedback PR 3](https://github.com/fdnd-agency/designingforrecognition/pull/80)
+
 
 ### 3.2.2 Draagt verantwoording voor eigen resultaten, benoemt teamresultaten en informeert belanghebbenden over de voortgang.
+- [goede uitleg van wat ik doe](https://github.com/fdnd-agency/designingforrecognition/issues/35)
+- [datamap](https://github.com/fdnd-agency/designingforrecognition/issues/33)
 
 ### 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
+- ines ik vaak stil als ik en mikiyas aan het overleggen/discusieren zijn. ik vraag dan regelmatig wat ines ervan vindt en dan geeft ze wel haar mening
+- ik praat respectvol men mijn teamleden
+- als ik niet aanwezzig kan zijn, dan meld ik dat optijd
 
 
 ## Communiceren
