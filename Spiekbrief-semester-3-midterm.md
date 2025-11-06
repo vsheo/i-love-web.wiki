@@ -93,5 +93,5 @@
 - [codepen slider vb](https://codepen.io/vrsh/pen/Ggojboj)
 
 ### 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
-
+- [mentor reflectie](https://github.com/vsheo/i-love-web/wiki/sprint-15-checkout-4#mentor-feedback)
 
