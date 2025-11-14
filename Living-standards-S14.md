@@ -1,4 +1,4 @@
-Corner-shape
+# Corner-shape
 
 [corner-shape](https://css-tricks.com/what-can-we-actually-do-with-corner-shape/)
 is een CSS-property die samenwerkt met border-radius. Zonder border-radius heeft corner-shape geen effect.
