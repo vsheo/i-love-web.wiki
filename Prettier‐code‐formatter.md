@@ -3,11 +3,12 @@ In this gist, I will explain how I set up the Prettier code formatter for my gro
 
 
 ## [Install prettier](https://prettier.io/docs/install)
+- This command installs the Prettier dependency in our project. You can see it added to our package.json file. Once the updated `package.json` is pushed to GitHub, all new team members will automatically install it when they run npm install.
+- If you already have a local clone of the project, you’ll need to run `git pull` to fetch the updated `package.json`, and then run `npm install` again.
+
 ```console
 npm install --save-dev --save-exact prettier
 ```
-- This command installs the Prettier dependency in our project. You can see it added to our package.json file. Once the updated `package.json` is pushed to GitHub, all new team members will automatically install it when they run npm install.
-- If you already have a local clone of the project, you’ll need to run `git pull` to fetch the updated `package.json`, and then run `npm install` again.
 
 If you already have a `prettierrc` file and a `prettierignore` file, you can skip these steps.
 When setting up a Svelte project, the CLI gives you the option to add prettier to your project. If you chose this option, you probably already have these files.
