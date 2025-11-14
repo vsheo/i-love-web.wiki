@@ -3,7 +3,7 @@ In this gist, I will explain how I set up the Prettier code formatter for my gro
 
 
 ## [Install prettier](https://prettier.io/docs/install)
-```
+```console
 npm install --save-dev --save-exact prettier
 ```
 - This command installs the Prettier dependency in our project. You can see it added to our package.json file. Once the updated `package.json` is pushed to GitHub, all new team members will automatically install it when they run npm install.
@@ -11,29 +11,29 @@ npm install --save-dev --save-exact prettier
 
 If you already have a `prettierrc` file and a `prettierignore` file, you can skip these steps.
 When setting up a Svelte project, the CLI gives you the option to add prettier to your project. If you chose this option, you probably already have these files.
-```
+```console
 node --eval "fs.writeFileSync('.prettierrc','{}\n')"
 ```
-```
+```console
 node --eval "fs.writeFileSync('.prettierignore','# Ignore artifacts:\nbuild\ncoverage\n')"
 ```
 
 
 ## Formating with prettier
 To format all files in our project, run:  
-```
+```console
 npx prettier . --write
 ```  
 This will format all supported files in the project, except for the ones listed in `.prettierignore`  
 Note that this may take a while for larger projects.
 
 You can also format only specific files, for example:  
-```
+```console
 npx prettier --write src/lib/components/Button.svelte
 ```
 
 Prettier check  
-```
+```console
 npx prettier . --check
 ```
 This checks if all files in the project are formatted. It does not format them.  
@@ -48,11 +48,11 @@ This achieves the same without requiring team members or future members to confi
 
 ### [prettier code formatter for team projects](https://www.digitalocean.com/community/tutorials/how-to-format-code-with-prettier-in-visual-studio-code#configure-prettier-for-team-environments)
 first make a folder named:
-```
+```console
 .vscode
 ```
 in that folder add this file:
-```
+```console
 settings.json
 ```
 in this file add the following code:
@@ -66,7 +66,7 @@ in this file add the following code:
 
 ## after installing Prettier
 After setting this up in my project, I noticed that the formatter did not run automatically. I had to format everything manually using:
-```
+```console
 npx prettier . --write
 ```
 This confirmed that Prettier was correctly installed, but it was not formatting on save.
@@ -78,7 +78,7 @@ We already enable this feature in `.vscode/settings.json`, but because vscode us
 ### solution
 Open VS Code settings using the shortcut: `Ctrl , +`
 Search for 
-```
+```console
 editor: format on save
 ```
 and enable this option.  
@@ -92,12 +92,12 @@ If I figure it out in the future, I will update this.
 In your `.prettierrc` file, you can add this under `overrides => options` to override the default settings:
 
 The [`printWidth`](https://stackoverflow.com/questions/53342961/how-to-force-prettier-html-formatting-to-format-tags-in-one-line) option tells Prettier when to insert line breaks. This example sets it to 140 characters, which is wide enough to keep img and source tags on a single line.
-```
+```console
 "printWidth": 140
 ```
 
 To prevent prettier from adding semicolons, `;`, in JavaScript, you can add the following setting
-```
+```console
 "semi": false
 ```
 
@@ -142,17 +142,16 @@ Now, every time you save a file manually, `Ctrl+S`, that file will be formatted.
 Note: This setup does not automatically format your code on Auto Save.
 
 If you forget to save files manually, you can check which files have to be formatted by running:
-```
+```console
 npx prettier . --check
 ```
 Then, you can format those files either by manually saving them, `Ctrl+S`, or via the command line:
-```
+```console
 npx prettier --write {path to file}
-
 ```
 
 Or format the entire project at once:
-```
+```console
 npx prettier . --write
 ```
 This option will take the longest.
