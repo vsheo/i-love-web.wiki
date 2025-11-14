@@ -32,8 +32,8 @@ bijvoorbeeld met:
 - border-radius: 25% 10%;
 
 
-## Interactie & animatie
-### Pseudo-elementen
+
+## Pseudo-elementen
 Met `::before` en `::after` kan je extra lagen toevoegen aan hetzelfde element. Die pseudo-elementen kunnen hun eigen corner-shape krijgen, zodat je verschillende combinaties en creatieve vormen kan maken.
 
 <img width="452" height="344" alt="image" src="https://github.com/user-attachments/assets/251d3374-5528-4d6b-a9db-23720eeba491" />
