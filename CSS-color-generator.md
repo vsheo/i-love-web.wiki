@@ -92,6 +92,8 @@ Als we dit gebruiken dan komt er veel herhling voor, dat zie je pas als je meer 
 	--neutral-light-2: oklch(from var(--neutral) calc(l + 0.2) c h);
 }
 ```  
+<img width="791" height="400" alt="image" src="https://github.com/user-attachments/assets/4bfac85e-1aaf-4a41-97e5-6d9052e0f22a" />
+
 
 Gelukkig is er met puur CSS een oplosssing hiervoor:  
 ```CSS
@@ -163,3 +165,8 @@ Dit lijkt in de browser precies hetzelfde als de vorige, maar in code zijn er 3 
 	</li>
 </ul>
 ```
+
+## Oplossing
+### SCSS
+
+### Svelte
