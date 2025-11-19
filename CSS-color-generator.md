@@ -1,0 +1,66 @@
+# Generate a color palette with CSS
+In deze blog zal ik uitleggen hoe ik CSS color function, [color()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/color)en ralative values gebruik om een color pallete te genereren
+
+
+## Wat is color function en wat kan je ermee?
+[uit dit artikel](https://ishadeed.com/article/css-relative-colors/#hsl-colors) heb ik geleerd hoe je color function kan gebruiken om kleuren te veranderen.  
+wat het doet is, het neemt een kleur, op die kleur kan je de individuele waarden aanpassen.  
+voor hsl color function ziet de syntax er zo ui:  
+```CSS
+hsl(from 'origin-color' h s l)
+```  
+als je h s l uit schrijft dan blijven de waarde hetzelfde, als je het vervangt met een getal dan veranderd alleen die waarde naar het nieuw getal
+bijvoorbeeld, hier  verander ik de hue waardoor mn kleur veranderd:  
+```CSS
+background-color: hsl(from #9333ea 20 s l);
+```  
+als je lichtere of donkere versie van dezelfde kleur wilt maken dan hoef je de lightness waarde aanpassen:  
+```CSS
+/* Darker */
+background-color: hsl(from #9333ea h s calc(l - 20));
+/* Lighter*/
+background-color: hsl(from #9333ea h s calc(l + 20));
+```
+Hier heb ik calc gebruikt om te berekenen hoeveel donkerder en lighter de l waarde koet worden.  
+1 = is was het was en daarop tellen we op of af voor lichter en donkerder.  
+
+mischien heb je al opgemerkt, maar we geven nu een hex color code mee, en veranderen de lightness waarde.
+Hoe kan dat?  
+de hsl() color function zet zelf de kleur om naar hsl en veranderd daarna de l waarde
+
+Dit werkt ook voor kleuren in andere formaten
+```CSS
+/* hsl */
+background-color: hsl(from hsl(201, 72%, 18%) h s calc(l + 20));
+/* oklch */
+background-color: hsl(from oklch(69.58% 0.16 55.54) h s calc(l + 20));
+```
+
+dit kunnen we doen met hsl() maar ook met [oklch()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklch), voorbeeld:  
+```CSS
+background-color: oklch(from #9333ea calc(l + 20) c h);
+```  
+
+*bij hsl is in de browser srgb als je over de kleur hovert, maar bij oklch staat er wel oklch*  
+<img width="504" height="105" alt="image" src="https://github.com/user-attachments/assets/d784ec2e-140b-4143-94b7-8fda0416d027" />  
+<img width="504" height="105" alt="image" src="https://github.com/user-attachments/assets/484fd54c-fedd-494d-abeb-198604dd536c" />
+
+oklch heeft meer waardes tussen de kleuren waardoor de lichtere en donkere variaties mooier eruit zien omdat ze niet te vel of donker worden.  
+in deze blog/tutorial zal ik verder gaan met oklch.
+
+
+## Custom properties
+om in een project overal de color function uit te schreven is veel schrijf werk, en moeilijk te onderhouden.
+met custom properties kunnen we dat makkelijker maken.
+bijvoorbeeld:  
+```CSS
+:root {
+    --primary: oklch(32.79% 0.063 237.53);
+    --primary-light: oklch(from var(--primary) calc(l + 0.1) c h);
+}
+
+div {
+  background-color: var(--primary-light);
+```  
+
+op deze schrijf wijze kan je veel makkelijker de kleuren gebruiken, en als je de --primary kleur veranderd, dan veranderen alle kleur variaties
