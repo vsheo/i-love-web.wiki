@@ -62,5 +62,10 @@ bijvoorbeeld:
 div {
   background-color: var(--primary-light);
 ```  
+<img width="791" height="155" alt="image" src="https://github.com/user-attachments/assets/2545aaea-3cc6-47fe-95ce-492d92576d61" />
 
-op deze schrijf wijze kan je veel makkelijker de kleuren gebruiken, en als je de --primary kleur veranderd, dan veranderen alle kleur variaties
+
+op deze schrijf wijze kan je veel makkelijker de kleuren gebruiken, en als je de --primary kleur veranderd, dan veranderen alle kleur variaties.
+
+
+## Don't repeat yourself
