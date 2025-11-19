@@ -69,3 +69,97 @@ op deze schrijf wijze kan je veel makkelijker de kleuren gebruiken, en als je de
 
 
 ## Don't repeat yourself
+Als we dit gebruiken dan komt er veel herhling voor, dat zie je pas als je meer kleuren/ kleuren variaties gaat toevoegen:  
+```CSS
+:root {
+	--primary: oklch(32.79% 0.063 237.53);
+	--secondary: oklch(0.6073 0.1939 31.79);
+	--neutral: oklch(0.7 0.2358 326.14);
+
+	--primary-dark-2: oklch(from var(--primary) calc(l - 0.1) c h);
+	--primary-dark-1: oklch(from var(--primary) calc(l - 0.05) c h);
+	--primary-light-1: oklch(from var(--primary) calc(l + 0.1) c h);
+	--primary-light-2: oklch(from var(--primary) calc(l + 0.2) c h);
+
+	--secondary-dark-2: oklch(from var(--secondary) calc(l - 0.1) c h);
+	--secondary-dark-1: oklch(from var(--secondary) calc(l - 0.05) c h);
+	--secondary-light-1: oklch(from var(--secondary) calc(l + 0.1) c h);
+	--secondary-light-2: oklch(from var(--secondary) calc(l + 0.2) c h);
+
+	--neutral-dark-2: oklch(from var(--neutral) calc(l - 0.1) c h);
+	--neutral-dark-1: oklch(from var(--neutral) calc(l - 0.05) c h);
+	--neutral-light-1: oklch(from var(--neutral) calc(l + 0.1) c h);
+	--neutral-light-2: oklch(from var(--neutral) calc(l + 0.2) c h);
+}
+```  
+
+Gelukkig is er met puur CSS een oplosssing hiervoor:  
+```CSS
+:root {
+	--primary: oklch(32.79% 0.063 237.53);
+	--secondary: oklch(0.6073 0.1939 31.79);
+	--neutral: oklch(0.7 0.2358 326.14);
+}
+
+.primary,
+.secondary,
+.neutral {
+	--dark-2: oklch(from var(--color) calc(l - 0.1) c h);
+	--dark-1: oklch(from var(--color) calc(l - 0.05) c h);
+	--light-1: oklch(from var(--color) calc(l + 0.1) c h);
+	--light-2: oklch(from var(--color) calc(l + 0.2) c h);
+}
+
+.primary {
+	--color: var(--primary);
+}
+
+.secondary {
+	--color: var(--secondary);
+}
+
+.neutral {
+	--color: var(--neutral);
+}
+```
+```HTML
+<ul class="primary">
+	<li>
+		<h2>Primary</h2>
+	</li>
+	<li>
+		<div></div>
+	</li>
+	<li>
+		<div></div>
+	</li>
+	<li>
+		<div></div>
+	</li>
+	<li>
+		<div></div>
+	</li>
+	<li>
+		<div></div>
+	</li>
+</ul>
+```  
+Dit lijkt in de browser precies hetzelfde als de vorige, maar in code zijn er 3 nadelen:
+- je moet nu in HTML een class toevoegen
+- en de kleur variaties voor alle kleuren zullen allemaal `--dark-2`, `--dark-1`, `--light-1`, `--light-2` zijn, de class in HTML bepaald de kleur die getoont wordt.
+- omdat de classes, voor de variaties, allemaal dezelfde namen heben, kan je maar 1 toevoegen per container.
+  - dus aan je container geef je `primary` mee, dan kan je in die container alle variaties van `primary` gebruiken, en de hoofd kleuren: `--primary`, `--secondairy`, `--neutral`.
+  - als je in je container een element een nieuw class geeft dan kan je op die container en alles daarin wel de kleur variaties van een ander gebruiken
+```HTML
+<ul class="primary">
+	<li>
+		<h2>Primary</h2>
+	</li>
+	<li>
+		<div></div>
+	</li>
+	<li class="secondary">
+		<div></div>
+	</li>
+</ul>
+```
