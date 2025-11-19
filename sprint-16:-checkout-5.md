@@ -1,7 +1,9 @@
 # 19/11/2025
 Workshop over typograophy
 antwoorden op de 8 vragen:  
-![font-answers](https://github.com/user-attachments/assets/c356f3d9-d581-4d04-b253-9cbbbf9941e4)
+<img width="500" height="500" alt="dev-lifecycle" src="https://github.com/user-attachments/assets/c356f3d9-d581-4d04-b253-9cbbbf9941e4" />  
+
+
 
 
 meer over fonts, text en fragmentation attributen in CSS:
