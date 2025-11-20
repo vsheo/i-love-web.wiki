@@ -167,8 +167,7 @@ Dit lijkt in de browser precies hetzelfde als de vorige, maar in code zijn er 3 
 ```
 
 ## Oplossing
-### SCSS
-de eerste oplossing die ik heb gevonden was SCCS, hier kan je een loop maken om alle kleur varianten te maken. elke kleur krijgt zijn eigen custom property, waardoor je niet Met classes hoeft te werken.  
+de die ik heb gevonden was SCCS, hier kan je een loop maken om alle kleur varianten te maken. elke kleur krijgt zijn eigen custom property, waardoor je niet Met classes hoeft te werken.  
 voorbeeld:  
 ```SCSS
 // Original colors
@@ -305,11 +304,26 @@ omdat dit een fallback is zal ik in de color-mix hsl gebruken:
 	--color: var(--neutral);
 }
 ```
+oklch():  
+<img width="791" height="400" alt="oklch()" src="https://github.com/user-attachments/assets/553fa509-49f5-4c2d-baac-82b8f474507c" />  
+<img width="500" height="100" alt="oklch-inspector" src="https://github.com/user-attachments/assets/047863f2-f2fc-49f9-9e7d-a7835fcc35c8" />
+
+
+hsl():  
+<img width="791" height="400" alt="hsl()" src="https://github.com/user-attachments/assets/2753aed3-3988-4740-a338-f4b04cebb31b" />  
+<img width="500" height="100" alt="hsl-inspector" src="https://github.com/user-attachments/assets/5ad47693-5600-4f29-bea9-2d059cf6ed1c" />
+
+
+color-mix():  
+<img width="791" height="400" alt="color-mix()" src="https://github.com/user-attachments/assets/03cff033-ccbf-42fc-ab54-65761aa7a558" />  
+<img width="500" height="100" alt="color-mix-inspector" src="https://github.com/user-attachments/assets/a5088fc5-44e1-4055-875e-a631e1cc3bf4" />
+
 
 het enig nadeel van color-mix is dat het percentages neemt om 2 kleuren te mixen, waardoor je minder controle hebt over de varianten.  
 in hsl() en oklch() kan je specifiek aangeven welke waarden veranderen.
 
 Sinds color-mix() en en hsl() beide hsl terug geven zou ik uit deze 2 alleen color-mix() gebruiken, en oklch() als enhancement.
+
 
 ## conclusie
 als je op deze manier de kleuren genereet dan is het heel makkelijk om je kleuren aan te passen  
