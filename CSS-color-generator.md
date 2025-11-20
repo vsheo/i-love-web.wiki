@@ -203,7 +203,7 @@ $variants: (
 }
 ```
 
-* I tried to replicate this loop in Vue and Svelte, but unfortunately, it’s not possible to loop over CSS in those files. A missed opportunity, if you ask me *
+*I tried to replicate this loop in Vue and Svelte, but unfortunately, it’s not possible to loop over CSS in those files. A missed opportunity, if you ask me*
 
 ## Progressive Enhanced
 ### hsl & oklch
@@ -321,10 +321,10 @@ color-mix():
 <img width="500" height="100" alt="color-mix-inspector" src="https://github.com/user-attachments/assets/a5088fc5-44e1-4055-875e-a631e1cc3bf4" />
 
 
-het enig nadeel van color-mix is dat het percentages neemt om 2 kleuren te mixen, waardoor je minder controle hebt over de varianten.  
-in hsl() en oklch() kan je specifiek aangeven welke waarden veranderen.
+The only downside of color-mix is that it uses percentages to mix two colors, giving you less control over the variants.
+With hsl() and oklch(), you can specify exactly which values to change.
 
-Sinds color-mix() en en hsl() beide hsl terug geven zou ik uit deze 2 alleen color-mix() gebruiken, en oklch() als enhancement.
+Since both color-mix() and hsl() return HSL, I would use only color-mix() from these two, and use OKLCH as an enhancement.
 
 
 ## Summary
