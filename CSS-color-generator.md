@@ -309,6 +309,27 @@ omdat dit een fallback is zal ik in de color-mix hsl gebruken:
 het enig nadeel van color-mix is dat het percentages neemt om 2 kleuren te mixen, waardoor je minder controle hebt over de varianten.  
 in hsl() en oklch() kan je specifiek aangeven welke waarden veranderen.
 
+Sinds color-mix() en en hsl() beide hsl terug geven zou ik uit deze 2 alleen color-mix() gebruiken, en oklch() als enhancement.
+
+## conclusie
+als je op deze manier de kleuren genereet dan is het heel makkelijk om je kleuren aan te passen  
+toevoegen van kleuren is ook heel simpel je hebt alleenm dit nodig:  
+```CSS
+:root {
+	--new-color: #0d3951;
+}
+
+.new-color{
+	--color: var(--new-color);
+}
+```  
+4 regels code geeft je dan, met alleen color-mix() en oklch():
+4 oklch kleuren, 4 hsl kleuren als fall back.  
+als je alles zou uitschrijven kom je op 2 keer zoveel regels code uit
+
+Het nadeel is dat je dan met classes in HTMl en dezelfde custom property voor alle kleuren moet werken.  
+Maar dit kan je oplossen met een loop in SCSS waardoor al deze kleur variaties gemaakt worden met hun eigen custom property name
+
 ## Codepen:
 - [color function - CSS](https://codepen.io/vrsh/pen/MYyvWBX?editors=0100)
 - [color function - SCSS](https://codepen.io/vrsh/pen/gbrxWyN?editors=0100)
