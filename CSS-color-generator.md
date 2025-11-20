@@ -1,34 +1,34 @@
 # Generate a color palette with CSS
-In deze blog zal ik uitleggen hoe ik CSS color function, [color()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/color)en ralative values gebruik om een color pallete te genereren
+In this blog, I will explain how I use the CSS color function, [color()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/color) and relative values to generate a color palette.
 
 
 ## Wat is color function en wat kan je ermee?
-[uit dit artikel](https://ishadeed.com/article/css-relative-colors/#hsl-colors) heb ik geleerd hoe je color function kan gebruiken om kleuren te veranderen.  
-wat het doet is, het neemt een kleur, op die kleur kan je de individuele waarden aanpassen.  
-voor hsl color function ziet de syntax er zo ui:  
+[From this article](https://ishadeed.com/article/css-relative-colors/#hsl-colors) I learned how to use the color() function to modify colors.  
+What it does is take a color, and then you can adjust its individual values.  
+For the HSL color function, the syntax looks like this:  
 ```CSS
 hsl(from 'origin-color' h s l)
 ```  
-als je h s l uit schrijft dan blijven de waarde hetzelfde, als je het vervangt met een getal dan veranderd alleen die waarde naar het nieuw getal
-bijvoorbeeld, hier  verander ik de hue waardoor mn kleur veranderd:  
+If you write out H, S, and L, the values stay the same. If you replace one with a number, only that value changes to the new number.
+For example, here I change the hue, which alters my color:  
 ```CSS
 background-color: hsl(from #9333ea 20 s l);
 ```  
-als je lichtere of donkere versie van dezelfde kleur wilt maken dan hoef je de lightness waarde aanpassen:  
+If you want to create a lighter or darker version of the same color, you just need to adjust the lightness value:  
 ```CSS
 /* Darker */
 background-color: hsl(from #9333ea h s calc(l - 20));
 /* Lighter*/
 background-color: hsl(from #9333ea h s calc(l + 20));
 ```
-Hier heb ik calc gebruikt om te berekenen hoeveel donkerder en lighter de l waarde koet worden.  
-1 = is was het was en daarop tellen we op of af voor lichter en donkerder.  
+Here, I used calc() to calculate how much lighter or darker the L value should be.  
+1 = the original value, and we add or subtract from it to make it lighter or darker.  
 
-mischien heb je al opgemerkt, maar we geven nu een hex color code mee, en veranderen de lightness waarde.
-Hoe kan dat?  
-de hsl() color function zet zelf de kleur om naar hsl en veranderd daarna de l waarde
+You might have noticed, but now we’re passing a hex color code and changing the lightness value.
+How is that possible?
+The hsl() color function automatically converts the color to HSL and then changes the L value.
 
-Dit werkt ook voor kleuren in andere formaten
+This also works for colors in other color formats:
 ```CSS
 /* hsl */
 background-color: hsl(from hsl(201, 72%, 18%) h s calc(l + 20));
@@ -36,23 +36,24 @@ background-color: hsl(from hsl(201, 72%, 18%) h s calc(l + 20));
 background-color: hsl(from oklch(69.58% 0.16 55.54) h s calc(l + 20));
 ```
 
-dit kunnen we doen met hsl() maar ook met [oklch()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklch), voorbeeld:  
+We can do this with hsl(), but also with [oklch()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklch)  
+for example:  
 ```CSS
 background-color: oklch(from #9333ea calc(l + 20) c h);
 ```  
 
-*bij hsl is in de browser srgb als je over de kleur hovert, maar bij oklch staat er wel oklch*  
+*In HSL, the browser shows srgb when you hover over the color, but in OKLCH, it actually shows oklch*  
 <img width="504" height="105" alt="image" src="https://github.com/user-attachments/assets/d784ec2e-140b-4143-94b7-8fda0416d027" />  
 <img width="504" height="105" alt="image" src="https://github.com/user-attachments/assets/484fd54c-fedd-494d-abeb-198604dd536c" />
 
-oklch heeft meer waardes tussen de kleuren waardoor de lichtere en donkere variaties mooier eruit zien omdat ze niet te vel of donker worden.  
-in deze blog/tutorial zal ik verder gaan met oklch.
+OKLCH has more values between colors, which makes lighter and darker variations look nicer because they don’t become too bright or too dark.
+In this blog/tutorial, I will continue using OKLCH.
 
 
 ## Custom properties
-om in een project overal de color function uit te schreven is veel schrijf werk, en moeilijk te onderhouden.
-met custom properties kunnen we dat makkelijker maken.
-bijvoorbeeld:  
+Writing out the color function everywhere in a project is a lot of work and hard to maintain.
+With custom properties, we can make it easier.
+For example:  
 ```CSS
 :root {
     --primary: oklch(32.79% 0.063 237.53);
@@ -65,11 +66,11 @@ div {
 <img width="791" height="155" alt="image" src="https://github.com/user-attachments/assets/2545aaea-3cc6-47fe-95ce-492d92576d61" />
 
 
-op deze schrijf wijze kan je veel makkelijker de kleuren gebruiken, en als je de --primary kleur veranderd, dan veranderen alle kleur variaties.
+With this approach, you can use the colors much more easily, and if you change the --primary color, all color variations will update automatically.
 
 
 ## Don't repeat yourself
-Als we dit gebruiken dan komt er veel herhling voor, dat zie je pas als je meer kleuren/ kleuren variaties gaat toevoegen:  
+If we use this approach, a lot of repetition occurs, which becomes noticeable once you start adding more colors or color variations.  
 ```CSS
 :root {
 	--primary: oklch(32.79% 0.063 237.53);
@@ -95,7 +96,7 @@ Als we dit gebruiken dan komt er veel herhling voor, dat zie je pas als je meer 
 <img width="791" height="400" alt="image" src="https://github.com/user-attachments/assets/4bfac85e-1aaf-4a41-97e5-6d9052e0f22a" />
 
 
-Gelukkig is er met puur CSS een oplosssing hiervoor:  
+Fortunately, there’s a solution for this using only CSS:  
 ```CSS
 :root {
 	--primary: oklch(32.79% 0.063 237.53);
@@ -146,12 +147,13 @@ Gelukkig is er met puur CSS een oplosssing hiervoor:
 	</li>
 </ul>
 ```  
-Dit lijkt in de browser precies hetzelfde als de vorige, maar in code zijn er 3 nadelen:
-- je moet nu in HTML een class toevoegen
-- en de kleur variaties voor alle kleuren zullen allemaal `--dark-2`, `--dark-1`, `--light-1`, `--light-2` zijn, de class in HTML bepaald de kleur die getoont wordt.
-- omdat de classes, voor de variaties, allemaal dezelfde namen heben, kan je maar 1 toevoegen per container.
-  - dus aan je container geef je `primary` mee, dan kan je in die container alle variaties van `primary` gebruiken, en de hoofd kleuren: `--primary`, `--secondairy`, `--neutral`.
-  - als je in je container een element een nieuw class geeft dan kan je op die container en alles daarin wel de kleur variaties van een ander gebruiken
+This looks exactly the same in the browser as before, but in the code, there are three disadvantages:
+- You now have to add a class in the HTML
+- And the color variations for all colors will all be `--dark-2`, `--dark-1`, `--light-1`, `--light-2` zijn, the class in the HTML determines which color is displayed.
+- Because the classes for the variations all have the same names, you can only add one per container.
+  - So, you assign `primary` to your container, and then within that container, you can use all the variations of `primary` as well as the main colors: `--primary`, `--secondairy`, `--neutral`.
+  - If you give an element inside your container a new class, you can then use the color variations of another color on that element and everything inside it
+
 ```HTML
 <ul class="primary">
 	<li>
@@ -166,9 +168,9 @@ Dit lijkt in de browser precies hetzelfde als de vorige, maar in code zijn er 3 
 </ul>
 ```
 
-## Oplossing
-de die ik heb gevonden was SCCS, hier kan je een loop maken om alle kleur varianten te maken. elke kleur krijgt zijn eigen custom property, waardoor je niet Met classes hoeft te werken.  
-voorbeeld:  
+## Solution
+The one I found was SCSS. Here, you can create a loop to generate all color variants. Each color gets its own custom property, so you don’t have to work with classes.
+For example:  
 ```SCSS
 // Original colors
 $colors: (
@@ -201,12 +203,12 @@ $variants: (
 }
 ```
 
-* Framework: ik heb gebropeerd deze loop na te maken in Vuie en Svelte, maar helaas is het nit mogelijk om in die files over CSS te loopen *
+* I tried to replicate this loop in Vue and Svelte, but unfortunately, it’s not possible to loop over CSS in those files. A missed opportunity, if you ask me *
 
 ## Progressive Enhanced
 ### hsl & oklch
-oklch wordt sinds 2023 ondersteund in de meest gebruikte browsers, chrome, edge, safari en opera. sinds 2025 wordt het ook in safari, samsung internet ondersteund.
-Omdat dat nog heel recent is kunnen we onze code aanpassen zodat het hsl gebruikt, en als de browser het ondersteund oklch gebruikt.
+OKLCH has been supported in the most commonly used browsers, Chrome, Edge, Safari, and Opera since 2023. Since 2025, it’s also supported in Safari and Samsung Internet.
+Because this is still very recent, we can adjust our code to use HSL by default, and use OKLCH when the browser supports it.
 ```CSS
 :root {
 	--primary: #0d3951;
@@ -242,16 +244,16 @@ Omdat dat nog heel recent is kunnen we onze code aanpassen zodat het hsl gebruik
 	--color: var(--neutral);
 }
 ```
-Wat gebeurd hier?
-- ik declareer de kleuren in hex code, hsl() color function en oklch() color function accepteren beide hex codes, en zetten die zelf om naar hsl of oklch.
-- de @supports kijkt als oklch ondersteund wordt, als dat het geval is, dan wordt dat gebuikt, anders zien we hsl
+What’s happening here?
+- I declare the colors in hex code. Both the hsl() and oklch() color functions accept hex codes and convert them automatically to HSL or OKLCH.
+- The @supports checks if OKLCH is supported. If it is, it’s used, otherwise, we fall back to HSL
 
 ### Relative colors
-relative colors voor hsl en oklch wordt sinds 2024 onderstuend in de major browsers, omdat dat ook recent is kunnen we een fallback maken naar color-mix.
-color mix werkt soort gelijk als de hsl() en oklch().  
-het neemt een kleur, op die kleur kan je een tint/ filter zetten. deze tint is een andere kleur.  
-om donkere en lichtere varianten te maken zal ik black en white gebruiken.
-color-mix kan ook een hex kleur nemen en het omzetten naar hsl of oklch
+Relative colors for HSL and OKLCH have been supported in major browsers since 2024. Because this is still recent, we can create a fallback using color-mix.  
+color-mix works similarly to hsl() and oklch().  
+It takes a color, and you can apply a tint/filter to it. This tint is another color.  
+To create lighter and darker variants, I will use black and white.  
+color-mix can also accept a hex color and convert it to HSL or OKLCH.  
 ```CSS
 /* hsl */
 --dark-2: color-mix(in hsl, var(--color) 80%, black 20%);
@@ -259,7 +261,7 @@ color-mix kan ook een hex kleur nemen en het omzetten naar hsl of oklch
 --dark-2: color-mix(in oklch, var(--color) 80%, black 20%);
 ```  
 
-omdat dit een fallback is zal ik in de color-mix hsl gebruken:  
+Since this is a fallback, I will use HSL in the color-mix:  
 ```CSS
 :root {
 	--primary: #0d3951;
@@ -325,9 +327,9 @@ in hsl() en oklch() kan je specifiek aangeven welke waarden veranderen.
 Sinds color-mix() en en hsl() beide hsl terug geven zou ik uit deze 2 alleen color-mix() gebruiken, en oklch() als enhancement.
 
 
-## conclusie
-als je op deze manier de kleuren genereet dan is het heel makkelijk om je kleuren aan te passen  
-toevoegen van kleuren is ook heel simpel je hebt alleenm dit nodig:  
+## Summary
+If you generate colors this way, it’s very easy to adjust your colors.  
+Adding new colors is also very simple—you only need this:  
 ```CSS
 :root {
 	--new-color: #0d3951;
@@ -337,12 +339,12 @@ toevoegen van kleuren is ook heel simpel je hebt alleenm dit nodig:
 	--color: var(--new-color);
 }
 ```  
-4 regels code geeft je dan, met alleen color-mix() en oklch():
-4 oklch kleuren, 4 hsl kleuren als fall back.  
-als je alles zou uitschrijven kom je op 2 keer zoveel regels code uit
+Four lines of code give you, (using only color-mix() and OKLCH):
+4 OKLCH colors and 4 HSL colors as a fallback  
+If you were to write everything out manually, you’d end up with twice as many lines of code.
 
-Het nadeel is dat je dan met classes in HTMl en dezelfde custom property voor alle kleuren moet werken.  
-Maar dit kan je oplossen met een loop in SCSS waardoor al deze kleur variaties gemaakt worden met hun eigen custom property name
+The downside is that you then have to work with classes in HTML and the same custom property for all colors.
+But you can solve this with a loop in SCSS, which generates all these color variations with their own custom property names.
 
 ## Codepen:
 - [color function - CSS](https://codepen.io/vrsh/pen/MYyvWBX?editors=0100)
