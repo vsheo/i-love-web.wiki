@@ -127,24 +127,12 @@ Fortunately, there’s a solution for this using only CSS:
 ```
 ```HTML
 <ul class="primary">
-	<li>
-		<h2>Primary</h2>
-	</li>
-	<li>
-		<div></div>
-	</li>
-	<li>
-		<div></div>
-	</li>
-	<li>
-		<div></div>
-	</li>
-	<li>
-		<div></div>
-	</li>
-	<li>
-		<div></div>
-	</li>
+	<li><h2>Primary</h2></li>
+	<li><div></div></li>
+	<li><div></div></li>
+	<li><div></div></li>
+	<li><div></div></li>
+	<li><div></div></li>
 </ul>
 ```  
 This looks exactly the same in the browser as before, but in the code, there are three disadvantages:
@@ -154,17 +142,11 @@ This looks exactly the same in the browser as before, but in the code, there are
   - So, you assign `primary` to your container, and then within that container, you can use all the variations of `primary` as well as the main colors: `--primary`, `--secondairy`, `--neutral`.
   - If you give an element inside your container a new class, you can then use the color variations of another color on that element and everything inside it
 
-```HTML
+```html
 <ul class="primary">
-	<li>
-		<h2>Primary</h2>
-	</li>
-	<li>
-		<div></div>
-	</li>
-	<li class="secondary">
-		<div></div>
-	</li>
+	<li><h2>Primary</h2></li>
+	<li><div></div></li>
+	<li class="secondary"><div></div></li>
 </ul>
 ```
 
