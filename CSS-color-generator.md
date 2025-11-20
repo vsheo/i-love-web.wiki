@@ -168,5 +168,155 @@ Dit lijkt in de browser precies hetzelfde als de vorige, maar in code zijn er 3 
 
 ## Oplossing
 ### SCSS
+de eerste oplossing die ik heb gevonden was SCCS, hier kan je een loop maken om alle kleur varianten te maken. elke kleur krijgt zijn eigen custom property, waardoor je niet Met classes hoeft te werken.  
+voorbeeld:  
+```SCSS
+// Original colors
+$colors: (
+	primary: oklch(32.79% 0.063 237.53),
+	secondary: oklch(0.6073 0.1939 31.79),
+	neutral: oklch(0.7 0.2358 326.14)
+);
 
-### Svelte
+// lighter and darker variants
+$variants: (
+	dark-2: -0.1,
+	dark-1: -0.05,
+	light-1: 0.1,
+	light-2: 0.2
+);
+
+// make custom properties for each color variant
+:root {
+	// Take each color in $colors and separate the name and the color code
+	@each $color-name, $color-value in $colors {
+		// use name and color code to make a CSS custom property
+		--#{$color-name}: #{$color-value};
+
+		@each $variant-name, $offset in $variants {
+			//  use name + variant name to make a new custom property
+			// And use color code + variant in color function
+			--#{$color-name}-#{$variant-name}: oklch(from var(--#{$color-name}) calc(l + #{$offset}) c h);
+		}
+	}
+}
+```
+
+* Framework: ik heb gebropeerd deze loop na te maken in Vuie en Svelte, maar helaas is het nit mogelijk om in die files over CSS te loopen *
+
+## Progressive Enhanced
+### hsl & oklch
+oklch wordt sinds 2023 ondersteund in de meest gebruikte browsers, chrome, edge, safari en opera. sinds 2025 wordt het ook in safari, samsung internet ondersteund.
+Omdat dat nog heel recent is kunnen we onze code aanpassen zodat het hsl gebruikt, en als de browser het ondersteund oklch gebruikt.
+```CSS
+:root {
+	--primary: #0d3951;
+	--secondary: #de452d;
+	--neutral: #e55bea;
+}
+
+.primary,
+.secondary,
+.neutral {
+	--dark-2: hsl(from var(--color) h s calc(l - 10));
+	--dark-1: hsl(from var(--color) h s calc(l - 5));
+	--light-1: hsl(from var(--color) h s calc(l + 10));
+	--light-2: hsl(from var(--color) h s calc(l + 20));
+
+	@supports (color: oklch(32.79% 0.063 237.53)) {
+		--dark-2: oklch(from var(--color) calc(l - 0.1) c h);
+		--dark-1: oklch(from var(--color) calc(l - 0.05) c h);
+		--light-1: oklch(from var(--color) calc(l + 0.1) c h);
+		--light-2: oklch(from var(--color) calc(l + 0.2) c h);
+	}
+}
+
+.primary {
+	--color: var(--primary);
+}
+
+.secondary {
+	--color: var(--secondary);
+}
+
+.neutral {
+	--color: var(--neutral);
+}
+```
+Wat gebeurd hier?
+- ik declareer de kleuren in hex code, hsl() color function en oklch() color function accepteren beide hex codes, en zetten die zelf om naar hsl of oklch.
+- de @supports kijkt als oklch ondersteund wordt, als dat het geval is, dan wordt dat gebuikt, anders zien we hsl
+
+### Relative colors
+relative colors voor hsl en oklch wordt sinds 2024 onderstuend in de major browsers, omdat dat ook recent is kunnen we een fallback maken naar color-mix.
+color mix werkt soort gelijk als de hsl() en oklch().  
+het neemt een kleur, op die kleur kan je een tint/ filter zetten. deze tint is een andere kleur.  
+om donkere en lichtere varianten te maken zal ik black en white gebruiken.
+color-mix kan ook een hex kleur nemen en het omzetten naar hsl of oklch
+```CSS
+/* hsl */
+--dark-2: color-mix(in hsl, var(--color) 80%, black 20%);
+/* oklch */
+--dark-2: color-mix(in oklch, var(--color) 80%, black 20%);
+```  
+
+omdat dit een fallback is zal ik in de color-mix hsl gebruken:  
+```CSS
+:root {
+	--primary: #0d3951;
+	--secondary: #de452d;
+	--neutral: #e55bea;
+}
+
+.primary,
+.secondary,
+.neutral {
+	--dark-2: color-mix(in hsl, var(--color) 80%, black 20%);
+	--dark-1: color-mix(in hsl, var(--color) 90%, black 10%);
+	--light-1: color-mix(in hsl, var(--color) 90%, white 10%);
+	--light-2: color-mix(in hsl, var(--color) 80%, white 20%);
+
+	/* comment this @support and the next one to see color-mix() */
+	@supports (color: hsl(201, 72%, 18%)) {
+		--dark-2: hsl(from var(--color) h s calc(l - 10));
+		--dark-1: hsl(from var(--color) h s calc(l - 5));
+		--light-1: hsl(from var(--color) h s calc(l + 10));
+		--light-2: hsl(from var(--color) h s calc(l + 20));
+	}
+
+	/* comment this @support to see hsl() */
+	@supports (color: oklch(32.79% 0.063 237.53)) {
+		--dark-2: oklch(from var(--color) calc(l - 0.1) c h);
+		--dark-1: oklch(from var(--color) calc(l - 0.05) c h);
+		--light-1: oklch(from var(--color) calc(l + 0.1) c h);
+		--light-2: oklch(from var(--color) calc(l + 0.2) c h);
+	}
+}
+
+.primary {
+	--color: var(--primary);
+}
+
+.secondary {
+	--color: var(--secondary);
+}
+
+.neutral {
+	--color: var(--neutral);
+}
+```
+
+het enig nadeel van color-mix is dat het percentages neemt om 2 kleuren te mixen, waardoor je minder controle hebt over de varianten.  
+in hsl() en oklch() kan je specifiek aangeven welke waarden veranderen.
+
+## Codepen:
+- [color function - CSS](https://codepen.io/vrsh/pen/MYyvWBX?editors=0100)
+- [color function - SCSS](https://codepen.io/vrsh/pen/gbrxWyN?editors=0100)
+- [color function - Progressive Enhanced](https://codepen.io/vrsh/pen/XJdawBM?editors=0100)
+
+
+## Can I Use
+- [hsl - color](https://caniuse.com/?search=hsl)
+- [oklch - color](https://caniuse.com/?search=oklch)
+- [hsl() - Relative colors](https://caniuse.com/mdn-css_types_color_hsl_relative_syntax)
+- [oklch() - Relative colors](https://caniuse.com/mdn-css_types_color_oklch_relative_syntax)
