@@ -346,13 +346,13 @@ If you were to write everything out manually, you’d end up with twice as many 
 The downside is that you then have to work with classes in HTML and the same custom property for all colors.
 But you can solve this with a loop in SCSS, which generates all these color variations with their own custom property names.
 
-## Codepen:
+## Links
+Codepen:
 - [color function - CSS](https://codepen.io/vrsh/pen/MYyvWBX?editors=0100)
 - [color function - SCSS](https://codepen.io/vrsh/pen/gbrxWyN?editors=0100)
 - [color function - Progressive Enhanced](https://codepen.io/vrsh/pen/XJdawBM?editors=0100)
 
-
-## Can I Use
+Can I Use:
 - [hsl - color](https://caniuse.com/?search=hsl)
 - [oklch - color](https://caniuse.com/?search=oklch)
 - [hsl() - Relative colors](https://caniuse.com/mdn-css_types_color_hsl_relative_syntax)
