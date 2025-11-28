@@ -14,7 +14,7 @@ gekozen oefeningen:
 - [devide the dollar](https://retromat.org/en/?id=72)
 
 
-## smart goals
+### smart goals
 ![IMG_0316](https://github.com/user-attachments/assets/1dcbfc11-6440-440d-b0eb-f29952b7e722)
 
 mijn smart goal is:
@@ -22,5 +22,10 @@ In de komende twee sprints plannen we alle werkzaamheden zorgvuldig door de user
 
 
 
-## starfish
+### starfish
 ![IMG_0319](https://github.com/user-attachments/assets/a6501ef1-97e8-4d2f-ab35-b97dd97fbdbf)
+
+
+
+## portflow mappen
+- [DOD van leertaak gemapped](https://github.com/fdnd-task/dont-repeat-yourself-component-library/blob/main/docs/INSTRUCTIONS.md#definition-of-done)
