@@ -64,3 +64,4 @@ Op die manier kun je jouw eigen code veel makkelijker opnieuw inzetten in andere
 Zo kan je een soort eigen library maken van code die je zelf vaak gebruikt
 
 
+*voor nu is het alleen in chrome en edge supported*
