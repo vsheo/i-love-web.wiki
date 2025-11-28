@@ -1,0 +1,22 @@
+# 28/11/2025
+
+# retrospect
+- [pitch](https://retromat.org/en/?id=73)
+- [three by three](https://retromat.org/en/?id=125)
+- [smart goals](https://retromat.org/en/?id=13)
+- [starfish](https://retromat.org/en/?id=49)
+- [devide the dollar](https://retromat.org/en/?id=72)
+
+
+gekozen oefeningen:
+- [smart goals](https://retromat.org/en/?id=13)
+- [starfish](https://retromat.org/en/?id=49)
+- [devide the dollar](https://retromat.org/en/?id=72)
+
+
+## smart goals
+![IMG_0319](https://github.com/user-attachments/assets/a6501ef1-97e8-4d2f-ab35-b97dd97fbdbf)
+mijn smart goal is:
+In de komende twee sprints plannen we alle werkzaamheden zorgvuldig door de user stories opnieuw te evalueren, te categoriseren en te voorzien van harde deadlines. Elke week tot het einde van het project wordt volledig ingepland. We weten dat we succesvol zijn wanneer de website aan het einde van sprint 2 een visueel aantrekkelijke en consistente look-and-feel heeft.
+
+
