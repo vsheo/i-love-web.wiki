@@ -11,7 +11,7 @@
 gekozen oefeningen:
 - [smart goals](https://retromat.org/en/?id=13)
 - [starfish](https://retromat.org/en/?id=49)
-- [devide the dollar](https://retromat.org/en/?id=72)
+- [Pessimize](https://retromat.org/en/?id=74)
 
 
 ### smart goals
@@ -28,6 +28,13 @@ In de komende twee sprints plannen we alle werkzaamheden zorgvuldig door de user
 we hebben beide iets over communicatie en project board gezegd:
 - meld zo snel als mogelijk als iets mis is (wacht niet tot het laatste moment om iets te melden/vragen)
 - gezammelijk regels maken voor het beheren van het project board. (idee: 1 persoon per week houd derest verantwoordelijk om aan de regels te houden)
+
+
+### Pessimize
+
+
+
+
 
 ## portflow mappen
 - [DOD van leertaak gemapped](https://github.com/fdnd-task/dont-repeat-yourself-component-library/blob/main/docs/INSTRUCTIONS.md#definition-of-done)
