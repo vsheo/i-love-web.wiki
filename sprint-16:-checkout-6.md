@@ -31,6 +31,7 @@ we hebben beide iets over communicatie en project board gezegd:
 
 
 ### Pessimize
+![IMG_0322](https://github.com/user-attachments/assets/087e535f-9d10-4441-87e3-dd306e101c3c)
 
 
 
