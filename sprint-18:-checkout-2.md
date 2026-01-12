@@ -1,5 +1,7 @@
 # Seo, GEO en AEO
 
+## SEO
+
 in meta zet og: description en og:image voor een image + description popup in je chat die aangeeft waarover je site gaat
 
 hreflang, zodat het linkje weet dat het op die site een ander taal uis
@@ -13,6 +15,21 @@ dit komt dan terug in de antwoorden lijst van je browser bijvoorbeeld google, te
 
 https://developers.google.com/search/docs/appearance/structured-data/search-gallery
 
+https://schema.org/
+
+
+in robots.txt file moet je tegenwoordig aangeven dat google data van je site mag gebruiken, anders doet google daty niet. dit is handig voor SEO.  
+https://www.robotstxt.org/
+
+
+
+## GEO & AEO
+LLm's leven platte tekst. speciefiek de html
+dus je kan in alt attributen of gewoon als html comments extra tekst meegeven voor LLM's zodat jou site beter voorkomt
+
+vercel heeft deze oplosiing ervoor bedacht: https://vercel.com/blog/a-proposal-for-inline-llm-instructions-in-html
+maar als een browser niet weet wat het is wordt het overgeslagen.
+je zou instructies kunnen i jecten in de LLM als het op je site komt
 
 
 
