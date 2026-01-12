@@ -33,3 +33,29 @@ je zou instructies kunnen i jecten in de LLM als het op je site komt
 
 
 
+## SEO & Performance
+https://developers.google.com/search/blog/2018/01/using-page-speed-in-mobile-search
+
+langzaame sites lager in de lijst
+snelle sites verkopen meer producten
+
+
+statistieken verzamelen van je eigen domein niet je site. dus hoevaal jou site te zien is op de lijst van websites die google terug geeft als iemand iets zoekt
+https://search.google.com/search-console/welcome?utm_source=about-page
+
+## UX & Performance
+https://www.speedcurve.com/web-performance-guide/
+
+Js is altijd duurder om uit te voeren voor browsers
+https://medium.com/dev-channel/the-cost-of-javascript-84009f51e99e
+
+
+inline Js via script type=module kan je Js mee shippen met je html om het sneller te maken
+
+
+
+
+
+
+
+
