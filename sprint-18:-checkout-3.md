@@ -99,6 +99,10 @@ opdrachtgever is blij als ze gezien worden, zodat ze ook blij met je blijven
 - nacalculatie?
 
 
+## buffer hebben
+als je geen werk hebt/ kan vinden.  
+een periode waar kan permiteren om niet te werken bijvoorbeeld 2 maanden, en daarna moet je dan wel weer je volgende opdracht/werk hebben
+
 
 
 
