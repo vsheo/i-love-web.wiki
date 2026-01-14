@@ -104,6 +104,7 @@ als je geen werk hebt/ kan vinden.
 een periode waar kan permiteren om niet te werken bijvoorbeeld 2 maanden, en daarna moet je dan wel weer je volgende opdracht/werk hebben
 
 
-
+## [feature request](https://github.com/fdnd-task/release-candidate/blob/main/docs/van-offerte-naar-productie.md)
+uren inschatting
 
 
