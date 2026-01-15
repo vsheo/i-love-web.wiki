@@ -107,4 +107,10 @@ een periode waar kan permiteren om niet te werken bijvoorbeeld 2 maanden, en daa
 ## [feature request](https://github.com/fdnd-task/release-candidate/blob/main/docs/van-offerte-naar-productie.md)
 uren inschatting
 
+- vooraf dacht ik dat het een uur zou duren
+- in 45 min had ik het af
+- daarna was ik nog 20 tot 30 min bezig met feedback verwerken
 
+volgende keer ook rekening houden met feedback verwerken
+
+https://codepen.io/vrsh/pen/MYebdZy?editors=0100
