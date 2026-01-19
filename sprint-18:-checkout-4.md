@@ -43,9 +43,39 @@
 - CSS-in-JS: styled components, css modules, linaria, styleX
   - styled components, https://styled-components.com/
   - linaria, https://linaria.dev/
-  - css modules, 
+- CSS tools; een compiler past je code aan nadat het in de browser beland. op de server. zijn nogsteeds in gebruik
+  - postcss, https://postcss.org/ | zit standaart in sveltekit
+  -  autoprefixer, https://autoprefixer.github.io/
+  - cssnano, https://cssnano.github.io/cssnano/
+  - lightning css, https://lightningcss.dev/
+- build tools, kan JS module builden, css minify,
+  - vite, zit standaard in sveltekit, https://vite.dev/
+  - grunt, https://gruntjs.com/ / oud wordt wel gebruikt niet meer geupdate
+  - gulp, https://gulpjs.com/docs/en/getting-started/quick-start/ / verbeterd img performance
+  - webpack, https://webpack.js.org/
+  - rollup, https://rollupjs.org/
 
 
+## ook JS frameworks hebben zelf specifieke oplossingen verzonnen
+- scope is bij overal anders opgelost
+  - svelte: :global
+  - vue: scoped
+  - astro: is:global
+  - 11ty: webc:scoped
 
+## standaarden hebben geleerd van al deze tooling, en niet stilgezet
+- custom properties
+- @scope
+- @layer
+- CSS nesting
+- if()
+- meer dan tooling ooit kon: has(), container queries, view transitions, (en custom properties zijn veel krachtiger dan variabelen)
+
+## uitdaging dit geld ook vaan JS
+- check pacjage.json voor ersie nummers
+  - check dan docu en als er bugs zijn van die versie
+- blijf zoeken naar dingen simpeler maken, en hoe je met standaarden kunt oplossen
+- denk forwards en backwards compatibility
+- progressive enhancement begrijpen en uitdragen
 
 
