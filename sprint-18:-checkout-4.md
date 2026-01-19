@@ -71,7 +71,7 @@
 - if()
 - meer dan tooling ooit kon: has(), container queries, view transitions, (en custom properties zijn veel krachtiger dan variabelen)
 
-## uitdaging dit geld ook vaan JS
+## uitdaging (dit geld ook vaan JS)
 - check pacjage.json voor ersie nummers
   - check dan docu en als er bugs zijn van die versie
 - blijf zoeken naar dingen simpeler maken, en hoe je met standaarden kunt oplossen
