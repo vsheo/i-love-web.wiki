@@ -1,6 +1,7 @@
 # SvelteKit Remote Functions
 > This blog post focuses on using **form-based remote functions in SvelteKit** to handle server-side filtering in a component-based architecture. It explains _why_ this approach was chosen, _how_ data flows between the server and components, and _which pitfalls to avoid_.  
-> To keep the post concise, it does not include code examples. Instead, a **[GitHub repository](https://github.com/vsheo/SvelteKit-Remote-Functions)** with a fully working form-based remote function and inline comments is provided for reference.
+> To keep the post concise, it does not include code examples. Instead, a **[GitHub repository](https://github.com/vsheo/SvelteKit-Remote-Functions)** with a fully working form-based remote function and inline comments is provided for reference.  
+[live link](https://sveltekit-remote-functions.netlify.app/form-filter)
 
 ***Files in the Repository***  
 The following files and directories are needed for this project:
