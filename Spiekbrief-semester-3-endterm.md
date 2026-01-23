@@ -38,16 +38,19 @@ in de vorige voor en na
 - zo goed als mogelijk feedback geven en en kijken naar de code begrijpen voordat ik fgeedback geef zodat dev branch zo goed als mogelijk blijft. nadat de persoon feedback verwerkt heeft controleren als het goed gedaan is: https://github.com/fdnd-agency/designingforrecognition/pull/192
 
 ### 3.2.2 Draagt verantwoording voor eigen resultaten, benoemt teamresultaten en informeert belanghebbenden over de voortgang.
-- 
-
-### 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
 - PR met duidelijke beschrijving en review vragen
   - https://github.com/fdnd-agency/designingforrecognition/pull/156
   - https://github.com/fdnd-agency/designingforrecognition/pull/198
   - https://github.com/fdnd-agency/designingforrecognition/pull/193
   - https://github.com/fdnd-agency/designingforrecognition/pull/189
+- nadat inez uit onze groep was hebben wij haar taken opgesplitst, ik heb de header en footer reworked. mikiyas heeft haar hero section van begin opgepakt
+
+### 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
+- mikiyas heeft een full time job en wanneer hij wat later zijn later afmaakt of vergraagd wordt hou ik wel rekening daarmee
+- ook is hij alleen savonds avaible dus ik probeer met hem dan in de bieb te zeitten en helpen
 
 
+---
 
 
 ## Communiceren
