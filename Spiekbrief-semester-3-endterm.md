@@ -138,3 +138,6 @@ in de vorige voor en na
 - 
 > inschatten van je eigen niveau opzichte van alle andere studenten
 > waarmee ben ik bezeig wat doen anderen. wat kan ik dat andere niet kunnen. wat zet mij apart van anderen
+
+
+> voor volgende assesment bedenk leervragen en voeg die toe in portflow
