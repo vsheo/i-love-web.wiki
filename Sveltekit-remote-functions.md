@@ -20,9 +20,9 @@ This blog is about using the form.
 - Handling `<form>` submissions
 - Validating submitted `FormData` on the server
 - Writing your own JavaScript logic to process the form request
-- Returning results back to the component (or redirecting)
+- Returning results back to a component
 
-In this project, I initially got the filtering working **without** remote functions. The checkboxes submitted correctly (the URL got updated with the filter request), but after applying filters I only saw the updated results **after a full page reload**. I’m not entirely sure why it behaved this way in my setup.
+In [this project](https://designingforrecognition.dev.fdnd.nl/), I initially got the filtering working **without** remote functions. The checkboxes submitted correctly (the URL got updated with the filter request), but after applying filters I only saw the updated results **after a full page reload**. I’m not entirely sure why it behaved this way in my setup.
 
 Instead of forcing a manual refresh, I followed my teachers’ advice and explored whether **remote functions** could solve it in a cleaner way.
 
@@ -30,7 +30,7 @@ That turned out to be a great fit, because the project was structured around com
 - a **Filter component** (where the user selects options)
 - a **results component** (where the filtered projects are displayed)
 
-With a form-based remote function, I can:
+With a remote function, I can:
 - call the remote function from the **Filter component** to submit the form and apply the filters **server-side**, updating the project list on the server
 - use the **same** remote function in the **ProjectCardContainer** to read the updated filtered list and render it
 
@@ -45,15 +45,15 @@ To implement this setup, you need:
 - **SvelteKit** with support for remote functions  
   Remote functions are experimental and must be explicitly enabled in your `svelte.config.js`.
 - **data**  
-  Data that is fetched on the server and will later be used for filtering.
+  Data that is fetched and will later be used for filtering.
 - A **remote function file**  
   This file must follow the naming convention  
   `your-function.remote.ts` or `your-function.remote.js`.
-- A **validation library** (Valibot is used here)  
-  Validation ensures that only trusted and well-structured data reaches your server and helps protect against malicious input.
+- **Valibot**
+  Valibot ensures that only trusted and well-structured data reaches your server and helps protect against malicious input.
 - Components that:
   - submit data via a form
-  - consume the returned result from the remote function
+  - showcase the returned result from the remote function
 
 ### My data structure choice
 I placed the data fetching logic in a shared location so it can be used by both `layout.server.js` and the `remote function`  
@@ -80,6 +80,7 @@ These are the things I did not understand at first or did incorrectly:
   - I had previously removed [imports](https://svelte.dev/docs/kit/remote-functions#form) I thought I did not need (such as `import { form } from '$app/server';`).
   - While some imports were indeed unnecessary for my case, removing others caused the example to break.
 - From there, I started making small changes, removing or modifying one line at a time to understand what each part did.
+- I initially tried to access data fetched in `+layout.server.js`, but later realized that this data is sent to the client, so remote functions cannot access it
 - I later realized that the HTML structure of the form must be written in a specific way for form based remote functions.
   - You need to let SvelteKit generate the attributes on the `<form>` and `<input>` elements.
   - I initially assumed that a standard `action` attribute on the form would be sufficient, but this does not work with form based remote functions. You need something like [this](https://svelte.dev/docs/kit/remote-functions#form-Fields)
