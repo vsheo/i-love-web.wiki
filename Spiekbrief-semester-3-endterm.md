@@ -55,6 +55,7 @@ in de vorige voor en na
 ### 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
 - mikiyas heeft een full time job en wanneer hij wat later zijn later afmaakt of vergraagd wordt hou ik wel rekening daarmee
 - ook is hij alleen savonds avaible dus ik probeer met hem dan in de bieb te zeitten en helpen
+- 1ste jaars geholpen met JS; https://github.com/MathijsN/the-startup-responsive-interactive-website/blob/bec1f4af24b3f9c1ce10123320f20661f900f212/script.js#L84-L97C7
 > mentor programma
 
 
