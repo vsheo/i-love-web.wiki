@@ -2,14 +2,32 @@
 
 ## Methodisch handelen
 ### 3.1.1 Richt in overleg projecten in volgens de development-lifecycle.
-- 
+- Sprint 18 planning: https://docs.google.com/document/d/108Pg6UWYMck9Yy7_mnb_iPttRg715DCzJ8K1rnexwKo/edit?tab=t.6m75rk8jr3gv
+  - hier laat ik zien hoe we sprint planning opzetten
+- retrospect 16 wat we gedaan hebben + verbeter punten: https://github.com/fdnd-agency/designingforrecognition/blob/dev/CONTRIBUTING.md#agreements-from-retrospective-sprint-16
+- PR header opnieuw gebouwed en feedback verwerkt; https://github.com/fdnd-agency/designingforrecognition/pull/155
+  - een nieuw itteratie op een component die al gemaakt was
+- filters ui verbeterd: https://github.com/fdnd-agency/designingforrecognition/issues/151
+- filter component bestond al maar op nieuw ge itterteed om te verbeteren: https://github.com/fdnd-agency/designingforrecognition/issues/58
+  - een hele cycle erin
 
 ### 3.1.2 Combineert onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
-- 
+- sveltekit componenten volgen atomic design: https://github.com/fdnd-agency/designingforrecognition/tree/dev/src/lib
+- RAPPE websites/ componenten: https://github.com/fdnd-agency/designingforrecognition/blob/dev/src/lib/molecules/ProjectCard.svelte
+  - screenreader, keyboard, pe tests
+- refactor project card aan de hand van morphological chart: https://github.com/fdnd-agency/designingforrecognition/issues/91
+- lighthouse en AXE test: https://github.com/fdnd-agency/designingforrecognition/issues/178
 
 ### 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
-- 
+- test resultaten accessibility: https://github.com/fdnd-agency/designingforrecognition/issues/177#issuecomment-3772276937
+- test resultaten - macOS testing; https://github.com/fdnd-agency/designingforrecognition/issues/179#issuecomment-3774706704
+- test resultaten - windows: https://github.com/fdnd-agency/designingforrecognition/issues/179#issuecomment-3774762363
+in de vorige voor en na
+- PR met professionals feedback verwerken videos + images before en erna: https://github.com/fdnd-agency/designingforrecognition/pull/188
+- PR design consitency: https://github.com/fdnd-agency/designingforrecognition/pull/198
 
+
+---
 
 
 ## Samenwerken
