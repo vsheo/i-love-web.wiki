@@ -32,13 +32,21 @@ in de vorige voor en na
 
 ## Samenwerken
 ### 3.2.1 Organiseert samenwerking en signaleert verbeterpunten op gebied van efficiëntie en effectiviteit.
-- 
+- retospect gepland en uitgevoerd en verbeter punten: https://github.com/fdnd-agency/designingforrecognition/blob/dev/CONTRIBUTING.md#agreements-from-retrospective-sprint-16
+- als PR maken en gelijk vragen voor feedback, als dat niet gedaan werd vragen om feedback wanneer we in het lokaal zitten.
+- zelf zo snel als moglijk pr review geven
+- zo goed als mogelijk feedback geven en en kijken naar de code begrijpen voordat ik fgeedback geef zodat dev branch zo goed als mogelijk blijft. nadat de persoon feedback verwerkt heeft controleren als het goed gedaan is: https://github.com/fdnd-agency/designingforrecognition/pull/192
 
 ### 3.2.2 Draagt verantwoording voor eigen resultaten, benoemt teamresultaten en informeert belanghebbenden over de voortgang.
 - 
 
 ### 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
-- 
+- PR met duidelijke beschrijving en review vragen
+  - https://github.com/fdnd-agency/designingforrecognition/pull/156
+  - https://github.com/fdnd-agency/designingforrecognition/pull/198
+  - https://github.com/fdnd-agency/designingforrecognition/pull/193
+  - https://github.com/fdnd-agency/designingforrecognition/pull/189
+
 
 
 
