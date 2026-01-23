@@ -20,7 +20,6 @@ This blog is about using the form.
 - Handling `<form>` submissions
 - Validating submitted `FormData` on the server
 - Returning results back to the component (or redirecting)
-- Working even if JavaScript is disabled (native form behaviour)
 
 In this project, I initially got the filtering working **without** remote functions. The checkboxes submitted correctly (the URL got updated with the filter request), but after applying filters I only saw the updated results **after a full page reload**. I’m not entirely sure why it behaved this way in my setup.
 
