@@ -55,13 +55,28 @@ in de vorige voor en na
 
 ## Communiceren
 ### 3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
-- 
+- sprint reviews
+  - 17: https://docs.google.com/document/d/1434IDpzRE0rNigCJOtbOvXu93MHiUILBZWm7ghJjEP8/edit?tab=t.0
+  - 18: https://docs.google.com/document/d/1xjgSgZ_JZCkW_AcdWanJNHKiIHTR1JBkjgMQiNmPwRs/edit?tab=t.0
+  - feedback van professionals: https://github.com/fdnd-agency/designingforrecognition/issues/187
+  - na PR feedback verwerken melden wat ik heb aangepast en before en after laten zien voor controle als het goed is verwerkt: https://github.com/fdnd-agency/designingforrecognition/pull/156#issuecomment-3744850414
+  - na sprint review samenvatting met dingen die verbeterd zulen worden: https://github.com/fdnd-agency/designingforrecognition/issues/135
+  - in PR vraag stellen voor wat ik niet begrijp: https://github.com/fdnd-agency/designingforrecognition/pull/192#pullrequestreview-3678340111
+    - na dat hij feedback verwerkt had opnieuw vragen als hij iets niet heeft opgepakt: https://github.com/fdnd-agency/designingforrecognition/pull/192#pullrequestreview-3693335195
 
 ### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
-- 
+- in deze issue heb ik gekeken naar design consitency en aan gegeven waarom het niet overeen kwam en wat ik heb aangepast: https://github.com/fdnd-agency/designingforrecognition/issues/181#issuecomment-3777870823
+  - in de bijbehorende PR heb ik samengevat wat ik veranderd heb: https://github.com/fdnd-agency/designingforrecognition/pull/198#issue-3842963122
+- in deze PR hetzelfde gedaan: https://github.com/fdnd-agency/designingforrecognition/pull/195#issue-3835890903
 
 ### 3.3.3 Documenteert op professionele wijze en bespreekt voortgang binnen het team.
-- 
+- in de sub issues van deze issue heb ik aangegeven wat ik heb gedaan voor documentatie: https://github.com/fdnd-agency/designingforrecognition/issues/164
+  - readme: https://github.com/fdnd-agency/designingforrecognition/blob/dev/README.md
+  - techniche docs: https://github.com/fdnd-agency/designingforrecognition/blob/dev/HANDOVER.md
+- in deze issue heb ik stap voor stap bijgehouden wat per commit veranderd is, wat problemen waren tot hoe ik naar een oplossing ben gekomen: https://github.com/fdnd-agency/designingforrecognition/issues/58
+
+
+---
 
 
 
