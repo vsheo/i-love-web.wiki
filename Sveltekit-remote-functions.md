@@ -1,6 +1,17 @@
 # SvelteKit Remote Functions
 > This blog post focuses on using **form-based remote functions in SvelteKit** to handle server-side filtering in a component-based architecture. It explains _why_ this approach was chosen, _how_ data flows between the server and components, and _which pitfalls to avoid_.  
-> To keep the post concise, it does not include code examples. Instead, a **[GitHub repository](https://github.com/vsheo/SvelteKit-Remote-Functions/blob/main/src/lib/remote/filter.remote.ts)** with a fully working form-based remote function and inline comments is provided for reference.
+> To keep the post concise, it does not include code examples. Instead, a **[GitHub repository](https://github.com/vsheo/SvelteKit-Remote-Functions)** with a fully working form-based remote function and inline comments is provided for reference.
+
+***Files in the Repository***  
+The following files and directories are needed for this project:
+- **Remote functions:** `src/lib/remote/`
+- **Server data:** `src/lib/server/`
+- **Reusable components:** `src/lib/components/`
+- **Filter page - +layout.server.js:** `src/routes/(form-filter)/form-filter/+layout.server.ts`
+- **Filter page - +page.svelte:** `src/routes/(form-filter)/form-filter/+page.svelte`
+- **Remote functions configuration:** Remote functions are enabled in `svelte.config.js`
+
+*You can change the directory to your preference as long as it is inside lib. I chose this structure because I plan to experiment with additional remote functions here as well*
 
 ## What are Remote Functions?
 [Remote functions](https://svelte.dev/docs/kit/remote-functions) are a tool for type-safe communication between client and server. They can be called anywhere in your app, but always run on the server, meaning they can safely access server-only modules containing things like environment variables and database clients.
@@ -94,12 +105,3 @@ That changed after discussing it with a teacher, who pointed out that remote fun
 
 In my first working version, I called the remote function from the Filter component and then passed the filtered list through `+page.svelte` to the results component. Using a shared remote function instead removed that dependency and resulted in a cleaner, more component-focused architecture.
 
-
-## Files in the Repository
-The following files and directories are used in this project:
-- **Remote functions:** `src/lib/remote/`
-- **Server data:** `src/lib/server/`
-- **Reusable components:** `src/lib/components/`
-- **Filter page - +layout.server.js:** `src/routes/(form-filter)/form-filter/+layout.server.ts`
-- **Filter page - +page.svelte:** `src/routes/(form-filter)/form-filter/+page.svelte`
-- **Remote functions configuration:** Remote functions are enabled in `svelte.config.js`
