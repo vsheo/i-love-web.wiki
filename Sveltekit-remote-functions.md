@@ -5,12 +5,12 @@
 
 ***Files in the Repository***  
 The following files and directories are needed for this project:
-- **Remote functions:** `src/lib/remote/`
-- **Server data:** `src/lib/server/`
-- **Reusable components:** `src/lib/components/`
-- **Filter page - +layout.server.js:** `src/routes/(form-filter)/form-filter/+layout.server.ts`
-- **Filter page - +page.svelte:** `src/routes/(form-filter)/form-filter/+page.svelte`
-- **Remote functions configuration:** Remote functions are enabled in `svelte.config.js`
+- **Remote functions:** [`src/lib/remote/`](https://github.com/vsheo/SvelteKit-Remote-Functions/blob/main/src/lib/remote/filter.remote.ts)
+- **Server data:** [`src/lib/server/`](https://github.com/vsheo/SvelteKit-Remote-Functions/blob/main/src/lib/server/images.js)
+- **Reusable components:** [`src/lib/components/`](https://github.com/vsheo/SvelteKit-Remote-Functions/tree/main/src/lib/components)
+- **Filter page - +layout.server.js:** [`src/routes/(form-filter)/form-filter/+layout.server.ts`](https://github.com/vsheo/SvelteKit-Remote-Functions/blob/main/src/routes/(form-filter)/form-filter/%2Blayout.server.js)
+- **Filter page - +page.svelte:** [`src/routes/(form-filter)/form-filter/+page.svelte`](https://github.com/vsheo/SvelteKit-Remote-Functions/blob/main/src/routes/(form-filter)/form-filter/%2Bpage.svelte)
+- **Remote functions configuration:** Remote functions are enabled in [`svelte.config.js`](https://github.com/vsheo/SvelteKit-Remote-Functions/blob/main/svelte.config.js)
 
 *You can change the directory to your preference as long as it is inside lib. I chose this structure because I plan to experiment with additional remote functions here as well*
 
