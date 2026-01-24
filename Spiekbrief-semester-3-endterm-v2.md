@@ -81,13 +81,60 @@ in sprint 16 hadden we de eerste versie van al onze componenten af, en samen gev
 
 > campvuur en retrospect, inhoeverre je hebt gedacht over de manier van samen werken verbeteren
 
+- retrospect 16 gemaakty en uitgevoerd, wat besproken is tijdens het gesprek heb ik toegevoegd aan contributing en daarna een lijst gemaakt van de verbetyer puntenb die we komende sprint zullen oppakken
+  - https://github.com/fdnd-agency/designingforrecognition/blob/dev/CONTRIBUTING.md#agreements-from-retrospective-sprint-16
+
+- restrospect 18 toen we deze gingen plannen hebben we besloten om deze niet alleen terug kijken naar vorig sprint maar naar het heel project, en ipv verbeter unten voor komende sprint, tips geven voor het volgend project
+  - [retro in de details tag](https://github.com/fdnd-agency/designingforrecognition/blob/dev/CONTRIBUTING.md#agreements-from-retrospective-sprint-18)
+
+
+
 ### 3.2.2 Draagt verantwoording voor eigen resultaten, benoemt teamresultaten en informeert belanghebbenden over de voortgang.
 
 > taken optijd af. geven ebn verwerken van feedback
 
-### 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
+- voor quality assurance over code en design hadden we besloten dat we beide alle taken zouden uitvoeren, ik was wat sneller, dus nadat ik alles had getest en verwerkt had heb ik een samenvatting gemaakt in de issue zodat mijn team wist wat ik al gedaa had
+  - [QA code & design](https://github.com/fdnd-agency/designingforrecognition/issues/165)
 
+- PR request waarin ik uitleg wat ik heb gedaan, met images van before en after en ook naar wat voor feedback ik vraag. daarna verwerk ik de feedback en als dat af is merge ik het
+  - https://github.com/fdnd-agency/designingforrecognition/pull/156
+
+tijdens in sprint 17 tijdens de sprint review heb ik als feedback gekregen dat de ronde hoeken niet passen bij de huis stijl, en dat er teveel met de kleur variaties gebruikt wordt. dit was groten deels op mijn component. nadat ik de ronde hoeken weg had gehaald het ik met de team overlegd dat het inconsitent is om soms wel ronde hoeken te hebben en soms niet, dus hebben wij besloten om de ronde hoeken overal weg te halen dat heb ik gdaan in deze issue
+  - [feedback opdrachtgever](https://github.com/fdnd-agency/designingforrecognition/issues/202#issuecomment-3795293551)
+
+de taken van inez verdelen nadat ineze uit de groep was hebben we haar taken moeten verdelen, ook had zij feedback gekregen die verwerkt moest worden.
+Mikiyas heeft de hero secrion opgepaskt, en ik heb de filters opgepakt.
+  - [hero section](https://github.com/fdnd-agency/designingforrecognition/issues/146)
+  - [filters](https://github.com/fdnd-agency/designingforrecognition/issues/48)
+
+***Etra***
+- PR feedback verwerkt
+  - [spacing](https://github.com/fdnd-agency/designingforrecognition/pull/156#issuecomment-3754453361)
+  - [readable text](https://github.com/fdnd-agency/designingforrecognition/pull/158#issuecomment-3754465770)
+
+- PR feedback gegeven
+  - [sponsor carousel](https://github.com/fdnd-agency/designingforrecognition/pull/128#issuecomment-3585398427)
+
+- [Mikiyas geholpen met een merge conflict](https://github.com/fdnd-agency/designingforrecognition/pull/143)
+
+
+### 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
 > mentor programma
+
+- 1ste jaars geholpen Tijdens mentoren
+  - [geholpen met JS tijdens online les dag](https://github.com/MathijsN/the-startup-responsive-interactive-website/blob/bec1f4af24b3f9c1ce10123320f20661f900f212/script.js#L84-L97C7)
+  - [feedback op HTML en tips](https://github.com/ahlamad/fix-the-flow-interactive-website/issues/7#issuecomment-3614020079)
+  - eerst samen feedback geven zodat daarna het zelf kunnen doen
+    - https://github.com/Tjeerd-JW/the-startup-responsive-interactive-website/issues/8
+    - https://github.com/Tjeerd-JW/the-startup-responsive-interactive-website/issues/7
+    - https://github.com/Tjeerd-JW/the-startup-responsive-interactive-website/issues/10
+    - https://github.com/Tjeerd-JW/the-startup-responsive-interactive-website/issues/11
+    - https://github.com/Tjeerd-JW/the-startup-responsive-interactive-website/issues/2
+
+
+- mikiyas heeft een full time job en wanneer hij wat later zijn later afmaakt of vergraagd wordt hou ik wel rekening daarmee
+- ook is hij alleen savonds avaible dus ik probeer met hem dan in de bieb te zeitten en helpen
+Door rekening te houden met zijn beschikbaarheid bleef de samenwerking prettig en konden we taken zonder frustratie afronden
 
 ---
 
