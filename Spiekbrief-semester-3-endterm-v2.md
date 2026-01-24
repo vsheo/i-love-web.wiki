@@ -158,7 +158,6 @@ na de sprint review maak ik een korte samen vatting van de punten die we gaan op
 - PR feedback verwerken, samenvattenb wat ik heb veranderd uit de feedback en laten zien hoe het eerst was, en nu na de feedback verwerkt is
   - [PR spacing](https://github.com/fdnd-agency/designingforrecognition/pull/156#issuecomment-3744850414)
 - [in PR doorvragen voor wat ik niet begrijp](https://github.com/fdnd-agency/designingforrecognition/pull/192#pullrequestreview-3678340111)
-  - 
 
 
 ***Extra***
@@ -174,6 +173,14 @@ na de sprint review maak ik een korte samen vatting van de punten die we gaan op
 > sprint review voorbereiding  
 > expert review hoe je daar hebt gepresenteerd
 
+- aan het eind van het project heb ik de technische documentatie geschreven voor dingen die wat moeilijker te begrijpen zijn, zoals onze manier van kleuren definieren en hoe remote functions werken daarbij uitgelegd hoe het werkt hoe je het kan gebruiken en wat de voordelen zijn en waarom wij voor dit kozen. zo kunnen de volgende team beter begrijpen hoe onze code in elkaar zit zodat ze het verder kunnen gebruiken
+  - [technische documentatie](https://github.com/fdnd-agency/designingforrecognition/blob/dev/docs/key-components.md)
+
+
+- in de readme bij design choises heb ik uit gelegd waarom wij voor OKLCH en HSL kozen ipv HEX
+  - [readme design choices color](https://github.com/fdnd-agency/designingforrecognition/tree/dev#colors)
+
+
 ### 3.3.3 Documenteert op professionele wijze en bespreekt voortgang binnen het team.
 
 > pull request maybe retrospect  
@@ -181,7 +188,16 @@ na de sprint review maak ik een korte samen vatting van de punten die we gaan op
 > readme contibuting en hand over ook
 
 - dit was de laatste sprint dus ik heb tijd besteed om onze documentatie op orde te krijgen, ik heb de readme geupdate, contributing ook en dan de technische documentatie en handover geshreven zodat het volgend team weet hoe ze verdr kunnen met onze project en dat ze onze code kunnen begrijpen
-  - https://github.com/fdnd-agency/designingforrecognition/issues/164
+  - [Quality assurance - Documentation](https://github.com/fdnd-agency/designingforrecognition/issues/164)
+
+- om voor goede feedback te vragen en makkelijker aan te geven wat veranderd is in mijn brach Schrijf ik duidelijke Pull requests
+  - PR met duidelijke beschrijving en review vragen
+    - [spacing between elements](https://github.com/fdnd-agency/designingforrecognition/pull/156)
+    - [design consistency](https://github.com/fdnd-agency/designingforrecognition/pull/198)
+    - [accessibility improvements](https://github.com/fdnd-agency/designingforrecognition/pull/193)
+    - [code quality](https://github.com/fdnd-agency/designingforrecognition/pull/189)
+
+
 
 ---
 
@@ -194,15 +210,48 @@ na de sprint review maak ik een korte samen vatting van de punten die we gaan op
 > je stappen plan die je standaard neemt  
 > star reflectie
 
+- we hadden allemaal in vershillende componenten gewerkt en code samengevoegd. voordat we verdergingen met verbeteringen en enhancements wou ik ervoor zorgen dan onze code opgeschoond en consistent is. daarom heb ik deze user story bedacht uitgewerkt en daarna voorgesteld aan de team. daarna ben ik gaan uitzoeken hoe ik een custom prettier code formatter kan instelled, zo9dat we makkelijker code precies op dezelfde manier formatten. maar ook om bijvoorbeeld om put comma weg te laten in JS of om de regel lengte lanbger te maken zodat images/picture elementen op 1 regel blijven ipv overgaat naar de volgende regel
+  - [format code](https://github.com/fdnd-agency/designingforrecognition/issues/88)
+  - in sub issues hoe ik prettier heb uitgezocht
+
+
+***Extra***
+- als ik een probleem zag probeer de in het om te zetten naar een user story, en die user story uit werken volgende de definitions of readfy, en daarna de user story voor te stellen aan de team
+user stories:
+  - [structured details page](https://github.com/fdnd-agency/designingforrecognition/issues/75)
+  - [element spacing](https://github.com/fdnd-agency/designingforrecognition/issues/126)
+
+- onderzoek methode
+  - [prettier formatter](https://github.com/fdnd-agency/designingforrecognition/issues/88?issue=fdnd-agency%7Cdesigningforrecognition%7C89)
+  - [coding spike](https://github.com/fdnd-agency/designingforrecognition/issues/142)
+  - [remote function](https://github.com/fdnd-agency/designingforrecognition/issues/58#issuecomment-3589140873)
+
+
+
 ### 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 
 > schetsen en redigns zoeken coding spike issues en filter figma
 
-### 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
+- toen ik de filters werkend probeerde te maken met remote functions heb ik de html moeten aan passe woordoor de layout in css niet meer goed was. voordat ik de layout opnieuw maakte heb ik nagedacht over veschillende scherm formaten en schatsen gemaakt
+  - [filter component breakdowns](https://github.com/fdnd-agency/designingforrecognition/issues/58#issuecomment-3664684065)
 
-> verbetering op CSS colors  
+- tijdens morphological chart oefening heb ik inspiratie opgezeocht voor nieuwe project kaartjes en daarna redesigns gemaakt in figma
+  - [project card redesign](https://github.com/fdnd-agency/designingforrecognition/issues/91)
+
+***Extra***
+- [coding spike schetsen](https://github.com/fdnd-agency/designingforrecognition/issues/136#issuecomment-3606359200)
+- schetsen uit notebook
+
+### 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
 > laat de meeste interesante code zien, laat zien waar je van alles met elkaar combineert. moet kunnen uitleggen  
 > als gevraagd wordt voor iets soortgelijks
+
+ik heb de filters werkend gemaakt met remote functions een nieuwe sveltekit technologie. hiervoor heb ik het volgende met elkaar samen laten werken, data fetchen filter parameters ophalen uit een html form die. op de server een .remote file gebruiken om te filteren uit te voeren. de gefilterde lijst vanuit een ander component ophalen. en runes gebruiken om de nieuwe data in te laden
+- [filter remote function](https://github.com/fdnd-agency/designingforrecognition/issues/58#issuecomment-3589140873)
+- [filter remote function remake](https://github.com/vsheo/i-love-web/wiki/Sveltekit-remote-functions)
+
+***Extra***
+- verbetering op CSS colors
 
 ---
 
