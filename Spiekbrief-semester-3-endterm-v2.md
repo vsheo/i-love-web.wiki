@@ -264,11 +264,20 @@ ik heb de filters werkend gemaakt met remote functions een nieuwe sveltekit tech
 > onder begeleiding, wat voor type frontender ben jij. na sem 4 moet je duidelijk antwoord op kunnen geven
 > CSS weekly frontend focus blogs
 
+
+
 ### 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
 
 > bij mentor programma issues met linkjes
+
+- ik heb een blog geschreven over remote functions en deze ook gedelt met de tribe
+  - [filter remote blog](https://github.com/vsheo/i-love-web/wiki/Sveltekit-remote-functions)
 
 ### 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
 
 > inschatten van je eigen niveau opzichte van alle andere studenten  
 > waarmee ben ik bezeig wat doen anderen. wat kan ik dat andere niet kunnen. wat zet mij apart van anderen
+
+- ik denk zelf verder waarvoor kan dit handig zijn, bijvoorbeeld met we kregen CSS color workshop van koop, en ik zocht daarna voor een manier hoe ik dat kon toepassen, maar ook hoe het handig te gebruiken is. het zlfde met sveltekit, we kregen school basis mee in sprint 13 heel weinig maar ik was zelf op zoek naar hoe kan ik dit indelen, wat is handig ook vaan de team om tye gebruiken, hoe kan ik het verder schalern, waarvoor worde welke files gebruikt. en daarna zat ik vast met wat ik nu doe zou ik eingelijk ook in liquid kunnen doen, zo kwam ik bij meer geadvanceerde svelte concepten zoal remote functions
+
+Ik merk dat ik sterk ben in het structureren van frontend-projecten en het zoeken naar schaalbare oplossingen. Tegelijk liep ik vast bij complexere architectuurkeuzes, zoals de vraag of functionaliteit ook in Liquid kon worden opgelost. Door dit bespreekbaar te maken en mij te verdiepen in geavanceerdere SvelteKit-concepten zoals remote functions, heb ik mijn grenzen verlegd en geleerd wanneer ik hulp of verdieping nodig heb
