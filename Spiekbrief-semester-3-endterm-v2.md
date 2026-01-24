@@ -99,7 +99,7 @@ in sprint 16 hadden we de eerste versie van al onze componenten af, en samen gev
 - PR request waarin ik uitleg wat ik heb gedaan, met images van before en after en ook naar wat voor feedback ik vraag. daarna verwerk ik de feedback en als dat af is merge ik het
   - https://github.com/fdnd-agency/designingforrecognition/pull/156
 
-tijdens in sprint 17 tijdens de sprint review heb ik als feedback gekregen dat de ronde hoeken niet passen bij de huis stijl, en dat er teveel met de kleur variaties gebruikt wordt. dit was groten deels op mijn component. nadat ik de ronde hoeken weg had gehaald het ik met de team overlegd dat het inconsitent is om soms wel ronde hoeken te hebben en soms niet, dus hebben wij besloten om de ronde hoeken overal weg te halen dat heb ik gdaan in deze issue
+- tijdens in sprint 17 tijdens de sprint review heb ik als feedback gekregen dat de ronde hoeken niet passen bij de huis stijl, en dat er teveel met de kleur variaties gebruikt wordt. dit was groten deels op mijn component. nadat ik de ronde hoeken weg had gehaald het ik met de team overlegd dat het inconsitent is om soms wel ronde hoeken te hebben en soms niet, dus hebben wij besloten om de ronde hoeken overal weg te halen dat heb ik gdaan in deze issue
   - [feedback opdrachtgever](https://github.com/fdnd-agency/designingforrecognition/issues/202#issuecomment-3795293551)
 
 de taken van inez verdelen nadat ineze uit de groep was hebben we haar taken moeten verdelen, ook had zij feedback gekregen die verwerkt moest worden.
@@ -116,6 +116,8 @@ Mikiyas heeft de hero secrion opgepaskt, en ik heb de filters opgepakt.
   - [sponsor carousel](https://github.com/fdnd-agency/designingforrecognition/pull/128#issuecomment-3585398427)
 
 - [Mikiyas geholpen met een merge conflict](https://github.com/fdnd-agency/designingforrecognition/pull/143)
+
+- [feedback verwerkt door mikiyas en ik](https://github.com/fdnd-agency/designingforrecognition/issues/135)
 
 
 ### 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
@@ -143,6 +145,27 @@ Door rekening te houden met zijn beschikbaarheid bleef de samenwerking prettig e
 ### 3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
 
 > sprint review, contact met de opdracht gever en hoe je met die feedback omgaat
+
+- tijdens de sprint review maak ik aantekeningen niet alleen van mij maar ook van medestudenten die aan het presenteren zijn. tijdens het presenteren maak ik korte aan tekeningen die ik ook met derest van de groep deel.
+na de sprint review maak ik een korte samen vatting van de punten die we gaan oppakken voordat we
+  - [sprint review](https://github.com/fdnd-agency/designingforrecognition/issues/135)
+
+
+- voor de sprint review heb ik een lijst gemaakt van wat ik wil laten zien en wat ik wil vragen/ weten
+  - [sprint review voorbereiding](https://docs.google.com/document/d/108Pg6UWYMck9Yy7_mnb_iPttRg715DCzJ8K1rnexwKo/edit?tab=t.go3e917bihtt)
+
+***Extra***
+- PR feedback verwerken, samenvattenb wat ik heb veranderd uit de feedback en laten zien hoe het eerst was, en nu na de feedback verwerkt is
+  - [PR spacing](https://github.com/fdnd-agency/designingforrecognition/pull/156#issuecomment-3744850414)
+- [in PR doorvragen voor wat ik niet begrijp](https://github.com/fdnd-agency/designingforrecognition/pull/192#pullrequestreview-3678340111)
+  - 
+
+
+***Extra***
+- [sprint review 16 google docs](https://docs.google.com/document/d/1xjgSgZ_JZCkW_AcdWanJNHKiIHTR1JBkjgMQiNmPwRs/edit?tab=t.0)
+- [sprint review 17 google docs](https://docs.google.com/document/d/1434IDpzRE0rNigCJOtbOvXu93MHiUILBZWm7ghJjEP8/edit?tab=t.0)
+- [sprint review 17 issue](https://github.com/fdnd-agency/designingforrecognition/issues/202)
+
 
 ### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
 
