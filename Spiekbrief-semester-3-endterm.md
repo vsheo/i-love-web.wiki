@@ -98,7 +98,16 @@ in de vorige voor en na
 
 ## Probleemoplossend vermogen
 ### 3.4.1 Analyseert een vraag, signaleert knelpunten en kiest onderbouwd een oplossingsrichting.
-- 
+- als ik een probleem zag probeer de in het om te zetten naar een user story, en die user story uit werken volgende de definitions of readfy, en daarna de user story voor te stellen aan de team
+- user stories:
+  - https://github.com/fdnd-agency/designingforrecognition/issues/75
+  - https://github.com/fdnd-agency/designingforrecognition/issues/88
+  - https://github.com/fdnd-agency/designingforrecognition/issues/121
+  - https://github.com/fdnd-agency/designingforrecognition/issues/126
+  - https://github.com/fdnd-agency/designingforrecognition/issues/162
+- in deze issue staat meerdere keer wat voor probleem ik tegen kwam en hoe ik die heb opgelost: https://github.com/fdnd-agency/designingforrecognition/issues/58
+  - ook in deze tijdens het testen van de vorige issue: https://github.com/fdnd-agency/designingforrecognition/issues/147
+- remote function onderzoek: https://github.com/fdnd-agency/designingforrecognition/issues/58#issuecomment-3589140873
 > user stories
 > filter component
 > coding spike
@@ -106,14 +115,19 @@ in de vorige voor en na
 > je stappen plan die je standaard neemt
 > star reflectie
 
+
 ### 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
-- 
+- filter breakdowns: https://github.com/fdnd-agency/designingforrecognition/issues/58#issuecomment-3664684065
+- morpholigical chart (check ook gelinkte pr): https://github.com/fdnd-agency/designingforrecognition/issues/91
+  - zeggen hoe de morpho chart hielp met het simpler maken van project card
+- schetsen van hoe data verstuurt wordt naar componenten
 > schetsen en redigns zoeken coding spike issues en filter figma
-> 
+
+
 
 ### 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
-- 
-> filter functie
+- remote function
+- Header rebuild
 > verbetering op CSS colors
 > laat de meeste interesante code zien, laat zien waar je van alles met elkaar combineert. moet kunnen uitleggen
 > als gevraagd wordt voor iets soortgelijks
@@ -130,14 +144,35 @@ in de vorige voor en na
 > CSS weekly frontend focus blogs
 
 ### 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
-- 
-> remote functio blog
+- remote functio blog: https://github.com/vsheo/i-love-web/wiki/Sveltekit-remote-functions
+  - gedeelt met mede studenten
+- eerst een gezaamelijke review doen zodat ze zien hoe ik dat aan neem zodat ze erna zelf beter beeld hebben van waarnaar gekeken moet of kan worden
+  - feedback aan eerste jaars: https://github.com/ahlamad/fix-the-flow-interactive-website/issues/7#issuecomment-3614020079
+  - https://github.com/Tjeerd-JW/the-startup-responsive-interactive-website/issues/8#event-22158078990
+  - https://github.com/gijscreator/look-and-feel-styleguide/issues/11#event-20939894850
+  - https://github.com/IsaacEswa/look-and-feel-styleguide/issues/6
+
+  - advies aan 2de jaars met voorbeeld: https://github.com/fdnd-agency/bijlmerchronicles/pull/133
+  - fedback geven 2de jaars: https://github.com/fdnd-agency/bijlmerchronicles/issues/135#event-22184905862
+
+
+  - https://github.com/Tjeerd-JW/the-startup-responsive-interactive-website/issues/2#event-22134374396
 > bij mentor programma issues met linkjes
 
 ### 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
-- 
+- ik denk zelf verder waarvoor kan dit handig zijn, bijvoorbeeld met we kregen CSS color workshop van koop, en ik zocht daarna voor een manier hoe ik dat kon toepassen, maar ook hoe het handig te gebruiken is. het zlfde met sveltekit, we kregen school basis mee in sprint 13 heel weinig maar ik was zelf op zoek naar hoe kan ik dit indelen, wat is handig ook vaan de team om tye gebruiken, hoe kan ik het verder schalern, waarvoor worde welke files gebruikt. en daarna zat ik vast met wat ik nu doe zou ik eingelijk ook in liquid kunnen doen, zo kwam ik bij meer geadvanceerde svelte concepten zoal remote functions
+
+- Ik merk dat ik sterk ben in het structureren van frontend-projecten en het zoeken naar schaalbare oplossingen. Tegelijk liep ik vast bij complexere architectuurkeuzes, zoals de vraag of functionaliteit ook in Liquid kon worden opgelost. Door dit bespreekbaar te maken en mij te verdiepen in geavanceerdere SvelteKit-concepten zoals remote functions, heb ik mijn grenzen verlegd en geleerd wanneer ik hulp of verdieping nodig heb
+
 > inschatten van je eigen niveau opzichte van alle andere studenten
 > waarmee ben ik bezeig wat doen anderen. wat kan ik dat andere niet kunnen. wat zet mij apart van anderen
 
 
 > voor volgende assesment bedenk leervragen en voeg die toe in portflow
+
+
+
+
+
+ontvangen feedback verwerken: https://github.com/fdnd-agency/designingforrecognition/pull/188
+in detail feedback geven: https://github.com/fdnd-agency/footguard/issues/167#issuecomment-3647321677
