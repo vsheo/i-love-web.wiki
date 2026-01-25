@@ -8,38 +8,46 @@
 > moscow, user story  
 > hoeveel grip je hebt op je werk
 
-- sprint planning maken van sprint 18, met mikiyas samen overlegen, daarna todo in vulen met issues volgens prioriteren wat eerst moet en wat daarna
-  - https://docs.google.com/document/d/108Pg6UWYMck9Yy7_mnb_iPttRg715DCzJ8K1rnexwKo/edit?tab=t.6m75rk8jr3gv
+In sprint 18 was het nodig om een duidelijke planning te maken voor de taken rondom quality assurance na. Mijn taak was om samen met het team structuur te maken en vast te leggen wat er allemaal moest gebeuren. Ik heb meegewerkt aan het opstellen van een planning en deze uitgewerkt in een overzichtelijke to-do-lijst, voordat we het toevoegen aan de project board. Hierdoor had het team duidelijkheid over de aanpak en de vervolgstappen binnen het project.
 
-in sprint 16 hadden we de eerste versie van al onze componenten af, en samen gevoegd op de home en details pagina. ik zag dat dit een perfect moment was om onze code op te schonen voordat we verder gingen met verberign enenhancements
+- https://docs.google.com/document/d/108Pg6UWYMck9Yy7_mnb_iPttRg715DCzJ8K1rnexwKo/edit?tab=t.6m75rk8jr3gv
+- screenshot voor zekerheid toevoegen
+
+In sprint 16 hadden we de eerste versie van al onze componenten afgerond en samengevoegd op de home en detailspagina’s. Mijn taak was om te beoordelen of de code klaar was om verder op door te bouwen. Ik zag dat dit een geschikt moment was om de code op te schonen voordat we nieuwe verbeteringen en enhancements zouden toevoegen. Daarom heb ik de bestaande code geanalyseerd, duplicaties samengevoegd volgens het DRY principe en de structuur verbeterd. Dit zorgde voor overzichtelijkere en beter onderhoudbare code, en ik heb geleerd dat tijdig opschonen latere problemen voorkomt.
 
 - https://github.com/fdnd-agency/designingforrecognition/issues/93
 
-- sprint 17 de filter component van inez moest nog werkend gemaakt worden. maar inez was uit het project dus ik heb belsoten om die op te nemen. het was met html en css al gemaakt. dus heb eerst de filter werkend gekregen. toen ik daarmee bezig was had ik door dat het html aangepast moest worden en daardoor de CSS ook, ik heb toen besloten een nieuw schets te maken en bijna alle css opnieuw te schrijven,
-  daarna heb ik het bgrondig getest
-  - filtercomponent: https://github.com/fdnd-agency/designingforrecognition/issues/58
-  - filter component testen: https://github.com/fdnd-agency/designingforrecognition/issues/147
-  - filter PR: https://github.com/fdnd-agency/designingforrecognition/pull/155
+In sprint 17 moest de filtercomponent van Inez nog werkend worden gemaakt, maar omdat zij niet meer aan het project deelnam, heb ik besloten deze taak over te nemen. De HTML en CSS waren al aanwezig, maar de functionaliteit werkte nog niet. Ik heb eerst de filterfunctionaliteit geïmplementeerd en merkte daarbij dat de HTML structuur aangepast moest worden, wat ook gevolgen had voor de CSS. Daarom heb ik een nieuwe schets gemaakt en vrijwel alle CSS opnieuw geschreven. Het resultaat was een goed werkende en grondig geteste filtercomponent.
+
+- filtercomponent: https://github.com/fdnd-agency/designingforrecognition/issues/58
+- filter component testen: https://github.com/fdnd-agency/designingforrecognition/issues/147
+- filter PR: https://github.com/fdnd-agency/designingforrecognition/pull/155
 
 ### 3.1.2 Combineert onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
 
 > DRY, PE, hoe import en export je files, wit ruimte, regels per regel centreren text, contrast, contributing en verwijzen naar waar je die afspraken gebruikt
 
-- wij hebben onze componenten files in gericht volges Atomic design principe atoms voor ... molecules voor en organnsism voor ...
+Binnen het project wilden we meer structuur aanbrengen in onze componentenbestanden. Mijn taak was om samen met het team een duidelijke en consistente indeling te bepalen. We hebben ervoor gekozen om onze component files in te richten volgens het Atomic Design-principe, waarbij atoms, molecules en organisms elk een eigen map kregen. Hierdoor werd de codebase overzichtelijker en gemakkelijker te onderhouden. Ik heb geleerd dat een duidelijke structuur bijdraagt aan betere samenwerking en schaalbaarheid van het project.
+
 - [issue/user atomic design story](https://github.com/fdnd-agency/designingforrecognition/issues/122)
 - [files](https://github.com/fdnd-agency/designingforrecognition/tree/dev/src/lib)
 - [uitleg in docs/](https://github.com/fdnd-agency/designingforrecognition/blob/dev/docs/code-structure.md#components)
 
-- om ervoor te zorgen dat onmze code voldoet aan de code conventies van FDND voor text heb ikeen issue aangemaakt waar we dat controleren eb gelijk verbetren
-  - [rules for readable text](https://github.com/fdnd-agency/designingforrecognition/issues/106)
-  - [text alignment](https://github.com/fdnd-agency/designingforrecognition/issues/107)
-  - [modular scale for text](https://github.com/fdnd-agency/designingforrecognition/issues/108)
+Om ervoor te zorgen dat onze code voldeed aan de FDND-codeconventies voor tekst, heb ik dit onderdeel zelfstandig opgepakt. Mijn taak was om uit te zoeken welke tekstconventies binnen FDND gelden en hoe deze toegepast moesten worden. Ik heb de verschillende conventies onderzocht en elke conventie omgezet in een apart issue, zodat ze gericht aangepakt konden worden. Hierdoor ontstond er duidelijk overzicht en konden verbeteringen gestructureerd worden doorgevoerd. Ik heb geleerd dat het opdelen van kwaliteitsrichtlijnen in concrete issues helpt om ze beter toe te passen.
 
-- wij gebruiken layout.svelte, page.svelte layout page.server en layout.server files. om duidelijk te maken hoe wij de verschillende files gebruiken heb ik hier uitgelg wat elke file doet
-  - [uitleg in tech docs](https://github.com/fdnd-agency/designingforrecognition/blob/dev/docs/code-structure.md#layout-and-routing)
+- [rules for readable text](https://github.com/fdnd-agency/designingforrecognition/issues/106)
+- [text alignment](https://github.com/fdnd-agency/designingforrecognition/issues/107)
+- [modular scale for text](https://github.com/fdnd-agency/designingforrecognition/issues/108)
 
-- zodat iedereen op dezelfde manier werkt met branches heb ik in contributing hier uitgelegd hoe we werken met branches 
-  - [git flow](https://github.com/fdnd-agency/designingforrecognition/blob/dev/CONTRIBUTING.md#git-flow)
+Binnen het project werkten we met verschillende bestanden zoals layout.svelte, page.svelte, layout.server en page.server, wat voor onduidelijkheid kon zorgen. Mijn taak was om helder te maken hoe en wanneer deze bestanden gebruikt worden. Ik heb eerst onderzocht waarvoor elke file dient door de GitHub-repositories van docenten te bekijken en heb op basis daarvan een eigen uitleg opgesteld. Deze uitleg zorgde voor meer structuur en consistent gebruik van de bestanden binnen het team. Ik heb geleerd dat goed onderzoek en duidelijke uitleg bijdragen aan beter samenwerken.
+
+- [uitleg in tech docs](https://github.com/fdnd-agency/designingforrecognition/blob/dev/docs/code-structure.md#layout-and-routing)
+- [wat elke file doet](https://github.com/vsheo/your-tribe-for-life-profile-card/issues/21)
+- [sveltekit structure](https://github.com/fdnd-agency/designingforrecognition/issues/19)
+
+Om ervoor te zorgen dat iedereen op dezelfde manier met branches werkte, was het nodig om duidelijke afspraken vast te leggen. Mijn taak was om deze werkwijze te onderzoeken en begrijpelijk te documenteren. Ik heb de Git Flow-conventies bestudeerd en deze vervolgens vertaald naar een duidelijke uitleg met voorbeelden in het contributing-document. Hierdoor wist iedereen hoe we met branches moesten werken binnen het project.
+
+- [git flow](https://github.com/fdnd-agency/designingforrecognition/blob/dev/CONTRIBUTING.md#git-flow)
 
 ### 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
 
@@ -52,16 +60,19 @@ in sprint 16 hadden we de eerste versie van al onze componenten af, en samen gev
   - [Performace](https://github.com/fdnd-agency/designingforrecognition/issues/178)
   - [Progressive Enhanced](https://github.com/fdnd-agency/designingforrecognition/issues/179)
 
-- responsivenes hebben we vakert getest, dit keer zocht ik naar een ander manier om dat te doen, zo kwam ik op de responsivetesttool website terecht. hier kon ik de live link invullen en testen door op verschillende devices te klikken
-  - [responsive test issue](https://github.com/fdnd-agency/designingforrecognition/issues/176)
+Tijdens de laatste sprint heb ik voor quality assurance de definitieve versie van de website nog één keer grondig getest op responsiveness. Mijn taak was om te controleren of alles correct werkte voordat het project werd opgeleverd. Hoewel we responsiviteit al vaker hadden getest, heb ik dit keer bewust gekozen voor een andere aanpak door een online responsive testtool te gebruiken. Ik heb de live link ingevoerd en de website getest op verschillende devices. Dit gaf extra zekerheid over de kwaliteit van het eindresultaat en liet mij zien dat het combineren van testmethodes waardevol is.
 
-- tijdens het project heb ik vaker gezeien dat we 100% kregen voor accesibility lighbthoudse tests. ik heb ok meerdere keren tab en screenreader accesibility probeert te verbeteren. in sprin t 18 heb ik besloten om axe devtools te gebruiken voor deze test ik wou weten als dit hetzelfde zou zijn of andere problemen zou laten zien die lighouthouse en ik zelf niet gevonden ahd
-  - [accessibility test issue](https://github.com/fdnd-agency/designingforrecognition/issues/177)
-  - [accessibility PR](https://github.com/fdnd-agency/designingforrecognition/pull/193)
-  - reduced motion in de PR
+- [responsive test issue](https://github.com/fdnd-agency/designingforrecognition/issues/176)
 
-- voor progressive enhancement heb ik browser stack gebruikt. ik heb eerst meest gebruikte devices/ os versies en meest gebruikte browser versies opgezocht, dan heb ik gekenen als de meest gebruikte browser versies gebruikt kunnen worden voor de devices
-  - [browser stack PE tests](https://github.com/fdnd-agency/designingforrecognition/issues/179)
+Tijdens de laatste sprint heb ik voor quality assurance de accessibility van de website getest. Tijdens het project hadden we vaker gezien dat we 100% scoorden op accessibility in Lighthouse en had ik ook meerdere keren tab- en screenreader-toegankelijkheid verbeterd. In sprint 18 heb ik daarom besloten om Axe DevTools te gebruiken om te controleren of deze tool andere of extra problemen zou tonen. Ik heb hiermee de website getest en vergeleken met de resultaten van Lighthouse en mijn eigen controles. Dit gaf extra inzicht in de toegankelijkheid en liet mij zien dat het gebruik van meerdere tools helpt om accessibility grondiger te beoordelen.
+
+- [accessibility test issue](https://github.com/fdnd-agency/designingforrecognition/issues/177)
+- [accessibility PR](https://github.com/fdnd-agency/designingforrecognition/pull/193)
+- reduced motion in de PR
+
+Tijdens de laatste sprint heb ik voor quality assurance de progressive enhancement van de website getest. Eerder had ik al getest op mijn eigen oudere devices en verschillende browsers op mijn laptop, maar voor een bredere dekking heb ik BrowserStack gebruikt. Ik heb eerst onderzocht welke devices, besturingssystemen en browsers het meest gebruikt worden en op basis daarvan testcombinaties gekozen. Vervolgens heb ik de website op deze combinaties getest en de gevonden problemen direct opgelost. Dit zorgde voor een beter ondersteunde eindversie van de website.
+
+- [browser stack PE tests](https://github.com/fdnd-agency/designingforrecognition/issues/179)
 
 **_Rappe test per component_**
 
@@ -81,33 +92,38 @@ in sprint 16 hadden we de eerste versie van al onze componenten af, en samen gev
 
 > campvuur en retrospect, inhoeverre je hebt gedacht over de manier van samen werken verbeteren
 
-- retrospect 16 gemaakty en uitgevoerd, wat besproken is tijdens het gesprek heb ik toegevoegd aan contributing en daarna een lijst gemaakt van de verbetyer puntenb die we komende sprint zullen oppakken
-  - https://github.com/fdnd-agency/designingforrecognition/blob/dev/CONTRIBUTING.md#agreements-from-retrospective-sprint-16
+Tijdens sprint 16 hebben we samen een retrospect opgesteld en uitgevoerd om terug te kijken op hoe de vorige sprint was verlopen. Onze taak was om gezamenlijk door de oefeningen te gaan en te bespreken wat goed ging en wat we de volgende sprint beter konden doen. Ik heb actief meegedaan aan de reflectie en geholpen om verbeterpunten concreet te maken. De besproken punten zijn vastgelegd en vormden input voor de volgende sprint. Ik heb geleerd dat gezamenlijk reflecteren helpt om het teamproces continu te verbeteren.
 
-- restrospect 18 toen we deze gingen plannen hebben we besloten om deze niet alleen terug kijken naar vorig sprint maar naar het heel project, en ipv verbeter unten voor komende sprint, tips geven voor het volgend project
-  - [retro in de details tag](https://github.com/fdnd-agency/designingforrecognition/blob/dev/CONTRIBUTING.md#agreements-from-retrospective-sprint-18)
+- https://github.com/fdnd-agency/designingforrecognition/blob/dev/CONTRIBUTING.md#agreements-from-retrospective-sprint-16
 
+Tijdens sprint 18 hebben we de retrospect gepland met de keuze om niet alleen terug te kijken op de vorige sprint, maar op het gehele project. Onze taak was om samen te reflecteren op het proces en ervaringen te delen. In plaats van verbeterpunten voor een volgende sprint hebben we tips en leerpunten opgesteld voor een volgend project. Dit zorgde voor waardevolle inzichten over wat goed werkte en wat we anders zouden aanpakken. Ik heb geleerd dat een bredere retrospect helpt om lessen beter mee te nemen naar toekomstige projecten.  
+in de details tag staat wat besproken werd
 
+- [retro in de details tag](https://github.com/fdnd-agency/designingforrecognition/blob/dev/CONTRIBUTING.md#agreements-from-retrospective-sprint-18)
 
 ### 3.2.2 Draagt verantwoording voor eigen resultaten, benoemt teamresultaten en informeert belanghebbenden over de voortgang.
 
 > taken optijd af. geven ebn verwerken van feedback
 
-- voor quality assurance over code en design hadden we besloten dat we beide alle taken zouden uitvoeren, ik was wat sneller, dus nadat ik alles had getest en verwerkt had heb ik een samenvatting gemaakt in de issue zodat mijn team wist wat ik al gedaa had
-  - [QA code & design](https://github.com/fdnd-agency/designingforrecognition/issues/165)
+Voor de quality assurance op code en design hadden we afgesproken dat we beiden alle taken zouden uitvoeren. Mijn taak was om deze controles uit te voeren en bevindingen te verwerken. Omdat ik sneller klaar was, heb ik alle tests uitgevoerd, de feedback verwerkt en daarna een duidelijke samenvatting geplaatst in de issue. Hierdoor wist mijn team precies wat al gedaan was en wat nog openstond.
 
-- PR request waarin ik uitleg wat ik heb gedaan, met images van before en after en ook naar wat voor feedback ik vraag. daarna verwerk ik de feedback en als dat af is merge ik het
-  - https://github.com/fdnd-agency/designingforrecognition/pull/156
+- [QA code & design](https://github.com/fdnd-agency/designingforrecognition/issues/165)
 
-- tijdens in sprint 17 tijdens de sprint review heb ik als feedback gekregen dat de ronde hoeken niet passen bij de huis stijl, en dat er teveel met de kleur variaties gebruikt wordt. dit was groten deels op mijn component. nadat ik de ronde hoeken weg had gehaald het ik met de team overlegd dat het inconsitent is om soms wel ronde hoeken te hebben en soms niet, dus hebben wij besloten om de ronde hoeken overal weg te halen dat heb ik gdaan in deze issue
-  - [feedback opdrachtgever](https://github.com/fdnd-agency/designingforrecognition/issues/202#issuecomment-3795293551)
+Binnen het project heb ik een pull request aangemaakt om mijn werk duidelijk te communiceren met het team. Mijn taak was om inzichtelijk te maken welke aanpassingen ik had gedaan en welke feedback ik nodig had. Ik heb in de PR uitgelegd wat ik heb veranderd, inclusief before- en after-afbeeldingen en een gerichte feedbackvraag. Na het ontvangen van feedback heb ik deze verwerkt en de wijzigingen gemerged. Ik heb geleerd dat een duidelijke PR het reviewproces versnelt en de meer gerichte feedback terug ontvangt
 
-de taken van inez verdelen nadat ineze uit de groep was hebben we haar taken moeten verdelen, ook had zij feedback gekregen die verwerkt moest worden.
-Mikiyas heeft de hero secrion opgepaskt, en ik heb de filters opgepakt.
-  - [hero section](https://github.com/fdnd-agency/designingforrecognition/issues/146)
-  - [filters](https://github.com/fdnd-agency/designingforrecognition/issues/48)
+- https://github.com/fdnd-agency/designingforrecognition/pull/156
 
-***Etra***
+Tijdens de sprint 17 review kreeg ik feedback dat de ronde hoeken niet pasten bij de huisstijl en dat er te veel kleurvariaties werden gebruikt, wat grotendeels betrekking had op mijn component. Mijn taak was om deze feedback te analyseren en passende aanpassingen door te voeren. Nadat ik de ronde hoeken had verwijderd, heb ik met het team overlegd dat het inconsistent was om deze soms wel en soms niet te gebruiken. We hebben daarom besloten om de ronde hoeken overal te verwijderen, wat ik vervolgens heb doorgevoerd in een aparte issue.
+
+- [feedback opdrachtgever](https://github.com/fdnd-agency/designingforrecognition/issues/202#issuecomment-3795293551)
+
+Nadat Inez uit de groep was gestapt, moesten haar openstaande taken en ontvangen feedback opnieuw verdeeld worden binnen het team. Onze taak was om deze werkzaamheden eerlijk en efficiënt op te pakken zodat het project geen vertraging opliep. We hebben samen besproken wie welke onderdelen zou overnemen, waarbij Mikiyas de hero section heeft opgepakt en ik verantwoordelijk werd voor de filters. Ik heb vervolgens de filtertaken en bijbehorende feedback verwerkt. Dit zorgde ervoor dat alle onderdelen alsnog werden afgerond en liet zien hoe belangrijk flexibiliteit binnen een team is.
+
+- [hero section](https://github.com/fdnd-agency/designingforrecognition/issues/146)
+- [filters](https://github.com/fdnd-agency/designingforrecognition/issues/48)
+
+**_Etra_**
+
 - PR feedback verwerkt
   - [spacing](https://github.com/fdnd-agency/designingforrecognition/pull/156#issuecomment-3754453361)
   - [readable text](https://github.com/fdnd-agency/designingforrecognition/pull/158#issuecomment-3754465770)
@@ -119,9 +135,11 @@ Mikiyas heeft de hero secrion opgepaskt, en ik heb de filters opgepakt.
 
 - [feedback verwerkt door mikiyas en ik](https://github.com/fdnd-agency/designingforrecognition/issues/135)
 
-
 ### 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
+
 > mentor programma
+
+Tijdens de online les ben ik langs meerdere groepscalls gegaan om eerstejaars te helpen met code reviews. Ik heb eerst samen met hen één code review gedaan, zodat ze konden zien hoe ik het als tweedejaars aanpak, waar ik op let en hoe ik feedback verwoord in issues. Daarna hebben ze de overige reviews zelf uitgevoerd. Dit gaf hen meer inzicht en vertrouwen in het reviewproces
 
 - 1ste jaars geholpen Tijdens mentoren
   - [geholpen met JS tijdens online les dag](https://github.com/MathijsN/the-startup-responsive-interactive-website/blob/bec1f4af24b3f9c1ce10123320f20661f900f212/script.js#L84-L97C7)
@@ -133,10 +151,7 @@ Mikiyas heeft de hero secrion opgepaskt, en ik heb de filters opgepakt.
     - https://github.com/Tjeerd-JW/the-startup-responsive-interactive-website/issues/11
     - https://github.com/Tjeerd-JW/the-startup-responsive-interactive-website/issues/2
 
-
-- mikiyas heeft een full time job en wanneer hij wat later zijn later afmaakt of vergraagd wordt hou ik wel rekening daarmee
-- ook is hij alleen savonds avaible dus ik probeer met hem dan in de bieb te zeitten en helpen
-Door rekening te houden met zijn beschikbaarheid bleef de samenwerking prettig en konden we taken zonder frustratie afronden
+Mikiyas heeft een fulltime baan en is daardoor vaak pas later op de dag of alleen ’s avonds beschikbaar voor het project. Ik hield hier bewust rekening mee zodat de samenwerking voor iedereen prettig bleef. Door mijn planning aan te passen en ’s avonds samen met hem in de bibliotheek te werken, kon ik hem ondersteunen wanneer hij beschikbaar was. Op deze manier toonde ik begrip voor zijn situatie en werkritme. Dit zorgde voor een respectvolle samenwerking waarin we taken zonder goed konden afronden.
 
 ---
 
@@ -146,25 +161,25 @@ Door rekening te houden met zijn beschikbaarheid bleef de samenwerking prettig e
 
 > sprint review, contact met de opdracht gever en hoe je met die feedback omgaat
 
-- tijdens de sprint review maak ik aantekeningen niet alleen van mij maar ook van medestudenten die aan het presenteren zijn. tijdens het presenteren maak ik korte aan tekeningen die ik ook met derest van de groep deel.
-na de sprint review maak ik een korte samen vatting van de punten die we gaan oppakken voordat we
-  - [sprint review](https://github.com/fdnd-agency/designingforrecognition/issues/135)
+Tijdens de sprint review maakte ik aantekeningen, niet alleen van mijn eigen presentatie maar ook van die van medestudenten. Mijn taak was om belangrijke feedback en aandachtspunten vast te leggen. Tijdens het presenteren noteerde ik korte punten en deelde deze erna met de rest van de groep. Na de sprint review heb ik een korte samenvatting gemaakt van de punten die we gingen oppakken. Dit zorgde ervoor dat iedereen dezelfde informatie had en wist wat de vervolgstappen waren.
 
+- [sprint review](https://github.com/fdnd-agency/designingforrecognition/issues/135)
 
-- voor de sprint review heb ik een lijst gemaakt van wat ik wil laten zien en wat ik wil vragen/ weten
-  - [sprint review voorbereiding](https://docs.google.com/document/d/108Pg6UWYMck9Yy7_mnb_iPttRg715DCzJ8K1rnexwKo/edit?tab=t.go3e917bihtt)
+Voor de sprint review heb ik een lijst gemaakt met wat ik wilde laten zien en welke vragen ik wilde stellen. Mijn taak was om de presentatie goed voor te bereiden en gericht feedback op te halen. Ik heb vooraf bepaald welke onderdelen belangrijk waren om te tonen en waar ik input op nodig had. Hiermee probeerde ik vooraf te zorgen dat de sprint review vlot verliep en kregen we gerichte feedback.
 
-***Extra***
+- [sprint review voorbereiding](https://docs.google.com/document/d/108Pg6UWYMck9Yy7_mnb_iPttRg715DCzJ8K1rnexwKo/edit?tab=t.go3e917bihtt)
+
+**_Extra_**
+
 - PR feedback verwerken, samenvattenb wat ik heb veranderd uit de feedback en laten zien hoe het eerst was, en nu na de feedback verwerkt is
   - [PR spacing](https://github.com/fdnd-agency/designingforrecognition/pull/156#issuecomment-3744850414)
 - [in PR doorvragen voor wat ik niet begrijp](https://github.com/fdnd-agency/designingforrecognition/pull/192#pullrequestreview-3678340111)
 
+**_Extra_**
 
-***Extra***
 - [sprint review 16 google docs](https://docs.google.com/document/d/1xjgSgZ_JZCkW_AcdWanJNHKiIHTR1JBkjgMQiNmPwRs/edit?tab=t.0)
 - [sprint review 17 google docs](https://docs.google.com/document/d/1434IDpzRE0rNigCJOtbOvXu93MHiUILBZWm7ghJjEP8/edit?tab=t.0)
 - [sprint review 17 issue](https://github.com/fdnd-agency/designingforrecognition/issues/202)
-
 
 ### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
 
@@ -173,13 +188,13 @@ na de sprint review maak ik een korte samen vatting van de punten die we gaan op
 > sprint review voorbereiding  
 > expert review hoe je daar hebt gepresenteerd
 
-- aan het eind van het project heb ik de technische documentatie geschreven voor dingen die wat moeilijker te begrijpen zijn, zoals onze manier van kleuren definieren en hoe remote functions werken daarbij uitgelegd hoe het werkt hoe je het kan gebruiken en wat de voordelen zijn en waarom wij voor dit kozen. zo kunnen de volgende team beter begrijpen hoe onze code in elkaar zit zodat ze het verder kunnen gebruiken
-  - [technische documentatie](https://github.com/fdnd-agency/designingforrecognition/blob/dev/docs/key-components.md)
+Aan het eind van het project heb ik technische documentatie geschreven voor onderdelen die lastiger te begrijpen zijn, zoals onze manier van kleuren definiëren en hoe remote functions werken. Mijn taak was om deze keuzes en werkwijzen duidelijk uit te leggen voor toekomstige teams. Ik heb beschreven hoe het werkt, hoe je het kunt gebruiken, wat de voordelen zijn en waarom wij hiervoor hebben gekozen. Hierdoor is de codebase beter te begrijpen en makkelijker over te nemen. Ik heb geleerd dat goede documentatie essentieel is voor de duurzaamheid van een project.
 
+- [technische documentatie](https://github.com/fdnd-agency/designingforrecognition/blob/dev/docs/key-components.md)
 
-- in de readme bij design choises heb ik uit gelegd waarom wij voor OKLCH en HSL kozen ipv HEX
-  - [readme design choices color](https://github.com/fdnd-agency/designingforrecognition/tree/dev#colors)
+In de README heb ik bij de design choices uitgelegd waarom wij hebben gekozen voor OKLCH en HSL in plaats van HEX. Mijn taak was om deze ontwerpkeuzes begrijpelijk en overtuigend over te brengen aan anderen die met het project verder werken. Ik heb de voordelen benoemd, zoals betere controle over contrast, consistentere kleuren en betere toegankelijkheid. Door deze keuzes goed te onderbouwen, kunnen belanghebbenden begrijpen waarom dit de beste oplossing was. Ik heb geleerd dat duidelijke argumentatie helpt om ontwerpbeslissingen te onderbouwen en draagvlak te creëren.
 
+- [readme design choices color](https://github.com/fdnd-agency/designingforrecognition/tree/dev#colors)
 
 ### 3.3.3 Documenteert op professionele wijze en bespreekt voortgang binnen het team.
 
@@ -187,17 +202,17 @@ na de sprint review maak ik een korte samen vatting van de punten die we gaan op
 > commit messages, pull requests en issues  
 > readme contibuting en hand over ook
 
-- dit was de laatste sprint dus ik heb tijd besteed om onze documentatie op orde te krijgen, ik heb de readme geupdate, contributing ook en dan de technische documentatie en handover geshreven zodat het volgend team weet hoe ze verdr kunnen met onze project en dat ze onze code kunnen begrijpen
-  - [Quality assurance - Documentation](https://github.com/fdnd-agency/designingforrecognition/issues/164)
+Omdat dit de laatste sprint was, heb ik extra tijd besteed aan het op orde brengen van onze documentatie. Mijn taak was om het project goed overdraagbaar te maken voor een volgend team. Ik heb de README en contributing geüpdatet en daarnaast technische documentatie en een handover geschreven. Hierdoor kan het volgende team begrijpen wat we hebben gedaan, hoe het project werkt en hoe de code verder gebruikt kan worden. Ik heb geleerd dat een goede afronding en duidelijke documentatie net zo belangrijk zijn als de code zelf.
 
-- om voor goede feedback te vragen en makkelijker aan te geven wat veranderd is in mijn brach Schrijf ik duidelijke Pull requests
-  - PR met duidelijke beschrijving en review vragen
-    - [spacing between elements](https://github.com/fdnd-agency/designingforrecognition/pull/156)
-    - [design consistency](https://github.com/fdnd-agency/designingforrecognition/pull/198)
-    - [accessibility improvements](https://github.com/fdnd-agency/designingforrecognition/pull/193)
-    - [code quality](https://github.com/fdnd-agency/designingforrecognition/pull/189)
+- [Quality assurance - Documentation](https://github.com/fdnd-agency/designingforrecognition/issues/164)
 
+Om goede feedback te krijgen en duidelijk te maken wat er is veranderd in mijn branch, schrijf ik duidelijke pull requests. Mijn taak was om mijn werk overzichtelijk en professioneel te documenteren voor het team, zodat ze weten waarop zij moeten reviewen. Ik heb PR’s aangemaakt met een heldere beschrijving van de wijzigingen en expliciete reviewvragen. Hierdoor wist het team precies waar ze op moesten letten en konden we ze gerichte feedback geven. Ik heb geleerd dat duidelijke PR’s de samenwerking en kwaliteit van het project verbeteren.
 
+- PR met duidelijke beschrijving en review vragen
+  - [spacing between elements](https://github.com/fdnd-agency/designingforrecognition/pull/156)
+  - [design consistency](https://github.com/fdnd-agency/designingforrecognition/pull/198)
+  - [accessibility improvements](https://github.com/fdnd-agency/designingforrecognition/pull/193)
+  - [code quality](https://github.com/fdnd-agency/designingforrecognition/pull/189)
 
 ---
 
@@ -210,47 +225,52 @@ na de sprint review maak ik een korte samen vatting van de punten die we gaan op
 > je stappen plan die je standaard neemt  
 > star reflectie
 
-- we hadden allemaal in vershillende componenten gewerkt en code samengevoegd. voordat we verdergingen met verbeteringen en enhancements wou ik ervoor zorgen dan onze code opgeschoond en consistent is. daarom heb ik deze user story bedacht uitgewerkt en daarna voorgesteld aan de team. daarna ben ik gaan uitzoeken hoe ik een custom prettier code formatter kan instelled, zo9dat we makkelijker code precies op dezelfde manier formatten. maar ook om bijvoorbeeld om put comma weg te laten in JS of om de regel lengte lanbger te maken zodat images/picture elementen op 1 regel blijven ipv overgaat naar de volgende regel
-  - [format code](https://github.com/fdnd-agency/designingforrecognition/issues/88)
-  - in sub issues hoe ik prettier heb uitgezocht
+Omdat we allemaal in verschillende componenten hadden gewerkt en de code was samengevoegd, wilde ik eerst zorgen dat de code opgeschoond en consistent was voordat we verdergingen met verbeteringen en enhancements. Mijn taak was om hiervoor een aanpak te bedenken en dit met het team af te stemmen. Ik heb een user story uitgewerkt en deze voorgesteld aan het team, waarna ik heb onderzocht hoe we een custom Prettier code formatter konden instellen. Ik heb de formatter zo ingericht dat we de code op dezelfde manier formatteren, bijvoorbeeld zonder trailing commas in JavaScript en met een langere regellengte zodat image- en picture-elementen op één regel blijven. Dit zorgde voor consistentere code en maakt de volgende refactor makkelijker.
 
+- [format code](https://github.com/fdnd-agency/designingforrecognition/issues/88)
+- in sub issues hoe ik prettier heb uitgezocht
 
-***Extra***
-- als ik een probleem zag probeer de in het om te zetten naar een user story, en die user story uit werken volgende de definitions of readfy, en daarna de user story voor te stellen aan de team
+**_Extra_**
+
+Wanneer ik een probleem zag binnen het project, probeerde ik dit om te zetten naar een user story. Mijn taak was om dit probleem duidelijk en werkbaar te maken voor het team. Ik werkte de user story uit volgens de Definition of Ready en stelde deze daarna voor aan het team. Hierdoor konden we samen beslissen of en hoe we het probleem gingen oppakken. Ik heb geleerd dat goed uitgewerkte user stories met hulpbronnen en of stappenplannen helpen om problemen gestructureerd aan te pakken
 user stories:
-  - [structured details page](https://github.com/fdnd-agency/designingforrecognition/issues/75)
-  - [element spacing](https://github.com/fdnd-agency/designingforrecognition/issues/126)
+
+- [structured details page](https://github.com/fdnd-agency/designingforrecognition/issues/75)
+- [element spacing](https://github.com/fdnd-agency/designingforrecognition/issues/126)
 
 - onderzoek methode
   - [prettier formatter](https://github.com/fdnd-agency/designingforrecognition/issues/88?issue=fdnd-agency%7Cdesigningforrecognition%7C89)
   - [coding spike](https://github.com/fdnd-agency/designingforrecognition/issues/142)
   - [remote function](https://github.com/fdnd-agency/designingforrecognition/issues/58#issuecomment-3589140873)
 
-
-
 ### 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 
 > schetsen en redigns zoeken coding spike issues en filter figma
 
-- toen ik de filters werkend probeerde te maken met remote functions heb ik de html moeten aan passe woordoor de layout in css niet meer goed was. voordat ik de layout opnieuw maakte heb ik nagedacht over veschillende scherm formaten en schatsen gemaakt
-  - [filter component breakdowns](https://github.com/fdnd-agency/designingforrecognition/issues/58#issuecomment-3664684065)
+Toen ik de filters werkend maakte met remote functions, moest ik de HTML aanpassen waardoor de bestaande CSS-layout niet meer klopte. Mijn taak was om een nieuwe layout te bedenken die goed werkte op verschillende schermformaten. Voordat ik de layout opnieuw bouwde, heb ik schetsen gemaakt om mogelijke oplossingsrichtingen te bedenken. Deze schetsen hielpen om daarna de layout te onderbouwen. Hierdoor kon ik gericht een responsieve en consistente layout uitwerken.
+
+- [filter component breakdowns](https://github.com/fdnd-agency/designingforrecognition/issues/58#issuecomment-3664684065)
 
 - tijdens morphological chart oefening heb ik inspiratie opgezeocht voor nieuwe project kaartjes en daarna redesigns gemaakt in figma
   - [project card redesign](https://github.com/fdnd-agency/designingforrecognition/issues/91)
 
-***Extra***
+**_Extra_**
+
 - [coding spike schetsen](https://github.com/fdnd-agency/designingforrecognition/issues/136#issuecomment-3606359200)
 - schetsen uit notebook
 
 ### 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
+
 > laat de meeste interesante code zien, laat zien waar je van alles met elkaar combineert. moet kunnen uitleggen  
 > als gevraagd wordt voor iets soortgelijks
 
-ik heb de filters werkend gemaakt met remote functions een nieuwe sveltekit technologie. hiervoor heb ik het volgende met elkaar samen laten werken, data fetchen filter parameters ophalen uit een html form die. op de server een .remote file gebruiken om te filteren uit te voeren. de gefilterde lijst vanuit een ander component ophalen. en runes gebruiken om de nieuwe data in te laden
+Voor het project heb ik de filters werkend gemaakt met remote functions, een nieuwe technologie binnen SvelteKit. Mijn taak was om verschillende onderdelen goed met elkaar te laten samenwerken. Ik heb data gefetcht, filterparameters uit een HTML-formulier opgehaald, deze op de server verwerkt in een .remote-file en de gefilterde lijst in een ander component opgehaaald en gebruikt. Met behulp van runes heb ik gezorgd dat nieuwe data correct werd ingeladen. Dit liet zien dat ik complexe technische onderdelen kan combineren tot één werkende oplossing.
+
 - [filter remote function](https://github.com/fdnd-agency/designingforrecognition/issues/58#issuecomment-3589140873)
 - [filter remote function remake](https://github.com/vsheo/i-love-web/wiki/Sveltekit-remote-functions)
 
-***Extra***
+**_Extra_**
+
 - verbetering op CSS colors
 
 ---
@@ -264,13 +284,11 @@ ik heb de filters werkend gemaakt met remote functions een nieuwe sveltekit tech
 > onder begeleiding, wat voor type frontender ben jij. na sem 4 moet je duidelijk antwoord op kunnen geven
 > CSS weekly frontend focus blogs
 
-
-
 ### 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
 
 > bij mentor programma issues met linkjes
 
-- ik heb een blog geschreven over remote functions en deze ook gedelt met de tribe
+Tijdens het project heb ik remote functions werkend gekregen en wilde deze kennis verder verdiepen en delen. Mijn taak was om de opgedane kennis eigen te maken en te controleren of ik deze goed begreep. Voordat ik een blog schreef, heb ik remote functions opnieuw opgebouwd in een leeg project om te verifiëren dat alles wat ik wilde beschrijven klopte. Daarna heb ik een blog geschreven en deze gedeeld met de tribe. Hierdoor heb ik mijn eigen kennis versterkt en mijn ervaring kunnen delen.
   - [filter remote blog](https://github.com/vsheo/i-love-web/wiki/Sveltekit-remote-functions)
 
 ### 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
@@ -278,6 +296,11 @@ ik heb de filters werkend gemaakt met remote functions een nieuwe sveltekit tech
 > inschatten van je eigen niveau opzichte van alle andere studenten  
 > waarmee ben ik bezeig wat doen anderen. wat kan ik dat andere niet kunnen. wat zet mij apart van anderen
 
-- ik denk zelf verder waarvoor kan dit handig zijn, bijvoorbeeld met we kregen CSS color workshop van koop, en ik zocht daarna voor een manier hoe ik dat kon toepassen, maar ook hoe het handig te gebruiken is. het zlfde met sveltekit, we kregen school basis mee in sprint 13 heel weinig maar ik was zelf op zoek naar hoe kan ik dit indelen, wat is handig ook vaan de team om tye gebruiken, hoe kan ik het verder schalern, waarvoor worde welke files gebruikt. en daarna zat ik vast met wat ik nu doe zou ik eingelijk ook in liquid kunnen doen, zo kwam ik bij meer geadvanceerde svelte concepten zoal remote functions
+Na de CSS Color-workshop ben ik zelf verder gaan nadenken over hoe ik deze kennis praktisch kon toepassen binnen het project. Mijn taak was om de kleuren toe te voegen aan de CSS styleguide. Tijdens het uitwerken merkte ik dat er veel herhaalde code ontstond, wat mij aanzette om te zoeken naar een oplossing die niet alleen makkelijk te gebruiken was, maar ook voldeed aan het DRY-principe. Ik heb daarom onderzocht welke aanpak het meest schaalbaar en overzichtelijk was voor het team. Dit zorgde voor een beter gestructureerde en toekomstbestendige styleguide.
 
-Ik merk dat ik sterk ben in het structureren van frontend-projecten en het zoeken naar schaalbare oplossingen. Tegelijk liep ik vast bij complexere architectuurkeuzes, zoals de vraag of functionaliteit ook in Liquid kon worden opgelost. Door dit bespreekbaar te maken en mij te verdiepen in geavanceerdere SvelteKit-concepten zoals remote functions, heb ik mijn grenzen verlegd en geleerd wanneer ik hulp of verdieping nodig heb
+Ik merk dat ik vaak verder doordenk over waarom iets handig is en wat ik er precies mee kan. Op een gegeven moment vroeg ik mij af waarom we SvelteKit gebruikten, omdat de dingen die ik in sveltekit deed ook in Liquid gedaan kon worden. Door deze gedachte ben ik verder gaan verdiepen in geavanceerdere SvelteKit-concepten, zoals remote functions.
+
+
+In het eerste schooljaar moesten we bij elke sprint opnieuw met het schrijven van code. ik vond dat juist goed omdat ik mijn oude code vaak slordig vond en het moeilijk vond om eruit te halen wat ik zocht. Elke keer dat ik opnieuw begon, probeerde ik mijn CSS anders op te zetten.  
+In het begin nestte ik helemaal niet. Daarna ging ik juist alles nesten, waarbij de HTML-DOM-structuur volledig terug te zien was in de CSS. Vervolgens ben ik gaan onderzoeken wanneer nesten echt handig is. Uiteindelijk kwam ik tot de mnethode die ik nu nogsteeds gebruik, een container in HTML te nesten in CSS.  
+Bijvoorbeeld: als ik een ul heb(de container), dan nest ik in de CSS alles wat zich binnen die ul bevindt, zoals de li en de elementen binnen de li. Wanneer een container verantwoordelijk is voor de layout van andere elementen, nest ik daar alle child-elementen onder.
