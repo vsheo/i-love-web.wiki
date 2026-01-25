@@ -1,5 +1,14 @@
 # Bewijslast
 
+notes in google docs
+- [user stories + planning](https://docs.google.com/document/d/108Pg6UWYMck9Yy7_mnb_iPttRg715DCzJ8K1rnexwKo/edit?tab=t.6m75rk8jr3gv)
+- [sprint review 17](https://docs.google.com/document/d/1434IDpzRE0rNigCJOtbOvXu93MHiUILBZWm7ghJjEP8/edit?tab=t.0)
+- [aprint review 16](https://docs.google.com/document/d/1xjgSgZ_JZCkW_AcdWanJNHKiIHTR1JBkjgMQiNmPwRs/edit?tab=t.0)
+- [debriefing](https://docs.google.com/document/d/1MjURZ37yvF3CBHVY9ijfeNjlDgntT6P2fB14l2QXUXI/edit?tab=t.0#heading=h.n1lqstqt05at)
+- [retrospect 14](https://docs.google.com/document/d/1bkGk4m6vnmvKXhOG74JfGW4z7a0unlv8yQs3iTzG3sk/edit?tab=t.0#heading=h.2b389rx4ybfo)
+- [sprint review 13](https://docs.google.com/document/d/16YHfHRR1KZUtSo1DnBd9UUtTft9ifPG6e_3LImPG0Nk/edit?tab=t.0)
+- 
+
 ## Methodisch handelen
 
 ### 3.1.1 Richt in overleg projecten in volgens de development-lifecycle.
