@@ -7,7 +7,7 @@ notes in google docs
 - [debriefing](https://docs.google.com/document/d/1MjURZ37yvF3CBHVY9ijfeNjlDgntT6P2fB14l2QXUXI/edit?tab=t.0#heading=h.n1lqstqt05at)
 - [retrospect 14](https://docs.google.com/document/d/1bkGk4m6vnmvKXhOG74JfGW4z7a0unlv8yQs3iTzG3sk/edit?tab=t.0#heading=h.2b389rx4ybfo)
 - [sprint review 13](https://docs.google.com/document/d/16YHfHRR1KZUtSo1DnBd9UUtTft9ifPG6e_3LImPG0Nk/edit?tab=t.0)
-- 
+- [spiekbrief endterm S3 v1](https://github.com/vsheo/i-love-web/wiki/Spiekbrief-semester-3-endterm-v1)
 
 ## Methodisch handelen
 
