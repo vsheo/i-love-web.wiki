@@ -297,8 +297,8 @@ Voor het project heb ik de filters werkend gemaakt met remote functions, een nie
 
 Tijdens de Living Standards-opdracht mocht ik zelf een onderwerp binnen frontend development onderzoeken. Ik heb ervoor gekozen om mij te verdiepen in CSS functions. Ik heb onderzocht hoe deze functies werken, waarvoor ze gebruikt worden en welke voordelen ze bieden. Op basis van dit onderzoek heb ik een samenvatting geschreven en mijn bevindingen gedeeld. Hierdoor heb ik mijn kennis verdiept en geleerd hoe ik nieuwe technieken zelfstandig kan uitzoeken.
 - [living stanbdards 16](https://github.com/vsheo/i-love-web/wiki/Living-standards-S16)
-- [verder gegaan met @function](https://codepen.io/vrsh/pen/RNRLzBK)
-- 
+- [verder gegaan met @function (voor text)](https://codepen.io/vrsh/pen/RNRLzBK)
+- [attributes en if() voor color blindness color palette](https://codepen.io/vrsh/pen/yyJPBea?editors=0100)
 
 ### 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
 
