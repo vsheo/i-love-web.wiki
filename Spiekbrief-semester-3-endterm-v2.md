@@ -300,6 +300,7 @@ Tijdens de Living Standards-opdracht mocht ik zelf een onderwerp binnen frontend
 - [@function - box shadow experiment](https://codepen.io/vrsh/pen/jEravNv?editors=0100)
 - [@function - voor dark mode text](https://codepen.io/vrsh/pen/RNRLzBK)
 - [attributes en if() voor color blindness color palette](https://codepen.io/vrsh/pen/yyJPBea?editors=0100)
+- [color() improvement](https://codepen.io/vrsh/pen/PwzEYvw?editors=1100)
 
 ### 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
 
