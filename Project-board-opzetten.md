@@ -18,32 +18,32 @@ And  then I enable `Bulk import items`, which ensures that issues created in the
 
 ## Columns
 After creating the project board, I find it useful to immediately set up all columns and adjust their descriptions.  
-- Epic: A larger feature made up of several related user stories.
-- Backlog: User stories, tasks, and bugs that are planned but not yet selected for a sprint.
-- Todo: Items selected for the current sprint and ready to be worked on.
-- In progress: Work that is currently being actively developed.
-- Review: Completed work awaiting review, testing, or approval.
-- Done: Work that meets the Definition of Done.
+- `Epic`: A larger feature made up of several related user stories.
+- `Backlog`: User stories, tasks, and bugs that are planned but not yet selected for a sprint.
+- `Todo`: Items selected for the current sprint and ready to be worked on.
+- `In progress`: Work that is currently being actively developed.
+- `Review`: Completed work awaiting review, testing, or approval.
+- `Done`: Work that meets the Definition of Done.
 
 ## Issues – Project Board Fields
 In each issue, you can find several fields on the right-hand side. These fields are also reflected in the project board.  
 <img width="300" height="350" alt="image" src="https://github.com/user-attachments/assets/c2e96360-e139-4b6f-964a-59b85a6a5606" />
-- Priority: Used to apply the MoSCoW method (Must, Should, Could, Won’t) to indicate the importance of an issue.
-- Size: Indicates how complex you think the work is, estimated using Planning Poker with a Fibonacci scale.
-- Estimate: The expected time needed to complete the issue (I use hours). The total of all estimates is visible per column.
-- Iteration: Used to assign issues to sprints. Filtering by iteration shows all work completed within a specific sprint.  
-- start date and target date: Used to set deadlines. Especially useful when reviewing or planning work in the roadmap.
+- `Priority`: Used to apply the MoSCoW method (Must, Should, Could, Won’t) to indicate the importance of an issue.
+- `Size`: Indicates how complex you think the work is, estimated using Planning Poker with a Fibonacci scale.
+- `Estimate`: The expected time needed to complete the issue (I use hours). The total of all estimates is visible per column.
+- `Iteration`: Used to assign issues to sprints. Filtering by iteration shows all work completed within a specific sprint.  
+- `start date` and `target date`: Used to set deadlines. Especially useful when reviewing or planning work in the roadmap.
 
 ### Customizing These Fields
-In the top-right corner, click the three dots and select **Settings**.   
+In the top-right corner, click the `three dots` and then `Settings`.   
 <img width="800" height="100" alt="image" src="https://github.com/user-attachments/assets/2e52b87a-e42d-4174-8195-2f0a684fc576" />
-- status: These represent the columns we created earlier on the project board.
-- sub-issues progress: I find this field distracting, so I disable it. **I will show how to do this later.** 
-- priority: Here I define my MoSCoW fields, based on sprints, each with a short description  
-- size: Here I create values based on the Fibonacci sequence, used for Planning Poker estimates.  
-- estimate I only adjust the name by adding `in hours` to make the meaning clearer.
-- itteration: Used for sprints. I prefer two-week sprints, so I leave this setting unchanged.
-- start date and target date: I also leave these fields as they are.
+- `status`: These represent the columns we created earlier on the project board.
+- `sub-issues progress`: I find this field distracting, so I disable it. ***I will show how to do this later.*** 
+- `priority`: Here I define my MoSCoW fields, based on sprints, each with a short description  
+- `size`: Here I create values based on the Fibonacci sequence, used for Planning Poker estimates.  
+- `estimate`: I only adjust the name by adding `in hours` to make the meaning clearer.
+- `itteration`: Used for sprints. I prefer two-week sprints, so I leave this setting unchanged.
+- `start date` and `target date`: I also leave these fields as they are.
 
 ### Visible Fields
 In the project board, you can see which fields are selected for that issues. I find the default layout unclear, so I customize it via `View → Fields`:  
@@ -56,7 +56,8 @@ The fields I keep visible are:
 - Labels
 - Parent issue
 - Assignees
-The order of these fields determines how they appear in the issue view.
+
+The order of these fields determines how they appear in the issue view. (drag and drop to youyr preference)
 
 ### Labels
 I mostly do not work with labels and only use a label for `bugs`.  
