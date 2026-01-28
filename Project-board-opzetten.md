@@ -1,5 +1,14 @@
 # Projectboard Customisations
+## Table of Contents
 
+- [Projectboard Customisations](#projectboard-customisations)
+  - [Setting up the project board](#setting-up-the-project-board)
+  - [Columns](#columns)
+  - [Issues – Project Board Fields](#issues--project-board-fields)
+    - [Customizing These Fields](#customizing-these-fields)
+    - [Visible Fields](#visible-fields)
+    - [Labels](#labels)
+  - [Charts](#charts)
 
 ## Setting up the project board
 In the repository, go to Projects and click the green `+ New project` button.  
