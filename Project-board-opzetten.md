@@ -7,6 +7,7 @@
   - [Customizing These Fields](#customizing-these-fields)
   - [Visible Fields](#visible-fields)
   - [Labels](#labels)
+  - [Type](#type)
 - [Charts](#charts)
 
 ## Setting up the project board
@@ -59,10 +60,35 @@ The fields I keep visible are:
 
 The order of these fields determines how they appear in the issue view. (drag and drop to youyr preference)
 
-### Labels
-I mostly do not work with labels and only use a label for `bugs`.  
-To create or modify labels: `open an issue` → `click the settings icon next to Labels` → `Then click Edit labels at the bottom`   
-By default, a bug label already exists, so I do not change anything here.
+### Labels  
+How to create or modify labels:  
+`open an issue` → `click the settings icon next to Labels` → `Then click Edit labels at the bottom`   
+By default, a bug label already exists, so I do not change anything here.  
+
+I usually do not work with labels. With labels, you can add multiple values to a single issue, such as multiple MoSCoW priorities or multiple sizes.  
+In the fields that we adjusted earlier, only one option can be selected by default. Selecting multiple options is not possible, and when you change the value, it is updated rather than added.
+
+### Type
+In my FDND agency project from semester 3, there was a field called Type.  
+This field was used to indicate what kind of issue it was, for example an epic, feature, or task.  
+It is similar to labels, but only one option can be selected.  
+The Type field does not exist by default in GitHub Projects, you need to create it yourself.
+
+In Project settings (the three dots in the top right corner of the project board → Settings),  
+you can create custom fields by clicking the `+` button.  
+<img width="515" height="393" alt="image" src="https://github.com/user-attachments/assets/8c2c4ac4-07a0-46a2-8636-a7a8f2df6d0c" />
+
+I named the field `Type`,  
+set the field type to `Single select`,  
+and created the following options:
+- `EPIC`
+- `USER-STORY`
+- `FEATURE`
+- `TASK`
+- `BUG`
+- `FEEDBACK`
+- `DOCUMENTATION`
+I use uppercase names so they are easier to distinguish visually on the project board.
 
 ## Charts
 When you click `Insights` in the top-right corner of the project board, you can access the charts view.  
