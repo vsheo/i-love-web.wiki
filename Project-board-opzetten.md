@@ -8,6 +8,9 @@
   - [Visible Fields](#visible-fields)
   - [Labels](#labels)
   - [Type](#type)
+  - [Issue Templates](#issue-templates)
+- [Branches](#Branches)
+  - [Pull Request Template](#pull-request-template)
 - [Charts](#charts)
 
 ## Setting up the project board
@@ -89,6 +92,37 @@ and created the following options:
 - `FEEDBACK`
 - `DOCUMENTATION`
 I use uppercase names so they are easier to distinguish visually on the project board.
+
+### Issue Templates
+To ensure that issues are written clearly and consistently, you can create issue templates that help guide users when creating an issue.  
+In your repository settings, under Issues:  
+<img width="800" height="60" alt="image" src="https://github.com/user-attachments/assets/0e847782-e219-42dc-9744-12510bf8b3aa" />  
+<img width="800" height="275" alt="image" src="https://github.com/user-attachments/assets/5155a632-4475-4e80-9089-ba544b5a459a" />  
+GitHub provides default templates, but you can also create custom templates tailored to your project.  
+
+You can also create a `.github/ISSUE_TEMPLATE` folder in the root of your project and write all your issue templates there.  
+After that, you can push them to GitHub.  
+
+After creating the issue templates, GitHub automatically shows all available issue template options when you create a new issue. You can then select the appropriate template and fill in the required information.
+
+
+## Branches
+When creating a branch, I prefer to start from the issue.  
+In the right hand column of the issue, you can find the option to `create a branch`, which is then automatically linked to that issue.  
+This also ensures a consistent branch naming convention by including the `issue number` and `issue title`  
+<img width="460" height="141" alt="image" src="https://github.com/user-attachments/assets/4a4ef9a0-8d92-4015-81d4-a8e4ea0c3019" />
+
+You can click `Create branch` and follow the steps in the popup to create a new branch.  
+By selecting `Checkout locally`, GitHub provides the terminal commands that you can copy and paste into the terminal of your project directory.  
+You can also use `GitHub Desktop`. Both options are convenient because the branch is created for you and you are automatically switched to that branch.
+
+
+### Pull Request Template
+In the `.github/` folder, you can also create pull request templates.  
+The file must be named `PULL_REQUEST_TEMPLATE.md`  
+Just like with issues, the contents of this template are automatically shown when a pull request is created.
+
+
 
 ## Charts
 When you click `Insights` in the top-right corner of the project board, you can access the charts view.  
