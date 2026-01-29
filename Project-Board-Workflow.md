@@ -1,6 +1,5 @@
-# Projectboard Customisations
+# Project Board Workflow
 ## Table of Contents
-
 - [Setting up the project board](#setting-up-the-project-board)
 - [Columns](#columns)
 - [Issues – Project Board Fields](#issues--project-board-fields)
