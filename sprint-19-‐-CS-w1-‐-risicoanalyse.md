@@ -14,30 +14,6 @@ Schrijf een scopebeschrijving alsof je een externe consultant bent. Neem het vol
 - Aanpak: in 6–10 zinnen hoe je gaat werken (4 lagen, BIV, risico’s, maatregelen).
 - Aannames: minimaal 5 aannames (bv. “geen SOC aanwezig”, “MFA niet organisatiebreed” etc.)
 
-### Doel van de analyse: waarom doen we dit, wat levert het bestuur op?
-controleren als de gegevens van medewerkens en patienten veilig staan
-
-### Scope: welke organisatieonderdelen en systemen analyseer je?
-- menselijkelaag
-  - medewerkers: artsen, verpleegkundigen, zorgcoördinatoren, administratief personeel, IT-specialisten en externe zorgprofessionals, stagiairs en zorgstudenten
-- Bedrijfsprocessenlaag
-  - behandelplannen
-- Informatie, data- en applicatielaag
-  - medische dossiers, medicatiegegevens, lab-resultaten, beeldmateriaal, communicatie tussen zorgverlener en patiënt
-- Infrastructuurlaag
-  - Elektronisch Zorg- en Patiëntendossier (EZPD), Vanguard Connect is een Cloud gebaseerde webapplicatie, API-koppelingen, Azure Active
-Directory, Cloud gebaseerde HR- en
-planningsapplicatie
-
-### Out-of-scope: wat neem je niet mee (en waarom)?
-
-### Aanpak: in 6–10 zinnen hoe je gaat werken (4 lagen, BIV, risico’s, maatregelen).
-Casus document doornemen, volgens 4 lagen nagaan wat problemen zou kunnen opleveren.  
-bepalen wat de kans is dat het risico optreed en hoe zwaar de impact van de risico is, dit in een tabel weergeven.  
-maatregelen aanraden om de risicos te verminderen of voorkomen.
-
-### Aannames: minimaal 5 aannames
-
 ---
 
 ## Opdracht 1.2 — Assetregister (min. 24 assets
