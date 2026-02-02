@@ -44,13 +44,6 @@
 - BIV ( beschikbaarheid, integriteit,  vertrouwelijk)
 - kroonjuwelen
 
-
-<img width="1576" height="752" alt="image" src="https://github.com/user-attachments/assets/a018040a-2d56-471a-b131-d6ad61cfcd4b" />
-
-
-<img width="1352" height="795" alt="image" src="https://github.com/user-attachments/assets/bbbf18cb-574f-45e9-8d7a-c0e40c1979d1" />
-
-
-<img width="1301" height="667" alt="image" src="https://github.com/user-attachments/assets/ee979471-3cf9-4f4f-9ba8-d29f4ee9edcc" />
+[Opdracht week 1](https://github.com/vsheo/i-love-web/wiki/sprint-19-%E2%80%90-CS-w1-%E2%80%90-risicoanalyse)
 
 [risicobeoordeling](https://www.ncsc.nl/routekaart-risicomanagement/risicobeoordeling)
