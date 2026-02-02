@@ -37,7 +37,7 @@
 
 ---
 
-## workshop week 1
+## [workshop week 1](https://dlo.mijnhva.nl/d2l/le/lessons/691484/topics/2831176)
 > professioneel document over risico analyse inleveren
 - scope bepalen
 - assets inventariseren in de 4 lagen
