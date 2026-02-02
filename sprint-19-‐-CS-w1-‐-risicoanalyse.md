@@ -10,7 +10,28 @@ Schrijf een scopebeschrijving alsof je een externe consultant bent. Neem het vol
 - Scope: welke organisatieonderdelen en systemen analyseer je?
 - Out-of-scope: wat neem je niet mee (en waarom)?
 - Aanpak: in 6–10 zinnen hoe je gaat werken (4 lagen, BIV, risico’s, maatregelen).
-- Aannames: minimaal 5 aannames (bv. “geen SOC aanwezig”, “MFA niet organisatiebreed” etc.
+- Aannames: minimaal 5 aannames (bv. “geen SOC aanwezig”, “MFA niet organisatiebreed” etc.)
+
+### Doel van de analyse: waarom doen we dit, wat levert het bestuur op?
+controleren als de gegevens van medewerkens en patienten veilig staan
+
+### Scope: welke organisatieonderdelen en systemen analyseer je?
+- menselijkelaag
+  - medewerkers: artsen, verpleegkundigen, zorgcoördinatoren, administratief personeel, IT-specialisten en externe zorgprofessionals, stagiairs en zorgstudenten
+- Bedrijfsprocessenlaag
+  - behandelplannen
+- Informatie, data- en applicatielaag
+  - medische dossiers, medicatiegegevens, lab-resultaten, beeldmateriaal, communicatie tussen zorgverlener en patiënt
+- Infrastructuurlaag
+  - Elektronisch Zorg- en Patiëntendossier (EZPD), Vanguard Connect is een Cloud gebaseerde webapplicatie, API-koppelingen, Azure Active
+Directory, Cloud gebaseerde HR- en
+planningsapplicatie
+
+### Out-of-scope: wat neem je niet mee (en waarom)?
+
+### Aanpak: in 6–10 zinnen hoe je gaat werken (4 lagen, BIV, risico’s, maatregelen).
+
+### Aannames: minimaal 5 aannames
 
 ---
 
@@ -38,6 +59,9 @@ Gebruik de template: Vanguard_healthcare_Risicoanalyse_AD_Cybersecurity.xlsx
 
 
 
+
+
+<img width="1324" height="1311" alt="image" src="https://github.com/user-attachments/assets/59359d48-7725-479c-a111-22a9a5df8cf9" />
 
 
 
