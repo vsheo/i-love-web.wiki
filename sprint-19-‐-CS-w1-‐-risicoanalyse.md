@@ -30,6 +30,9 @@ planningsapplicatie
 ### Out-of-scope: wat neem je niet mee (en waarom)?
 
 ### Aanpak: in 6–10 zinnen hoe je gaat werken (4 lagen, BIV, risico’s, maatregelen).
+Casus document doornemen, volgens 4 lagen nagaan wat problemen zou kunnen opleveren.  
+bepalen wat de kans is dat het risico optreed en hoe zwaar de impact van de risico is, dit in een tabel weergeven.  
+maatregelen aanraden om de risicos te verminderen of voorkomen.
 
 ### Aannames: minimaal 5 aannames
 
