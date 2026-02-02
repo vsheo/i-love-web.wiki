@@ -2,6 +2,8 @@
 Het bestuur van Vanguard Healthcare vraagt jullie, als cybersecurityconsultants, om een volledig
 risicoassessment uit te voeren.
 
+[link naar risicoanalyse excel](https://docs.google.com/spreadsheets/d/1_CQyibcXxebQHysPGYynwotOoIQOiR74/edit?gid=1851333426#gid=1851333426)
+
 ## opdracht 1.1 - Scope & contextbeschrijving (1 pagina)
 Tip aan studenten: scope moet specifiek zijn, geen “alles
 
