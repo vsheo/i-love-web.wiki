@@ -44,8 +44,6 @@
 - BIV ( beschikbaarheid, integriteit,  vertrouwelijk)
 - kroonjuwelen
 
-[risicobeoordeling](https://www.ncsc.nl/routekaart-risicomanagement/risicobeoordeling)
-
 
 <img width="1576" height="752" alt="image" src="https://github.com/user-attachments/assets/a018040a-2d56-471a-b131-d6ad61cfcd4b" />
 
@@ -55,3 +53,4 @@
 
 <img width="1301" height="667" alt="image" src="https://github.com/user-attachments/assets/ee979471-3cf9-4f4f-9ba8-d29f4ee9edcc" />
 
+[risicobeoordeling](https://www.ncsc.nl/routekaart-risicomanagement/risicobeoordeling)
