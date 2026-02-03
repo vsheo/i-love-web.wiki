@@ -21,21 +21,7 @@
 - risico analyse
 - risico evaluatie
 
-### risico identificatie
-- vinden, herkennen en bveschrijven van risicos
-- identifcatie van alle elementen die het risico bepalen (assest, bedreigingen, kwetsbaarheden, genomen beheersmaatregelen, gevolgen impact)
-
-### risico analyse
-- begrijpen van de aard van het risico
-- bepaling ( kwalitatief, semi-kwantitatief of kwantitatief) van:
-  - impact vab incidentscenarios, rekening houdend met assets en impactcriteria
-  - waarchijnlijkheid van incident scenarios
-
-### risico evaluatie
-- inschatten van de kans dat het optreed (H/M/L)
-- inschatten van de impact van het risico indien het optreed (H/M/L)
-
----
+**Meer in workshop week 1 risicomanagement**
 
 ## [workshop week 1](https://dlo.mijnhva.nl/d2l/le/lessons/691484/topics/2831176)
 > professioneel document over risico analyse inleveren
