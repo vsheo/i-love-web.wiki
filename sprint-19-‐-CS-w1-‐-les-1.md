@@ -47,10 +47,10 @@ Schrijf een scopebeschrijving alsof je een externe consultant bent. Neem het vol
 - Aanpak: in 6–10 zinnen hoe je gaat werken (4 lagen, BIV, risico’s, maatregelen).
 - Aannames: minimaal 5 aannames (bv. “geen SOC aanwezig”, “MFA niet organisatiebreed” etc.)
 
-[wat is project scope](https://www.projectmanager.com/blog/project-scope-statement)
-[waarom een project scope](https://worksection.com/en/blog/project-scope.html)
-[risico analyse voorbeeld](https://www.cyberpilot.io/nl/cyberpilot-blog/hoe-doe-je-een-risicoanalyse-een-stapsgewijze-handleiding-gratis-template)
-[stappenplan risicoanalyse](https://www.ncsc.nl/risicomanagement/stappenplan-risicoanalyse)
+[wat is project scope](https://www.projectmanager.com/blog/project-scope-statement)  
+[waarom een project scope](https://worksection.com/en/blog/project-scope.html)  
+[risico analyse voorbeeld](https://www.cyberpilot.io/nl/cyberpilot-blog/hoe-doe-je-een-risicoanalyse-een-stapsgewijze-handleiding-gratis-template)  
+[stappenplan risicoanalyse](https://www.ncsc.nl/risicomanagement/stappenplan-risicoanalyse)  
 
 
 
