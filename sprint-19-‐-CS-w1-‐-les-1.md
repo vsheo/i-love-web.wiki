@@ -34,6 +34,8 @@
 
 [risicobeoordeling](https://www.ncsc.nl/routekaart-risicomanagement/risicobeoordeling)
 
+[casus document](file:///C:/Users/rishi/Downloads/Casus_Risicomanagement_Vanguard_Healthcare.pdf)
+
 ---
 
 ## risicomanagement opdracht week 1
