@@ -49,6 +49,8 @@ Schrijf een scopebeschrijving alsof je een externe consultant bent. Neem het vol
 
 [wat is project scope](https://www.projectmanager.com/blog/project-scope-statement)  
 [waarom een project scope](https://worksection.com/en/blog/project-scope.html)  
+[project scope voorbeeld](https://worksection.com/en/blog/project-scope.html#:~:text=Project%20scope%20example)  
+
 [risico analyse voorbeeld](https://www.cyberpilot.io/nl/cyberpilot-blog/hoe-doe-je-een-risicoanalyse-een-stapsgewijze-handleiding-gratis-template)  
 [stappenplan risicoanalyse](https://www.ncsc.nl/risicomanagement/stappenplan-risicoanalyse)  
 
