@@ -32,9 +32,7 @@
 
 [Opdracht week 1](https://github.com/vsheo/i-love-web/wiki/sprint-19-%E2%80%90-CS-w1-%E2%80%90-risicoanalyse)
 
-[risicobeoordeling](https://www.ncsc.nl/routekaart-risicomanagement/risicobeoordeling)
-
-[casus document](file:///C:/Users/rishi/Downloads/Casus_Risicomanagement_Vanguard_Healthcare.pdf)
+[risicobeoordeling](https://www.ncsc.nl/routekaart-risicomanagement/risicobeoordeling
 
 ---
 
