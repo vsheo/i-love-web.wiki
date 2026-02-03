@@ -8,4 +8,4 @@
 - algemene kennis stuk eerder in een motivatie brief / vrijetijd besteden alinea ook
 - 2de beter zin formulering, betere zinnen bij werk ervaring
 
-## kwaliteiten
+## [trello board met duo](https://trello.com/b/LoYPZU38/duo-blok-3)
