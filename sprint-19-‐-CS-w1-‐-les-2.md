@@ -9,3 +9,7 @@
 - 2de beter zin formulering, betere zinnen bij werk ervaring
 
 ## [trello board met duo](https://trello.com/b/LoYPZU38/duo-blok-3)
+
+## eigen projectboard
+Dit is mijn [eigen projectboard](https://github.com/users/vsheo/projects/20/views/2) met alles dat ik deze blok moet doen  
+de trello is alleen voor wat ik samen met mjijn duo zal doen
