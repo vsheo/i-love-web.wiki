@@ -13,3 +13,6 @@
 ## eigen projectboard
 Dit is mijn [eigen projectboard](https://github.com/users/vsheo/projects/20/views/2) met alles dat ik deze blok moet doen  
 de trello is alleen voor wat ik samen met mjijn duo zal doen
+
+
+[Feedback en tips gegeven](https://github.com/fdnd-agency/toolgankelijk/issues/165#issuecomment-3853600343)
