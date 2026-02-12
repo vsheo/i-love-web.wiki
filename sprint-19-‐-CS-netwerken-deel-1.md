@@ -1,76 +1,92 @@
-# Packet Tracer (PT) - Complete Beginner Samenvatting
+# Packet Tracer (PT) - Volledige Beginner Samenvatting
 
 ## 1. Wat is Packet Tracer?
-- Een simulatieprogramma van Cisco om netwerken na te bouwen.  
-- Je kunt apparaten plaatsen, verbinden, en testen zonder echte kabels.  
-- Doel: leren hoe netwerken werken en hoe apparaten met elkaar communiceren.
+- Simulatieprogramma van Cisco om netwerken te bouwen en testen.  
+- Apparaten plaatsen, verbinden en netwerkverkeer simuleren zonder echte hardware.  
+- Doel: leren hoe netwerken werken, configureren en fouten oplossen.
 
-## 2. Werkvelden
-- **Logical view:** Alleen netwerkapparatuur zichtbaar, geen gebouwen of locaties.  
-- **Physical view:** Apparatuur op echte locaties plaatsen (optioneel).  
-- **Werkveld:** Het gebied waar je apparaten sleept en verbindt.  
-- **Acties:** Apparaten verplaatsen, verwijderen, labels toevoegen.  
-- **Inspect tool:** Bekijk apparaten en verbindingen zonder commando’s.  
-- **Berichten testen:** Verstuur “pakketjes” van apparaat naar apparaat.  
+## 2. Werkvelden & Interface
+- **Logical view:** Alleen netwerkapparatuur zichtbaar, handig voor ontwerp.  
+- **Physical view:** Apparatuur op geografische locaties plaatsen, visueel realistischer.  
+- **Werkveld:** Apparaten slepen, verbinden, configureren.  
+- **Acties:** Verplaatsen, verwijderen, labels toevoegen.  
+- **Inspect tool:** Bekijk eigenschappen van apparaten of verbindingen zonder commando’s.  
+- **Berichten testen:** Verzend “pakketjes” tussen apparaten om connectiviteit te controleren.  
 - **Realtime vs Simulation:**  
-  - Realtime = alles loopt direct.  
-  - Simulation = volg pakketjes stap voor stap; handig om fouten te ontdekken.  
-- **Scenario’s:** Verschillende testomgevingen naast elkaar draaien.
+  - Realtime = netwerk draait live.  
+  - Simulation = volg pakketten stap voor stap; zie waar ze vastlopen.  
+- **Scenario’s:** Testresultaten opslaan en meerdere scenario’s vergelijken.  
 
-## 3. Apparaten en hun rol
+## 3. Apparaten & Functies
 | Apparaat | Functie | Extra uitleg |
 |-----------|---------|--------------|
 | **PC / Laptop** | Eindapparaat | Stuurt en ontvangt data |
-| **Switch** | Verbindt apparaten in een netwerk | Werkt op MAC-adressen, laag 2, meestal geen configuratie nodig |
-| **Router** | Verbindt verschillende netwerken | Werkt op IP-adressen, laag 3, moet vaak ingesteld worden |
-| **Access Point** | Maakt draadloos netwerk mogelijk | Verbindt laptops/tablets via Wi-Fi |
-| **Server** | Levert diensten (web, mail, DHCP) | Kan automatisch IP-adressen uitdelen of websites/mail hosten |
+| **Switch** | Verbindt apparaten binnen hetzelfde netwerk (laag 2) | Gebruikt MAC-adressen, leert automatisch wie waar zit. |
+| **Router** | Verbindt verschillende netwerken (laag 3) | Werkt met IP-adressen, vereist configuratie, kan static routing gebruiken. |
+| **Access Point** | Draadloos netwerk | Verbindt laptops/tablets via Wi-Fi, SSID uitzenden, beveiliging instellen. |
+| **Server** | Diensten zoals web, mail, DHCP, DNS | Levert IP-adressen, vertaalt namen naar IP’s, host web/mail services. |
+| **Randapparatuur** | Printer, tablet, TV | Kan IP-adres vragen, communiceren binnen netwerk. |
 
-## 4. Verbindingen (kabels)
-- **Straight-through:** Verbindt ongelijk apparaat (PC ↔ Switch).  
-- **Cross-over:** Verbindt gelijk apparaat (PC ↔ PC, Switch ↔ Switch).  
-- **Serial:** Router ↔ Router verbinding.  
+## 4. Verbindingen & Kabels
+- **Straight-through:** Ongelijke apparaten (PC ↔ Switch).  
+- **Cross-over:** Gelijke apparaten (PC ↔ PC, Switch ↔ Switch).  
+- **Serial:** Router ↔ Router.  
 - **Kleur in PT:**  
-  - Groen = verbinding werkt  
-  - Rood = verbinding werkt nog niet (configuratie nodig)
+  - Groen = werkt  
+  - Rood = niet geconfigureerd of fout
 
-## 5. IP-adressen & subnetten
-- **IP-adres:** Uniek nummer voor een apparaat, zodat apparaten elkaar kunnen vinden.  
-  - Formaat: 192.168.1.1 (vier groepen van 0–255)  
-- **Subnet mask:** Bepaalt welk deel netwerk-ID is en welk deel host-ID.  
-  - 255 = netwerk, 0 = apparaat (host)  
+## 5. IP-adressen & Subnetten
+- **IP-adres:** Uniek nummer voor apparaat, zodat apparaten elkaar vinden. Formaat: 192.168.1.1  
+- **Subnet mask:** Scheidt network-ID van host-ID. 255 = netwerk, 0 = host  
 - **Adresklassen:**  
-  - A: 1–127 (grote netwerken)  
-  - B: 128–191 (middelgrote netwerken)  
-  - C: 192–223 (kleine netwerken, LAN)  
-- **Private IP-adressen:** Alleen lokaal bruikbaar (niet op internet):  
-  - 10.x.x.x, 172.16.x.x–172.31.x.x, 192.168.x.x
+  - **A:** 1–127 → groot netwerk, subnet 255.0.0.0  
+  - **B:** 128–191 → middelgroot, subnet 255.255.0.0  
+  - **C:** 192–223 → klein (LAN), subnet 255.255.255.0  
+- **Private IP ranges:** Alleen lokaal: 10.x.x.x, 172.16.x.x–172.31.x.x, 192.168.x.x  
+- **Static IP:** Handmatig IP + subnet + default gateway instellen  
 
-## 6. Routing (verkeer tussen netwerken)
-- Routers kennen standaard alleen direct verbonden netwerken.  
-- Om verkeer naar andere netwerken te sturen → **Static routing**: handmatig vertellen naar welke router het pakket moet.  
-- **Inspect tool:** Bekijk routing-tabel en controleer dat routers weten waar ze pakketten naartoe moeten sturen.
+## 6. Switch-configuratie
+- **MAC-adressen:** Unieke fysieke ID van apparaat, gebruikt door switch voor forwarding.  
+- **MAC-table:** Lijst met MAC-adressen en poorten, automatisch opgebouwd.  
+- **VLAN:** Logische segmentatie van netwerkpoorten.  
+- **Speed / Duplex:**  
+  - Speed = snelheid van poort (Mbit)  
+  - Duplex = Half (1 kant tegelijk) of Full (beide kanten tegelijk)  
+- **Full Duplex:** Geen botsingen, beide kanten kunnen tegelijk communiceren.  
+- **Auto:** Switch detecteert automatisch instellingen van verbonden apparaat.
 
-## 7. DHCP & Servers
-- **DHCP-server:** Geeft automatisch IP-adressen aan apparaten.  
-- **DNS-server:** Zet IP-adressen om in namen (bv. 192.168.1.1 → web).  
-- **Webserver:** Levert websites via HTTP/HTTPS.  
-- **Mailserver:** Beheert e-mailaccounts via POP3/SMTP.  
-- **Randapparatuur:** Printer, tablet, TV → kan IP-adres krijgen en communiceren.
+## 7. Router-configuratie
+- **IP-adres en subnet:** Nodig om netwerk te herkennen en te communiceren.  
+- **Serial interfaces:** Vereisen **clock rate** om verbinding te laten werken.  
+- **Routing:**  
+  - Direct verbonden netwerken = standaard bekend  
+  - **Static routing:** Handmatig routes toevoegen naar onbekende netwerken (Next Hop)  
+- **Inspect tool:** Bekijk routing-table en status van interfaces.
 
-## 8. Wi-Fi
-- Laptops/tablets hebben Wi-Fi-module nodig.  
-- Access-point zendt **SSID** uit en maakt verbinding mogelijk.  
-- Beveiliging:  
-  - WEP/WPA → makkelijk te kraken  
-  - WPA2 → veiliger  
-- Onbeveiligd → apparaten verbinden automatisch.
+## 8. DHCP & DNS
+- **DHCP-server:** Verdeelt automatisch IP-adressen aan clients, stelt default gateway en DNS in.  
+- **DNS-server:** Zet IP-adressen om in hostnamen (bv. 192.168.1.1 → web)  
+- **Dynamic IP:** Client krijgt automatisch een adres uit DHCP-pool  
+- **Static IP:** Handmatig ingesteld adres
 
-## 9. Praktische tips
-- Switches leren automatisch MAC-adressen → weinig configuratie nodig.  
-- Full Duplex → beide kanten kunnen tegelijk data versturen, voorkomt botsingen.  
-- VLAN → logische segmentatie van poorten.  
-- Simulation mode = essentieel voor troubleshooting.  
-- Router configuratie: IP + subnet verplicht; bij serial ook clock-rate instellen.  
-- Static routing = eenvoudigste manier om routers andere netwerken te laten leren.
+## 9. Servers en Services
+- **Webserver:** HTTP/HTTPS, kan eigen HTML hosten  
+- **Mailserver:** POP3/SMTP, maakt mailaccounts aan  
+- **FTP-server:** Voor bestandsoverdracht  
+- **AAA-server:** Beveiliging, authenticatie, autorisatie, accounting  
+- **Randapparatuur:** Printer, tablet, TV kan IP gebruiken
+
+## 10. Wi-Fi
+- **Access Point:** Verbindt apparaten draadloos, zendt SSID uit  
+- **Pre-shared keys:** Beveiliging via wachtwoord  
+- **WEP/WPA:** Zwak, makkelijk te kraken  
+- **WPA2:** Sterker, veiliger  
+- Apparaten verbinden automatisch bij onveilige SSID
+
+## 11. Praktische tips
+- Simulation mode = belangrijk om pakketjes te volgen en fouten te zien  
+- Switchen leren automatisch MAC-adressen → weinig configuratie nodig  
+- Router: IP + subnet verplicht, serial → clock rate  
+- Full duplex = geen botsingen, Half duplex = 1 kant tegelijk  
+- Static routing = eenvoudigste manier om onbekende netwerken te leren kennen
 
