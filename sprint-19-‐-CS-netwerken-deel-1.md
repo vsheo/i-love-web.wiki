@@ -18,14 +18,14 @@
 - **Scenario’s:** Testresultaten opslaan en meerdere scenario’s vergelijken.  
 
 ## 3. Apparaten & Functies
-| Apparaat | Functie | Extra uitleg |
-|-----------|---------|--------------|
-| **PC / Laptop** | Eindapparaat | Stuurt en ontvangt data |
-| **Switch** | Verbindt apparaten binnen hetzelfde netwerk (laag 2) | Gebruikt MAC-adressen, leert automatisch wie waar zit. |
-| **Router** | Verbindt verschillende netwerken (laag 3) | Werkt met IP-adressen, vereist configuratie, kan static routing gebruiken. |
-| **Access Point** | Draadloos netwerk | Verbindt laptops/tablets via Wi-Fi, SSID uitzenden, beveiliging instellen. |
-| **Server** | Diensten zoals web, mail, DHCP, DNS | Levert IP-adressen, vertaalt namen naar IP’s, host web/mail services. |
-| **Randapparatuur** | Printer, tablet, TV | Kan IP-adres vragen, communiceren binnen netwerk. |
+| Apparaat | Laag | Functie | Extra |
+|----------|------|---------|-------|
+| PC / Laptop | 1-3 | Eindapparaat, verstuurt/vervangt data | Kan DHCP of static IP gebruiken |
+| Switch | 2 | Verbindt apparaten in hetzelfde netwerk | Gebruikt MAC-adressen, Full Duplex mogelijk, VLAN instelbaar |
+| Router | 3 | Verbindt netwerken, routeert pakketjes | Vereist IP + subnet, serial → clock rate, Static routing mogelijk |
+| Access Point | 2/3 | Draadloze verbinding | SSID uitzenden, WPA/WPA2 beveiliging |
+| Server | 3 | Web, mail, DHCP, DNS, FTP, AAA | Kan IP-adres uitdelen en services leveren |
+| Randapparatuur | 2-3 | Printer, tablet, TV | IP-adres kan worden toegewezen, beperkt gebruik |
 
 ## 4. Verbindingen & Kabels
 - **Straight-through:** Ongelijke apparaten (PC ↔ Switch).  
@@ -34,6 +34,14 @@
 - **Kleur in PT:**  
   - Groen = werkt  
   - Rood = niet geconfigureerd of fout
+
+### Kabeltypes
+| Kabel | Gebruik |
+|-------|---------|
+| Straight-through | PC ↔ Switch, Server ↔ Switch |
+| Cross-over | PC ↔ PC, Switch ↔ Switch |
+| Serial | Router ↔ Router |
+
 
 ## 5. IP-adressen & Subnetten
 - **IP-adres:** Uniek nummer voor apparaat, zodat apparaten elkaar vinden. Formaat: 192.168.1.1  
@@ -76,17 +84,19 @@
 - **AAA-server:** Beveiliging, authenticatie, autorisatie, accounting  
 - **Randapparatuur:** Printer, tablet, TV kan IP gebruiken
 
+| Server | Functie |
+|--------|---------|
+| DHCP | Verdeel IP-adressen automatisch |
+| DNS | Vertaal IP naar naam (bv. web → 192.168.1.1) |
+| Web | HTTP/HTTPS, host websites |
+| Mail | POP3/SMTP, accounts aanmaken |
+| FTP | Bestanden uitwisselen |
+| AAA | Beveiliging, authenticatie en autorisatie |
+
 ## 10. Wi-Fi
 - **Access Point:** Verbindt apparaten draadloos, zendt SSID uit  
 - **Pre-shared keys:** Beveiliging via wachtwoord  
 - **WEP/WPA:** Zwak, makkelijk te kraken  
 - **WPA2:** Sterker, veiliger  
 - Apparaten verbinden automatisch bij onveilige SSID
-
-## 11. Praktische tips
-- Simulation mode = belangrijk om pakketjes te volgen en fouten te zien  
-- Switchen leren automatisch MAC-adressen → weinig configuratie nodig  
-- Router: IP + subnet verplicht, serial → clock rate  
-- Full duplex = geen botsingen, Half duplex = 1 kant tegelijk  
-- Static routing = eenvoudigste manier om onbekende netwerken te leren kennen
 
