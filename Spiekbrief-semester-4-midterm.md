@@ -1,19 +1,19 @@
 # Bewijslast
 
 ## Methodisch handelen
-### 3.1.1 Richt in overleg projecten in volgens de development-lifecycle.
+### 4.1.1 Richt projecten efficiënt en effectief in volgens de development-lifecycle en houdt rekening met de beschikbare tijd.
 > project board opschonen voor volgende team  
 > moscow, user story  
 > hoeveel grip je hebt op je werk  
 
 
 
-### 3.1.2 Combineert onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
+### 4.1.2 Combineert principes, standaarden, best-practices en conventies op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
 > DRY, PE, hoe import en export je files, wit ruimte, regels per regel centreren text, contrast, contributing en verwijzen naar waar je die afspraken gebruikt
 
 
 
-### 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
+### 4.1.3 Bewaakt belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
 > alles wat testing is, gerichtheid op de gebruiker. contrast performance. pr daarin staat testen die je oppakt.  
 > een verhaal hoe je test om rekening te houden voor de eind gebruiker
 
