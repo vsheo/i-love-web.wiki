@@ -1,7 +1,7 @@
-voor de weekly hack heb ik een presentatie gegeven over firefox 148
+Voor de Weekly Hack heb ik een presentatie gegeven over Firefox 148.
 
-uitleg gekregen over risicomanagement.  
-Met Muazma afgesproken om woensdag naar school te komen om de opdracht te maken.
+Uitleg gekregen over risicomanagement.  
+Met Muazma afgesproken om woensdag naar school te komen om aan de opdracht te werken.
 
-netwerken packettracer infrastructuur eindopdracht begonnen.  
-vorig week in de vakantie heb ik de oefen oprdachten van deel 2 t/m deel 4 gemaakt.
+Begonnen met de Packet Tracer infrastructuur eindopdracht voor netwerken.  
+Vorige week in de vakantie heb ik de oefenopdrachten van deel 2 t/m deel 4 gemaakt.
