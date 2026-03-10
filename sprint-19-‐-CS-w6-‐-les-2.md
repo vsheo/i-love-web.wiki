@@ -3,3 +3,6 @@ ik heb geprobeerd om 3 vm's te draaien op mijn laptop on de volgende stappen te 
 
 daarna ben ik verder gegaan met risicomanagment, om die alvast voor  te bereiden voor morgen  
 [figma designs](https://github.com/vsheo/Arkaive/issues/16)  
+
+tijdens de les [OT week 5](https://github.com/vsheo/Minor-AD-CS-blok-3/blob/main/OT/OT-week5.md) laten aftekenen  
+deze stond ook al in dlo
