@@ -1,9 +1,10 @@
-ik en muazma hebben de python voorbereid en laten aftekenen.  
-we hebben voldoende punten dus wij zijn klaar met programeren voor deze blok.  
+Muazma en ik hebben de Python opdracht voorbereid en laten aftekenen.  
+We hebben voldoende punten, dus we zijn klaar met programmeren voor dit blok.
 
-we hebben afspraak gemaakt om woensdag verder de risicomanagement opdracht voor deze week te maken.  
+We hebben een afspraak gemaakt om woensdag verder te werken aan de risicomanagementopdracht voor deze week.
 
-we zijn daarna langer opschool gebleven om de netwerken diliverable 2 te werken,  
-thuis had ik op mijn laptop pfsense vm met snort werkend gekregen, dit lukte vorig keer niet op muazmas laptop.  
-dus muazma gaan nu de vms opzetten die ik vorig week had.  
-we zijn tot stap 3 gekomen.
+Daarna zijn we langer op school gebleven om aan Netwerken Deliverable 2 te werken.  
+Thuis had ik op mijn laptop de pfSense VM met Snort werkend gekregen  
+dit lukte de vorige keer niet op Muazma’s laptop.  
+
+Daarom gaat Muazma nu de VM’s opzetten die ik vorige week had. We zijn tot stap 3 gekomen.
