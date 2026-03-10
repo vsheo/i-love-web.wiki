@@ -1,7 +1,6 @@
-deadline voor de netwerken packettracer opdracht is komende vrijdag,  
-ik dus ben ik verdergegaan met deze opdracht.  
+De deadline voor de netwerken Packet Tracer-opdracht is komende vrijdag, dus ben ik verdergegaan met deze opdracht.
 
-komende vrijdag is de terug komst dag,  
-wat ik wil laten zien is mijn eigen project, dus ik wil deze week werken aan figma designs en proberen om voor een styleguide af hebben die in de browser terug te zien is.
+Komende vrijdag is de terugkomstdag.  
+Wat ik wil laten zien is mijn eigen project, dus ik wil deze week werken aan Figma designs en proberen een styleguide af te hebben die in de browser te zien is.
 
-maar ik zal eerst aan de netwerken opdracht werken, en die eerst af te krijgen
+Maar eerst ga ik aan de netwerkenopdracht werken en die proberen af te krijgen.
