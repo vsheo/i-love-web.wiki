@@ -1,7 +1,8 @@
-ik en Muazma hebben samen de risicomanagement opdracht voor deze week gemaakt
+Muazma en ik hebben samen de risicomanagementopdracht voor deze week gemaakt.
 
-ik heb ook mee gekeken naar haar python code, die willen we morgen laten aftekenen.  
+Ik heb ook meegekeken naar haar Python code  
+die willen we morgen laten aftekenen.
 
-
-daarna ben ik verder gegaan met netwerken opdracht die vrijdag ingeleverd moet worden.  
-alle tests heb ik af, ik moet alleen nog het document(risicoanalyse document) schrijven/invullen
+Daarna ben ik verdergegaan met de netwerkenopdracht die vrijdag ingeleverd moet worden.  
+Alle tests heb ik af  
+ik moet alleen nog het document (het risicoanalysedocument) schrijven/invullen.
