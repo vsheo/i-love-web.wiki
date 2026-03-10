@@ -12,3 +12,5 @@ Tijdens de les heb ik de [OT week 5](https://github.com/vsheo/Minor-AD-CS-blok-3
 deze stond ook al in DLO
 
 ---
+
+Muazma gehelpen met OT week 3 opdracht
