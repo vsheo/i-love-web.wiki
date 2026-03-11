@@ -3,4 +3,9 @@ opdracht 1 t/m 5 zijn af
 
 ---
 
-met Muazma risicomanagement voor deze week maken.
+met Muazma risicomanagement voor deze week maken.  
+risk treatment en roadmap gemaakt.  
+en daarna een eerste versie van het eind rapport gemaakt.
+
+---
+
