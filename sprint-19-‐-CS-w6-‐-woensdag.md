@@ -9,3 +9,4 @@ en daarna een eerste versie van het eind rapport gemaakt.
 
 ---
 
+daarna netwerk opdracht (diliverable 2) 
