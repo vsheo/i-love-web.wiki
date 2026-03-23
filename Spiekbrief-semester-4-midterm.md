@@ -44,16 +44,33 @@ Ik heb geleerd dat het loont om vooraf na te denken over de structuur van je cod
 
 
 
-- frontend best practices zoals dry en atomic design kunnen toepassen op een python project
-- kleuren palette uitkiezen heb ik gedacht aan contrast van de kleuren op elkaar 
-- voor tekst heb ik besloten om variable font te gebruiken, zodat ik maar 1 font file heb die ik dan met css om zet naar alle type fonts die ik nodig heb.
-- contributing file gemaakt voor arkaive project die sprint worflow, git flow, definitions of done en ready code conventions en commit strategy bevat
+### DRY code python
+ik heb voor python opdracht ervoor gezorgd dat mijn code dry is, door alle code in de form van functies te schrijven die aan geroepen kunnen woprden waar ze nodig zijn. dit was heel handig omdat ik op latere momenten toen ik nieuwe features woui toevoegen dat heel makkelijk gedaan kon worden omdat ik al functies had die opnieuw gebruikt konden worden. tijdens dit opdrachjty heb ik opgemerkt waarom het handig is om altijd met functies te werken omdat je nooit weet als je die code op een later moment weer nodig hebt
+
+
+
+### color palette
+voordat ik designs begon te maken heb ik eerst besloten om een kleuren palette uit te kiezen, ik heb eerst uitgezeocht wat voor gevoel kleuren geven aan mensen. daarna heb ik verschillende kleuren paletten uit geprobeerd in een codepen om te kijken hoe de kleuren op elkaar en naast elkaar eruit zien ook op contrast te controleren. uiteindelijk heb ik besloten op 2 hoofd kleuren die beide 4 extra varianten hebben. ik heb besloten op 2 kleuren omdat ik dan makkelijker ervoor kon zorgen dat alle kleur combinaties genoeg contrast hebben
+
+
+
+### Variable font
+toen ik een fotn aan het uitkiezen was, dacht ik aan de workshop die Koop had geveven, en beslooot toen te verdiepen in variable fonts. hiermee wil ik gaan werken omdat iki dan maar 1 font file hoef te importeren, die ik mbv CSS zelf kan veranderen naar bold italic 
+
+
+
+### contributing file
+contributing file gemaakt voor arkaive project die sprint worflow, git flow, definitions of done en ready code conventions en commit strategy bevat
 
 
 
 ### 4.1.3 Bewaakt belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
 > alles wat testing is, gerichtheid op de gebruiker. contrast performance. pr daarin staat testen die je oppakt.  
 > een verhaal hoe je test om rekening te houden voor de eind gebruiker
+
+
+
+### 
 
 
 
