@@ -6,6 +6,8 @@
 > moscow, user story  
 > hoeveel grip je hebt op je werk  
 
+
+
 ### arkaive project setup en documentatie
 Situatie (S)
 Aan het begin van semester 2 startte ik een eigen project genaamd Arkaive. Omdat mijn aandacht voornamelijk bij mijn cybersecurity minor lag, besteedde ik weinig tijd aan dit project en werkte ik er onregelmatig aan.
@@ -17,16 +19,37 @@ Resultaat (R)
 Door het projectboard en de documentatie goed op te zetten kon ik makkelijk terugvinden wat mijn ideeën waren en hoe ik te werk moest gaan. Hoewel ik door de lange tussenpozen soms vergat welke issue template ik nodig had, zorgde de documentatie ervoor dat ik nieuwe issues consistent kon aanmaken op dezelfde manier als voorheen.
 
 
-### 
 
 ### 4.1.2 Combineert principes, standaarden, best-practices en conventies op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
 > DRY, PE, hoe import en export je files, wit ruimte, regels per regel centreren text, contrast, contributing en verwijzen naar waar je die afspraken gebruikt
 
-### 
+
+
+### frontend best practices zoals atomic design kunnen toepassen op een python project
+Situatie (S)
+Tijdens mijn cybersecurity minor kreeg ik een Python leertaak waarbij ik samen met een teamgenoot een lijst van functies werkend moest krijgen. We verdeelden de taken onderling.
+Taak (T)
+Mijn verantwoordelijkheid was om een deel van de functies te implementeren. Al snel merkte ik dat mijn code, verdeeld over slechts 2 bestanden, rommelig en onoverzichtelijk werd.
+Actie (A)
+Ik dacht na over hoe ik de code beter kon indelen en kwam uit op Atomic Design. Ik paste dit als volgt toe:
+
+Atoms → de kleinste functies, zonder geneste zelfgemaakte functies
+Molecules → functies die één of meerdere atoms bevatten met extra logica
+Organisms → async functies die als slash commands in een Telegram-chat worden uitgevoerd
+
+Resultaat (R)
+De refactor resulteerde in een goed ingedeelde codebase die makkelijk leesbaar en schaalbaar is. Het was uiteindelijk een goede keuze om de code op deze manier te herstructureren.
+Reflectie (R)
+Ik heb geleerd dat het loont om vooraf na te denken over de structuur van je code. De volgende keer zal ik vóór ik begin al bewuster nadenken over hoe ik mijn code overzichtelijk kan houden, in plaats van achteraf te refactoren.
+
+
+
 - frontend best practices zoals dry en atomic design kunnen toepassen op een python project
 - kleuren palette uitkiezen heb ik gedacht aan contrast van de kleuren op elkaar 
 - voor tekst heb ik besloten om variable font te gebruiken, zodat ik maar 1 font file heb die ik dan met css om zet naar alle type fonts die ik nodig heb.
-- contributing file gemaakt voor arkaive project
+- contributing file gemaakt voor arkaive project die sprint worflow, git flow, definitions of done en ready code conventions en commit strategy bevat
+
+
 
 ### 4.1.3 Bewaakt belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
 > alles wat testing is, gerichtheid op de gebruiker. contrast performance. pr daarin staat testen die je oppakt.  
