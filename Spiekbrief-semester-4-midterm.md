@@ -22,7 +22,11 @@ Door het projectboard en de documentatie goed op te zetten kon ik makkelijk teru
 ### 4.1.2 Combineert principes, standaarden, best-practices en conventies op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
 > DRY, PE, hoe import en export je files, wit ruimte, regels per regel centreren text, contrast, contributing en verwijzen naar waar je die afspraken gebruikt
 
-
+### 
+- frontend best practices zoals dry en atomic design kunnen toepassen op een python project
+- kleuren palette uitkiezen heb ik gedacht aan contrast van de kleuren op elkaar 
+- voor tekst heb ik besloten om variable font te gebruiken, zodat ik maar 1 font file heb die ik dan met css om zet naar alle type fonts die ik nodig heb.
+- contributing file gemaakt voor arkaive project
 
 ### 4.1.3 Bewaakt belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
 > alles wat testing is, gerichtheid op de gebruiker. contrast performance. pr daarin staat testen die je oppakt.  
