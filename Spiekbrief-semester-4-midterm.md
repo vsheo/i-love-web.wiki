@@ -6,7 +6,18 @@
 > moscow, user story  
 > hoeveel grip je hebt op je werk  
 
+### arkaive project setup en documentatie
+Situatie (S)
+Aan het begin van semester 2 startte ik een eigen project genaamd Arkaive. Omdat mijn aandacht voornamelijk bij mijn cybersecurity minor lag, besteedde ik weinig tijd aan dit project en werkte ik er onregelmatig aan.
+Taak (T)
+Ik wilde het project goed opzetten zodat ik, ondanks de onregelmatige aandacht, altijd snel weer kon oppikken waar ik gebleven was.
+Actie (A)
+Ik heb een projectboard opgezet en issue templates aangemaakt met bijbehorende documentatie over waarvoor elke template gebruikt wordt. Mijn aanpak was gestructureerd: eerst fonts en kleuren kiezen, daarna designs maken, vervolgens de database opzetten en tot slot API endpoints aanmaken zodat frontend en backend met elkaar kunnen communiceren.
+Resultaat (R)
+Door het projectboard en de documentatie goed op te zetten kon ik makkelijk terugvinden wat mijn ideeën waren en hoe ik te werk moest gaan. Hoewel ik door de lange tussenpozen soms vergat welke issue template ik nodig had, zorgde de documentatie ervoor dat ik nieuwe issues consistent kon aanmaken op dezelfde manier als voorheen.
 
+
+### 
 
 ### 4.1.2 Combineert principes, standaarden, best-practices en conventies op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
 > DRY, PE, hoe import en export je files, wit ruimte, regels per regel centreren text, contrast, contributing en verwijzen naar waar je die afspraken gebruikt
