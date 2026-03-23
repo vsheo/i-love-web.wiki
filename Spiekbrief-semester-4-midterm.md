@@ -33,9 +33,9 @@ Mijn verantwoordelijkheid was om een deel van de functies te implementeren. Al s
 Actie (A)
 Ik dacht na over hoe ik de code beter kon indelen en kwam uit op Atomic Design. Ik paste dit als volgt toe:
 
-Atoms → de kleinste functies, zonder geneste zelfgemaakte functies
-Molecules → functies die één of meerdere atoms bevatten met extra logica
-Organisms → async functies die als slash commands in een Telegram-chat worden uitgevoerd
+- Atoms → de kleinste functies, zonder geneste zelfgemaakte functies
+- Molecules → functies die één of meerdere atoms bevatten met extra logica
+- Organisms → async functies die als slash commands in een Telegram-chat worden uitgevoerd
 
 Resultaat (R)
 De refactor resulteerde in een goed ingedeelde codebase die makkelijk leesbaar en schaalbaar is. Het was uiteindelijk een goede keuze om de code op deze manier te herstructureren.
