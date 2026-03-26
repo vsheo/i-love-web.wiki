@@ -1,3 +1,7 @@
+<details>
+<summary>STARR</summary>
+</details>
+
 # Bewijslast
 
 ## Methodisch handelen
@@ -11,6 +15,8 @@
 ---
 
 ### Arkaive project setup en documentatie
+<details>
+<summary>STARR</summary>
 
 **Situatie**  
 Aan het begin van semester 2 startte ik een eigen project genaamd Arkaive. Omdat mijn aandacht voornamelijk bij mijn cybersecurity minor lag, besteedde ik weinig tijd aan dit project en werkte ik er onregelmatig aan.
@@ -23,6 +29,7 @@ Ik heb een projectboard opgezet en issue templates aangemaakt met bijbehorende d
 
 **Resultaat**  
 Door het projectboard en de documentatie goed op te zetten kon ik makkelijk terugvinden wat mijn ideeën waren en hoe ik te werk moest gaan. Hoewel ik door de lange tussenpozen soms vergat welke issue template ik nodig had of wat mijn ideeën waren, zorgde de documentatie ervoor dat ik nieuwe issues consistent kon aanmaken op dezelfde manier als voorheen.
+</details>
 
 ---
 
@@ -33,6 +40,8 @@ Door het projectboard en de documentatie goed op te zetten kon ik makkelijk teru
 ---
 
 ### Frontend best practices zoals Atomic Design toepassen op een Python project
+<details>
+<summary>STARR</summary>
 
 **Situatie (S)**
 Tijdens mijn cybersecurity minor kreeg ik een Python leertaak waarbij ik samen met een teamgenoot een lijst van functies werkend moest krijgen. We verdeelden de taken onderling.
@@ -52,10 +61,13 @@ De refactor resulteerde in een goed ingedeelde codebase die makkelijk leesbaar e
 
 **Reflectie (R)**
 Ik heb geleerd dat het loont om vooraf na te denken over de structuur van je code. De volgende keer zal ik vóór ik begin al bewuster nadenken over hoe ik mijn code overzichtelijk kan houden, in plaats van achteraf te refactoren.
+</details>
 
 ---
 
 ### DRY code Python
+<details>
+<summary>STARR</summary>
 
 **Situatie (S)**
 Tijdens mijn cybersecurity minor kreeg ik een Python leertaak waarbij ik samen met een teamgenoot een lijst van functies werkend moest krijgen.
@@ -71,29 +83,13 @@ Dit bleek erg handig toen ik later nieuwe features wilde toevoegen, omdat ik bes
 
 **Reflectie (R)**
 Tijdens dit project heb ik ingezien waarom het altijd handig is om met functies te werken, omdat je nooit weet of je die code op een later moment opnieuw nodig hebt.
-
----
-
-### Color palette Arkaive
-
-**Situatie (S)**
-Voor mijn eigen project Arkaive wilde ik eerst een kleurenpalette bepalen voordat ik begon met het maken van designs, zodat de kleuren direct in de designs gebruikt konden worden.
-
-**Taak (T)**
-Het was mijn eigen verantwoordelijkheid om een passende kleurenpalette te kiezen die professioneel overkomt en de gebruiker het gevoel geeft dat de website betrouwbaar is.
-
-**Actie (A)**
-Ik heb eerst onderzocht welk gevoel verschillende kleuren oproepen bij mensen. Daarna probeerde ik verschillende kleurenpaletten uit in CodePen om te zien hoe de kleuren op en naast elkaar eruitzien en om het contrast te controleren. Uiteindelijk koos ik voor 2 hoofdkleuren, donkergrijs en goudgeel, elk met 4 extra varianten. Ik koos bewust voor 2 hoofdkleuren zodat ik makkelijker kon zorgen dat alle kleurcombinaties voldoende contrast hebben.
-
-**Resultaat (R)**
-Ik had een duidelijke kleurenpalette waarmee ik kon beginnen aan de designs. Tijdens het proces merkte ik echter dat het vrijwel onmogelijk is om alle kleurcombinaties een goed contrast te geven.
-
-**Reflectie (R)**
-Ik heb geleerd dat het niet realistisch is om te proberen alle kleurcombinaties goed contrast te geven. De volgende keer zal ik direct regels opstellen welke kleuren nooit op elkaar mogen staan, in plaats van te proberen alle combinaties werkend te krijgen.
+</details>
 
 ---
 
 ### Variable font Arkaive
+<details>
+<summary>STARR</summary>
 
 **Situatie (S)**
 Voor mijn eigen project Arkaive was ik op zoek naar een geschikt font voor de website, zodat ik dit ook in mijn designs kon gebruiken en vooraf kon zien hoe het eindresultaat eruit zou zien.
@@ -109,13 +105,7 @@ Ik heb nu een variable font waarmee ik alle gewenste fontvariaties zelf kan aanm
 
 **Reflectie (R)**
 Ik heb meer geleerd over variable fonts en hoe je kunt herkennen of een font een variable font is. Ook ontdekte ik dat variable fonts veel extra's bevatten die je mogelijk niet nodig hebt. De volgende keer wil ik de CLI tool gebruiken om de font file te verkleinen.
-
----
-
-### contributing file
-
-contributing file gemaakt voor arkaive project die sprint worflow, git flow, definitions of done en ready code conventions en commit strategy bevat.
-ik ben vaker terug gegaan naar mijn sp
+</details>
 
 ---
 
@@ -124,7 +114,55 @@ ik ben vaker terug gegaan naar mijn sp
 > alles wat testing is, gerichtheid op de gebruiker. contrast performance. pr daarin staat testen die je oppakt.  
 > een verhaal hoe je test om rekening te houden voor de eind gebruiker
 
-###
+---
+
+### Color palette Arkaive
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Voor mijn eigen project Arkaive wilde ik eerst een kleurenpalette bepalen voordat ik begon met het maken van designs, zodat de kleuren direct in de designs gebruikt konden worden.
+
+**Taak (T)**
+Het was mijn eigen verantwoordelijkheid om een passende kleurenpalette te kiezen die professioneel overkomt en de gebruiker het gevoel geeft dat de website betrouwbaar is.
+
+**Actie (A)**
+Ik heb eerst onderzocht welk gevoel verschillende kleuren oproepen bij mensen. Daarna probeerde ik verschillende kleurenpaletten uit in CodePen om te zien hoe de kleuren op en naast elkaar eruitzien en om het contrast te controleren. Uiteindelijk koos ik voor 2 hoofdkleuren, donkergrijs en goudgeel, elk met 4 extra varianten. Ik koos bewust voor 2 hoofdkleuren zodat ik makkelijker kon zorgen dat alle kleurcombinaties voldoende contrast hebben.
+
+**Resultaat (R)**
+Ik had een duidelijke kleurenpalette waarmee ik kon beginnen aan de designs. Tijdens het proces merkte ik echter dat het vrijwel onmogelijk is om alle kleurcombinaties een goed contrast te geven.
+
+**Reflectie (R)**
+Ik heb geleerd dat het niet realistisch is om te proberen alle kleurcombinaties goed contrast te geven. De volgende keer zal ik direct regels opstellen welke kleuren nooit op elkaar mogen staan, in plaats van te proberen alle combinaties werkend te krijgen.
+</details>
+ook voor 4.1.2
+
+---
+
+### Controls terugbrengen na interactie (Hackathon)
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Tijdens een hackathon teamproject had een teamgenoot al de functionaliteit gemaakt om controls te tonen die uitleggen welke interacties mogelijk zijn met een 3D object. Deze controls verdwenen na de eerste interactie en kwamen nooit meer terug.
+
+**Taak (T)**
+Ik pakte het issue op om een manier te maken waarop de gebruiker de controls terug kon brengen op het scherm.
+
+**Actie (A)**
+Ik voegde een info button toe waarmee de controls teruggebracht kunnen worden. Tijdens het testen ontdekte ik dat de afbeeldingen die de controls aanwijzen versleept konden worden, wat de gebruikerservaring verminderde. Dit loste ik op met `pointer-events: none` op de afbeeldingen en `user-select: none` op de container. Tijdens de PR review gaf mijn team feedback om het verdwijnen en terugkomen van de controls vloeiender te maken. Dit heb ik verwerkt door een fade-in/out animatie toe te voegen, het `click` event te vervangen door `mousedown` en een `aria-label` aan de knop toe te voegen.
+
+**Resultaat (R)**
+Het eindresultaat zijn controls die de gebruiker uitleggen welke interacties mogelijk zijn met het 3D object, zonder dat de gebruiker per ongeluk iets doet wat niet de bedoeling is of de gebruikerservaring vermindert.
+
+**Reflectie (R)**
+Tijdens de coding spike werkte ik gehaast, waardoor ik bepaalde dingen over het hoofd zag zoals een transitie. De volgende keer wil ik niet alleen letten op wat er niet mis mag gaan, maar ook bewust aandacht besteden aan kleine verbeteringen die de gebruikerservaring verbeteren.
+</details>
+
+---
+
+Extra
+- [PR getest](https://github.com/Nayomekaia/Hackathon/pull/36) en feedback gegeven
 
 ---
 
