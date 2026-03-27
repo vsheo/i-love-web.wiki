@@ -410,9 +410,83 @@ Extra:
 > je stappen plan die je standaard neemt  
 > star reflectie
 
+---
+
+### Issue templates als plan van aanpak voor Arkaive
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Voor mijn eigen project Arkaive werkte ik onregelmatig vanwege mijn cybersecurity minor. Hierdoor was het belangrijk dat ik bij het oppakken van een nieuw idee al goed had nagedacht over de aanpak.
+
+**Taak (T)**
+Ik wilde issue templates schrijven die me dwingen vooruit te denken, zodat ik makkelijk kon terugkomen op mijn oude gedachten ook als ik een tijdje niet aan het project had gewerkt.
+
+**Actie (A)**
+Ik schreef issue templates met velden zoals een user story, problem, desired solution, dependencies, acceptance criteria en taken. Hierdoor was ik op het moment dat ik een issue aanmaakte al veel verder aan het nadenken over hoe ik het zou uitwerken. Zo werkte ik bijvoorbeeld voor de CRUD endpoints al uit welke GET, POST, PUT en DELETE routes er nodig waren, welke dependencies er waren en aan welke criteria het moest voldoen voordat het als klaar werd beschouwd.
+
+**Resultaat (R)**
+De templates leverden duidelijke issues op die me herinnerden aan wat ik precies wilde bouwen. Daarnaast hielpen de acceptance criteria me om te controleren of ik echt klaar was. Meerdere keren dacht ik dat ik klaar was, maar zag ik bij het nalezen nog één of twee punten die ik nog niet had afgerond.
+
+**Reflectie (R)**
+Ik zal zeker doorgaan met het gebruiken van issue templates. Ik wil wel proberen om de templates korter te maken, omdat ik nu niet uitkijk naar het schrijven van een issue omdat ik weet dat het veel tijd zal kosten. 
+</details>
+
+---
+
+### Windows gebruiker aanmaken via Python en Telegram bot
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Tijdens mijn cybersecurity minor kreeg ik de opdracht om een Python-script te schrijven dat automatisch een Windows-gebruiker aanmaakt en dit te koppelen aan de Telegram bot die ik samen met mijn teamgenoot bouwde.
+
+**Taak (T)**
+Mijn verantwoordelijkheid was om een werkende functie te schrijven waarmee via een slash command in Telegram een nieuwe Windows-gebruiker aangemaakt kon worden.
+
+**Actie (A)**
+Ik begon met onderzoeken welke technieken beschikbaar waren om een Windows-gebruiker aan te maken. Ik koos voor PowerShell via de bestaande `run_powershell_command()` functie die ik al had geschreven. Tijdens het uitproberen stuitte ik op twee knelpunten:
+
+1. Een nieuw aangemaakte gebruiker verscheen niet in het inlogscherm totdat ik ontdekte dat de gebruiker aan een groep toegevoegd moest worden via `Add-LocalGroupMember`.
+2. Omdat ik `run_powershell_command()` drie keer aanriep voor het instellen van het wachtwoord, aanmaken van de gebruiker en toevoegen aan een groep, werden drie aparte terminals geopend. Hierdoor kon het wachtwoord niet doorgegeven worden aan de volgende stap.
+
+Ik loste dit op door de drie PowerShell commands te chainen met `;`, zodat ze als één command in één terminal werden uitgevoerd.
+
+**Resultaat (R)**
+De functie werkte volledig via de Telegram bot. Een gebruiker kon via een slash command een nieuwe Windows-gebruiker aanmaken, inclusief wachtwoord en groepslidmaatschap. De functie werd afgetekend en goedgekeurd.
+
+**Reflectie (R)**
+Ik heb geleerd dat het belangrijk is om stap voor stap te testen en knelpunten te documenteren, zodat je gericht naar een oplossing kunt zoeken. Het chaining principe voor PowerShell commands was voor mij nieuw, maar bleek een elegante oplossing voor het probleem van meerdere terminalvensters.
+</details>
+
+---
+
 ### 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 
 > schetsen en redigns zoeken coding spike issues en filter figma
+
+---
+
+### Designs maken voor Arkaive
+<details>
+<summary>STARR</summary>
+**Situatie (S)**
+Voor mijn eigen project Arkaive moest ik designs maken voordat ik kon beginnen met bouwen.
+
+**Taak (T)**
+Het doel was om goede designs te maken die ik pixel perfect kon overzetten naar code.
+
+**Actie (A)**
+Ik begon met schetsen op papier, daarna maakte ik lofi's en wireframes in Figma en als laatste hifi designs, ook in Figma. Tijdens de lofi en wireframes merkte ik dat ik moeite had met Figma, iets waar ik mezelf al vaker had voorgenomen om het te leren. Dit keer besloot ik sneller door te gaan naar de hifi fase en daar meer tijd aan te besteden, zodat ik Figma actief kon leren en toepassen tijdens het maken van de uiteindelijke designs. De hifi designs heb ik later ook gebruikt om Justus en Joost snel te laten begrijpen wat ik aan het bouwen was, voordat ik feedback vroeg op mijn database.
+
+**Resultaat (R)**
+De uiteindelijke designs zien er veel beter uit dan voorheen. Ze zijn ook goed opgebouwd, waardoor ik ze makkelijk kan aanpassen en verschillende prototypes kan testen. Ik kan nu Figma gebruiken, maar ik merk dat ik moeite heb met het bedenken van ideeën en layouts voor het designen zelf en het zichtbaar maken van ideeën in designs.
+
+**Reflectie (R)**
+Ik heb geleerd hoe ik Figma moet gebruiken, maar er is nog veel dat ik niet weet. Ik heb nu wel een goede basis om verder op te bouwen. Voortaan zal ik Figma regelmatiger gebruiken om mijn skils verder uit te bouwen en meer functionaliteiten ontdekken.
+</details>
+
+---
 
 ### 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
 
