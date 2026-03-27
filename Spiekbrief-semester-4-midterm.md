@@ -14,6 +14,13 @@ Template:
 </details>
 ```
 
+- alleen beste bewijslast per indicator.  
+- als dat niet genoeg is extra meegeven, en melden in de hoofd.  
+- alles wat bij elkaar hoordt bij elkaar, zodat docenten niet door meerdere bewijslast dingen langs moeten gaan
+- goede context per indicator. en niet lange lappen tekst
+- alles in portflow moet opzich zelf kunnen staan. dus geen linkjes.
+
+
 # Bewijslast
 
 ## Methodisch handelen
