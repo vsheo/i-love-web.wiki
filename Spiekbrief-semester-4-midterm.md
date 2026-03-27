@@ -1,6 +1,18 @@
+Template:  
+```
+### 
 <details>
 <summary>STARR</summary>
+
+**Situatie**  
+
+**Taak**  
+
+**Actie**  
+
+**Resultaat**  
 </details>
+```
 
 # Bewijslast
 
@@ -170,15 +182,125 @@ Extra
 
 ### 4.2.1 Organiseert samenwerking, reflecteert op efficiëntie en effectiviteit en stuurt bij waar nodig.
 
-> campvuur en retrospect, inhoeverre je hebt gedacht over de manier van samen werken verbeteren
+> campvuur en retrospect, inhoeverre je hebt gedacht over de manier van samen werken verbeteren  
+`muazma portflow feedback op samenwerken`
+
+---
+
+### Teamgenoot begeleiden tijdens Python opdracht
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Tijdens een Python teamopdracht voor mijn cybersecurity minor merkte ik dat mijn teamgenoot Muazma moeite had met mijn code begrijpen. Ze riep functies aan in bestanden zonder deze te importeren, en begreep niet wat het verschil was tussen zelfgemaakte functies en functies uit imports. Zo werkte bijvoorbeeld `time.time()` in één file maar niet in een andere, omdat die geen `import time` had.
+
+**Taak (T)**
+Omdat het een teamopdracht was en ik zag dat ze de stof niet begreep, voelde ik me verantwoordelijk om het haar uit te leggen zodat we samen verder konden werken.
+
+**Actie (A)**
+Ik ben samen met haar opnieuw begonnen met coderen en liet haar zien hoe ik documentatie en voorbeelden opzocht. Toen ik merkte dat ze functies probeerde aan te roepen die alleen op mijn laptop bestonden, begreep ik dat ze de Python basis nog niet volledig begreep. Ik adviseerde haar om alles in één file te houden met gerelateerde code bij elkaar, zodat ze de code beter kon overzien en begrijpen.
+
+**Resultaat (R)**
+Uiteindelijk kon Muazma zelfstandig 3 functionaliteiten schrijven en deze uitleggen tijdens het aftekenen.
+
+**Reflectie (R)**
+Ik heb geleerd dat ik zelf gewend ben code op te splitsen in functies en bestanden voor meer overzicht, maar dat dit juist onoverzichtelijk is voor iemand die Python en programmeren nog niet goed begrijpt. De volgende keer zal ik eerder rekening houden met het niveau van mijn teamgenoot bij het bepalen van de codestructuur.
+</details>
+staat ook bij 4.2.3
+
+---
+
+### Samenwerken aan risicomanagement opdracht
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Tijdens mijn cybersecurity minor kreeg ik wekelijks een risicomanagement opdracht samen met Muazma, met elke donderdag een deadline. De opdrachten werden op maandag gegeven en bestonden uit meerdere deeltaken per week, zoals het opstellen van een scope, een assetregister en het bepalen van kroonjuwelen.
+
+**Taak (T)**
+Omdat Muazma naast cybersecurity ook HRM studeert, had ze soms na de maandagles nog een les voor haar andere studie. Ik probeerde in dat geval samen met haar een moment in te plannen waarop we aan de opdracht konden werken.
+
+**Actie (A)**
+De eerste twee weken probeerde ik de opdrachten thuis zelf te maken en daarna te vergelijken met Muazma. Ik merkte echter dat ik hierdoor veel over het hoofd zag omdat ik toen nog weinig wist van cybersecurity, waardoor ik dubbel werk deed. Daarna kozen we ervoor om op woensdag, een dag waarop we meestal allebei vrij waren, samen naar school te komen en in het Wibauthuis te werken. Zo kon ik Muazma vragen of ik de goede richting op ging voordat ik ergens mee begon.
+
+**Resultaat (R)**
+We hebben alle wekelijkse deadlines gehaald. Door samen te werken in plaats van apart zag ik meer risico's in het casusdocument en voorkwam ik dubbel werk.
+
+**Reflectie (R)**
+Ik heb geleerd dat risicomanagement een belangrijk onderdeel is van cybersecurity in het werkveld, maar dat mijn interesse vooral ligt bij het technische gedeelte zoals security testen. Het documenteren van risico's, toetsen aan wetgeving en management overtuigen van aanpassingen spreekt me minder aan. Dit heeft me geholpen een duidelijker beeld te krijgen van de richting waarin ik me verder wil ontwikkelen.
+</details>
+
+
+---
 
 ### 4.2.2 Draagt verantwoording voor eigen en teamresultaten en stuurt verwachtingen van belanghebbenden.
 
 > taken optijd af. geven ebn verwerken van feedback
 
+### Feedback geven en ontvangen tijdens hackathon
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Tijdens de CMD FDND hackathon voor Nebula Explorer maakten we in een team van 4 personen in 3,5 dag een website. We werkten met ThreeJS en hanteerden een werkwijze met pull requests voor alle wijzigingen.
+
+**Taak (T)**
+Als er een PR werd aangemaakt probeerde ik deze zo snel mogelijk te reviewen. Dit deed ik uit eigen initiatief, omdat ik zag dat snelle reviews belangrijk waren om de voortgang van het team niet op te houden.
+
+**Actie (A)**
+Wanneer er een PR klaarstond zette ik mijn eigen werk even stil om de review te doen. Als ik dezelfde persoon een tweede keer om feedback hoorde vragen, prioriteerde ik die review direct. Omdat we met ThreeJS werkten en ik de code niet altijd volledig begreep, testte ik de wijzigingen in de browser om te controleren of alles werkte, ook al kon ik dan geen diepgaande code feedback geven. Daarnaast verwerkte ik zelf ook feedback die ik ontving op mijn eigen PRs. In totaal gaf ik feedback op 8 PRs en ontving ik feedback op 2 PRs, van de 18 gesloten PRs in totaal.
+
+**Resultaat (R)**
+Door snel te reviewen werd niemand te lang opgehouden. Daarnaast zorgde het ervoor dat er nooit te veel open PRs of wijzigingen tegelijk waren, waardoor merge conflicts beperkt bleven.
+
+**Reflectie (R)**
+Ik heb geleerd dat het actief bijhouden van PR reviews een grote impact heeft op de voortgang van een team, vooral tijdens een korte hackathon. De volgende keer zal ik dezelfde aanpak hanteren.
+
+Feedback geven:
+- [PR 41](https://github.com/Nayomekaia/Hackathon/pull/41)
+- [PR 40](https://github.com/Nayomekaia/Hackathon/pull/40)
+- [PR 38](https://github.com/Nayomekaia/Hackathon/pull/38)
+- [PR 36](https://github.com/Nayomekaia/Hackathon/pull/36)
+- [PR 33](https://github.com/Nayomekaia/Hackathon/pull/33)
+- [PR 8](https://github.com/Nayomekaia/Hackathon/pull/8)
+- [PR 15](https://github.com/Nayomekaia/Hackathon/pull/15)
+- [PR 17](https://github.com/Nayomekaia/Hackathon/pull/17)t
+
+Feedback ontvangen:
+- [PR 39](https://github.com/Nayomekaia/Hackathon/pull/39)
+- [PR 13](https://github.com/Nayomekaia/Hackathon/pull/13)
+
+</details>
+
+---
+
 ### 4.2.3 Houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen.
 
 > mentor programma
+
+---
+
+### Teamgenoot begeleiden tijdens Python opdracht
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Tijdens een Python teamopdracht voor mijn cybersecurity minor merkte ik dat mijn teamgenoot Muazma moeite had met mijn code begrijpen. Ze riep functies aan in bestanden zonder deze te importeren, en begreep niet wat het verschil was tussen zelfgemaakte functies en functies uit imports. Zo werkte bijvoorbeeld `time.time()` in één file maar niet in een andere, omdat die geen `import time` had.
+
+**Taak (T)**
+Omdat het een teamopdracht was en ik zag dat ze de stof niet begreep, voelde ik me verantwoordelijk om het haar uit te leggen zodat we samen verder konden werken.
+
+**Actie (A)**
+Ik ben samen met haar opnieuw begonnen met coderen en liet haar zien hoe ik documentatie en voorbeelden opzocht. Toen ik merkte dat ze functies probeerde aan te roepen die alleen op mijn laptop bestonden, begreep ik dat ze de Python basis nog niet volledig begreep. Ik adviseerde haar om alles in één file te houden met gerelateerde code bij elkaar, zodat ze de code beter kon overzien en begrijpen.
+
+**Resultaat (R)**
+Uiteindelijk kon Muazma zelfstandig 3 functionaliteiten schrijven en deze uitleggen tijdens het aftekenen.
+
+**Reflectie (R)**
+Ik heb geleerd dat ik zelf gewend ben code op te splitsen in functies en bestanden voor meer overzicht, maar dat dit juist onoverzichtelijk is voor iemand die Python en programmeren nog niet goed begrijpt. De volgende keer zal ik eerder rekening houden met het niveau van mijn teamgenoot bij het bepalen van de codestructuur.
+</details>
+staat ook bij 4.2.1
+
 
 ---
 
