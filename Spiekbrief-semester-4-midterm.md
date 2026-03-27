@@ -374,18 +374,30 @@ Ik heb geleerd hoe ik relevante onderwerpen kan opzoeken, een PowerPoint present
 
 ---
 
-### 
+### Documentatie bijhouden voor Arkaive
 <details>
 <summary>STARR</summary>
 
-**Situatie**  
+**Situatie (S)**
+Voor mijn eigen project Arkaive werkte ik onregelmatig, omdat mijn aandacht voornamelijk bij mijn cybersecurity minor lag. Hierdoor was het belangrijk om goed bij te houden hoe het project was opgezet.
 
-**Taak**  
+**Taak (T)**
+Ik wilde voorkomen dat ik op een gegeven moment veel moest documenteren en alles opnieuw moest uitzoeken hoe het precies werkte. Daarom koos ik ervoor om de documentatie vanaf het begin bij te houden.
 
-**Actie**  
+**Actie (A)**
+Ik maakte gelijk een docs folder aan in de repository. Het eerste dat erin kwam was een workflow voor de frontend. Daarna voegde ik documentatie toe over de GitHub issue templates en waarvoor elke template bedoeld is. Naarmate het project groeide hield ik de docs up-to-date, zoals documentatie over hoe de database in Supabase werkt en hoe de eigen API, fastAPI, in een tweede repository de data ophaalt en verstuurt naar de frontend.
 
-**Resultaat**  
+**Resultaat (R)**
+Door de documentatie regelmatig bij te houden kan ik makkelijk teruglezen wat mijn eigen afspraken en werkwijze waren. Dit hielp me om consistentie te bewaren in het project, ondanks dat ik er niet regelmatig aan werkte.
+
+**Reflectie (R)**
+Ik heb geleerd dat documentatie goed bijhouden makkelijker is dan alles op het laatste moment verzamelen, wat ik voor een ander project wel moest doen (designing for recognition). Ook heb ik ontdekt dat documenteren eigenlijk al begint in de issues, want daar kan ik teruglezen wat ik gedaan heb en waarom. Als ik dat goed bijhoud, is het snel over te zetten naar officiële documentatie.
 </details>
+
+---
+
+Extra:
+- minor projectboard met bijgehouden issues
 
 ---
 
