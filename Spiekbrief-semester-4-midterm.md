@@ -310,6 +310,31 @@ staat ook bij 4.2.1
 
 > sprint review, contact met de opdracht gever en hoe je met die feedback omgaat
 
+---
+
+### Database feedback vragen bij FDND Agency
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Voor mijn eigen project Arkaive had ik een database opgezet in Supabase. Omdat ik tijdens deze periode een minor volgde had ik niemand in mijn directe omgeving om feedback op mijn database te vragen. Op een vrijdag ging ik naar FDND Agency om te kijken of ik iemand kon vinden die feedback kon geven.
+
+**Taak (T)**
+Ik wilde weten of mijn database opzet correct was voordat ik verder ging met het project, zodat ik niet op een verkeerd fundament verder zou bouwen.
+
+**Actie (A)**
+Ik legde eerst het Arkaive project uit aan Justus en Joost en liet mijn designs zien. Daarna liet ik zien hoe ik van een sitemap naar een datamodel en vervolgens naar een dataschema was gekomen. Justus gaf aan dat de `author_handle` een onnodige secundaire koppeling was tussen de article en author tabel, omdat `author_id` al voldoende is. Hij noemde dat ik een SQL LEFT JOIN kon gebruiken om de `author_handle` toch op te halen. Omdat ik niet wist wat een LEFT JOIN was, vroeg ik Justus dit verder uit te leggen. Ik zocht daarna een voorbeeld op internet op en Justus bevestigde dat dit een goede uitleg was. Omdat ik FastAPI gebruik, gaf Justus aan dat ik dit via Python moest aanpakken in plaats van puur SQL. Dit zette me aan het denken over wat ik nog meer met SQL kon doen, waardoor ik ontdekte dat ik data in tabellen kon aanpassen via de Supabase SQL editor. Vervolgens onderzocht ik of ik de slug via SQL kon laten genereren en limieten kon instellen op de varchars. Dit heb ik uiteindelijk ook geïmplementeerd via SQL queries in de Supabase SQL editor, zodat de data in de kolommen correct wordt opgeslagen. Alle feedback en vervolgvragen heb ik gedocumenteerd en als nieuwe issues aangemaakt.
+
+**Resultaat (R)**
+Ik heb nu een database waarop ik kan vertrouwen en die goed zal werken als fundament voor het verdere project.
+
+**Reflectie (R)**
+Ik heb geleerd dat koppelingen tussen tabellen standaard via één foreign key verlopen, en dat je extra velden uit een andere tabel kunt ophalen via SQL in plaats van een extra koppeling te leggen. Daarnaast heb ik ontdekt dat je SQL ook kunt gebruiken om instellingen op je tabellen te plaatsen, zoals limieten op kolommen of het automatisch genereren van slugs. De volgende keer zal ik zeker weer bewust feedback vragen, ook als dat betekent dat ik daar extra moeite voor moet doen.
+</details>
+ook voor 4.3.2 omdat ik eerst heb zitten uitleggen wat mijn project was. en wat ik tot nu toe had in designs
+
+---
+
 ### 4.3.2 Presenteert en onderbouwt op overtuigende wijze ontwerpkeuzes, eigen ideeën en producten passend bij het publiek.
 
 > technische docs  
@@ -317,11 +342,50 @@ staat ook bij 4.2.1
 > sprint review voorbereiding  
 > expert review hoe je daar hebt gepresenteerd
 
+---
+
+### Weekly hack presentatie: Firefox 148
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Tijdens mijn cybersecurity minor was er wekelijks een "Weekly Hack" waarbij iedereen een PowerPoint presentatie moest voorbereiden. Op maandag werd willekeurig gekozen wie er die week mocht presenteren. Het publiek bestond uit medestudenten en docenten cybersecurity.
+
+**Taak (T)**
+De opdracht was om elke week een presentatie voorbereid te hebben. Ik zocht bewust een onderwerp dat voor mij persoonlijk ook interessant was.
+
+**Actie (A)**
+Ik vond het onderwerp op security.nl: Firefox 148 met de nieuwe Sanitizer API en opties om AI-functies uit te zetten. De Sanitizer API biedt betere bescherming tegen XSS-aanvallen, wat directe relevantie heeft voor cybersecurity. De AI killswitch geeft gebruikers de mogelijkheid om AI-functies in de browser uit te zetten. Om me goed voor te bereiden maakte ik een speaker notes bestand met per slide de punten en tekst die ik moest aanhalen, zodat ik de presentatie goed kon structureren en niet vergat wat ik wilde zeggen.
+
+**Resultaat (R)**
+De presentatie verliep goed. De docenten vonden het een passend onderwerp voor mijn studie FDND, omdat het raakvlakken had met zowel cybersecurity als frontend development.
+
+**Reflectie (R)**
+Ik heb geleerd hoe ik relevante onderwerpen kan opzoeken, een PowerPoint presentatie kan opbouwen en me kan voorbereiden met speaker notes. De volgende keer zal ik dezelfde aanpak hanteren, omdat de speaker notes me hielpen om gestructureerd te presenteren.
+</details>
+
+---
+
 ### 4.3.3 Documenteert op professionele wijze en bespreekt voortgang met belanghebbenden.
 
 > pull request maybe retrospect  
 > commit messages, pull requests en issues  
 > readme contibuting en hand over ook
+
+---
+
+### 
+<details>
+<summary>STARR</summary>
+
+**Situatie**  
+
+**Taak**  
+
+**Actie**  
+
+**Resultaat**  
+</details>
 
 ---
 
