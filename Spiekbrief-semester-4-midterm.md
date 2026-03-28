@@ -841,11 +841,32 @@ Het doel was om goede designs te maken die ik pixel perfect kon overzetten naar 
 **Actie (A)**
 Ik begon met schetsen op papier, daarna maakte ik lofi's en wireframes in Figma en als laatste hifi designs, ook in Figma. Tijdens de lofi en wireframes merkte ik dat ik moeite had met Figma, iets waar ik mezelf al vaker had voorgenomen om het te leren. Dit keer besloot ik sneller door te gaan naar de hifi fase en daar meer tijd aan te besteden, zodat ik Figma actief kon leren en toepassen tijdens het maken van de uiteindelijke designs. De hifi designs heb ik later ook gebruikt om Justus en Joost snel te laten begrijpen wat ik aan het bouwen was, voordat ik feedback vroeg op mijn database.
 
+
+<details>
+<summary>[Lofi schetsen](https://github.com/vsheo/Arkaive/issues/13)</summary>
+
+![422-lofi-schetsen](https://github.com/user-attachments/assets/41d82ffc-47bd-4f53-8ddc-fc689cfda09a)
+</details>
+
+<details>
+<summary>[Lofi wireframes](https://github.com/vsheo/Arkaive/issues/19)</summary>
+
+![442-lofi-wireframes](https://github.com/user-attachments/assets/f5b4bf21-6f21-4399-afaa-bd1666bb8b97)
+</details>
+
+<details>
+<summary>[Figma component design](https://github.com/vsheo/Arkaive/issues/16)</summary>
+
+![422-figma-component-design](https://github.com/user-attachments/assets/01fdffcd-1ce2-4bf3-becc-814c20bb7b71)
+</details>
+
 **Resultaat (R)**
 De uiteindelijke designs zien er veel beter uit dan voorheen. Ze zijn ook goed opgebouwd, waardoor ik ze makkelijk kan aanpassen en verschillende prototypes kan testen. Ik kan nu Figma gebruiken, maar ik merk dat ik moeite heb met het bedenken van ideeën en layouts voor het designen zelf en het zichtbaar maken van ideeën in designs.
 
 **Reflectie (R)**
 Ik heb geleerd hoe ik Figma moet gebruiken, maar er is nog veel dat ik niet weet. Ik heb nu wel een goede basis om verder op te bouwen. Voortaan zal ik Figma regelmatiger gebruiken om mijn skils verder uit te bouwen en meer functionaliteiten ontdekken.
+
+[Link naar figma](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
 </details>
 
 ---
