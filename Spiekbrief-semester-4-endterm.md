@@ -16,6 +16,12 @@
 **Reflectie**  
 </details>
 ```
+> - als free text
+> - alleen beste bewijslast per indicator.  
+> - als dat niet genoeg is extra meegeven, en melden in de hoofd bewijslast.  
+> - alles wat bij elkaar hoort bij elkaar zetten, zodat docenten niet door meerdere bewijslast files langs moeten gaan
+> - goede context per indicator. en niet lange lappen tekst
+> - alles in portflow moet opzich zelf kunnen staan. dus geen linkjes.
 
 ---
 
