@@ -249,6 +249,8 @@ Ik heb eerst onderzocht welk gevoel verschillende kleuren oproepen bij mensen. D
 ![413-effect-of-color](https://github.com/user-attachments/assets/39b3b9b7-1c8d-4e7c-ab17-33adc810bab1)
 </details>
 
+[testen in codepen](https://codepen.io/vrsh/pen/ZYOxwvE)
+
 <details>
 <summary>Palettes</summary>
 
