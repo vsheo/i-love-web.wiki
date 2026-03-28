@@ -22,106 +22,91 @@
 ## Methodisch handelen
 
 ### 4.1.1 Richt projecten efficiënt en effectief in volgens de development-lifecycle en houdt rekening met de beschikbare tijd.
-> - Screenshot projectboard met kolommen (To Do → In Progress → Done → Review)
-> - Issue templates + documentatie waarvoor elke template gebruikt wordt
-> - Laat zien dat issues daadwerkelijk zijn afgesloten over tijd (tijdlijn)
-> - Reflectie over plannig: wat werkte wel/niet in je aanpak
+> - Laat zien hoe je een project hebt opgezet (planning, structuur, prioritering)
+> - Toon dat je de development-lifecycle hebt gevolgd (ontwerp → bouwen → testen → opleveren)
+> - Laat zien dat je rekening hield met tijd (deadlines, sprints, bijsturen)
 
 ---
 
 ### 4.1.2 Combineert principes, standaarden, best-practices en conventies op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
-> - CONTRIBUTING.md met git flow, DoD, code conventies en commit strategie
-> - Componentstructuur die DRY / Atomic Design toepast
-> - Kleurenpalet met contrastcheck (WebAIM / AAA standaard)
-> - Onderbouw waarom je een framework of tool hebt gekozen
-> - Laat zien dat conventies ook daadwerkelijk zijn gevolgd (commits, PRs)
+> - Beschrijf welke principes, standaarden of conventies je hebt toegepast en waarom
+> - Onderbouw je keuze voor een tool, framework of aanpak
+> - Laat zien dat je conventies ook daadwerkelijk hebt gevolgd, niet alleen opgezet
 
 ---
 
 ### 4.1.3 Bewaakt belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
-> - PR template met testcriteria (Lighthouse, HTML validator, accessibility, responsiveness)
-> - Laat zien dat je de PR template ook hebt gebruikt op een echte PR
-> - Toegankelijkheidsoverwegingen: contrast (AAA), aria-labels, pointer-events
-> - Testresultaten verwerken: wat veranderde je op basis van wat je vond?
-> - Gebruikersgerichte keuzes onderbouwen (bijv. kleurpsychologie, UX beslissingen)
+> - Beschrijf hoe je hebt getest en wat je daarmee deed
+> - Laat zien dat je eindgebruikersbelangen hebt meegenomen in je keuzes
+> - Toon dat je testresultaten hebt verwerkt: wat veranderde je op basis van wat je vond?
 
 ---
 
 ## Samenwerken
 
 ### 4.2.1 Organiseert samenwerking, reflecteert op efficiëntie en effectiviteit en stuurt bij waar nodig.
-> - Retrospective of campvuur: wat ging goed/beter, wat heb je aangepast?
-> - Concrete aanpassing in werkwijze beschrijven (bijv. van apart werken naar samen)
-> - Laat zien dat je de samenwerking hebt bijgestuurd, niet alleen geëvalueerd
-> - Reflecteer expliciet op efficiëntie: was de aanpak effectief?
+> - Beschrijf hoe je de samenwerking hebt georganiseerd
+> - Laat zien dat je de samenwerking hebt geëvalueerd én bijgestuurd
+> - Reflecteer expliciet op wat wel/niet werkte en wat je anders deed
 
 ---
 
 ### 4.2.2 Draagt verantwoording voor eigen en teamresultaten en stuurt verwachtingen van belanghebbenden.
-> - PR reviews die je hebt gegeven (links als bewijs)
-> - Laat zien dat je eigen werk stopzette voor het teambelang
-> - Feedback ontvangen én aantoonbaar verwerkt
-> - Deadlines gehaald: hoe hield je dit bij?
+> - Laat zien dat je verantwoordelijkheid nam voor het teamresultaat, niet alleen je eigen werk
+> - Toon dat je feedback hebt gegeven én verwerkt
+> - Beschrijf hoe je afspraken nakwam of verwachtingen bijstelde
 
 ---
 
 ### 4.2.3 Houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen.
-> - Beschrijf een moment waarbij je je aanpak aanpaste op het niveau van een teamgenoot
-> - Benadruk dat je dit signaleerde zonder dat iemand erom vroeg
-> - Mentorprogramma: wat was je rol, wat deed je concreet?
-> - Respectvolle feedback geven in PR reviews
+> - Beschrijf een moment waarbij je je aanpak aanpaste op een teamgenoot
+> - Benadruk dat je dit zelf signaleerde zonder dat iemand erom vroeg
+> - Laat zien dat je het niveau of de achtergrond van anderen hebt meegenomen in je handelen
 
 ---
 
 ## Communiceren
 
 ### 4.3.1 Betrekt gesprekspartners, luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
-> - Beschrijf een gesprek waarbij je doorvroeg omdat iets onduidelijk was
-> - Laat zien dat je iets hebt samengevat of geverifieerd ("dus als ik het goed begrijp...")
-> - Sprint review of feedbackmoment met opdrachtgever/docent
-> - Documenteer vervolgvragen als nieuwe issues
+> - Beschrijf een gesprek waarbij je actief doorvroeg of iets verifieerde
+> - Laat zien dat je niet alleen luisterde, maar ook samenvatte of controleerde of je het goed begreep
+> - Toon wat je met de informatie deed na het gesprek
 
 ---
 
 ### 4.3.2 Presenteert en onderbouwt op overtuigende wijze ontwerpkeuzes, eigen ideeën en producten passend bij het publiek.
 > - Presenteer aan minstens 2 verschillende doelgroepen (technisch vs. niet-technisch)
-> - Sprint review: bereid je voor en onderbouw je keuzes
-> - Expert review: hoe stem je je uitleg af op experts?
-> - Speaker notes als bewijs van voorbereiding
+> - Onderbouw je keuzes: niet alleen wat je hebt gemaakt maar ook waarom
+> - Laat zien dat je je presentatie hebt afgestemd op wie er in de zaal zat
 
 ---
 
 ### 4.3.3 Documenteert op professionele wijze en bespreekt voortgang met belanghebbenden.
-> - Docs folder bijgehouden in de repo (database, API, workflow)
-> - README, CONTRIBUTING.md, handover document
-> - Professionele commit messages die een conventie volgen
-> - Issues met duidelijke beschrijving, acceptance criteria en voortgang in comments
-> - PRs met before/after screenshots of uitleg
+> - Laat zien dat je documentatie up-to-date hield gedurende het project
+> - Toon professionele commit messages, issues en PRs als onderdeel van je documentatie
+> - Beschrijf hoe je voortgang hebt besproken met anderen
 
 ---
 
 ## Probleemoplossend vermogen
 
 ### 4.4.1 Analyseert een vraag, signaleert knelpunten, kiest onderbouwd oplossingsrichting en valideert resultaten.
-> - Beschrijf stap voor stap hoe je een knelpunt hebt gevonden en opgelost
-> - User stories met duidelijk probleem, desired solution en acceptance criteria
-> - Laat zien dat je meerdere oplossingen hebt overwogen voordat je koos
-> - Validatie: hoe wist je dat het werkte?
+> - Beschrijf stap voor stap hoe je een probleem hebt geanalyseerd en opgelost
+> - Laat zien dat je meerdere opties hebt overwogen voordat je een richting koos
+> - Toon hoe je hebt gevalideerd dat je oplossing werkte
 
 ---
 
 ### 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
-> - Papieren schetsen → lofi → wireframes → hifi (design iteraties als bewijs)
-> - Database diagram of sitemap als schets van een proces
-> - Codepen of prototype om een idee te testen en bespreekbaar te maken
-> - Gebruik schetsen om keuzes te maken, niet alleen om af te tekenen
+> - Gebruik schetsen, diagrammen of prototypes om je ideeën inzichtelijk te maken
+> - Laat zien dat je schetsen gebruikte om keuzes te maken, niet alleen om af te tekenen
+> - Toon hoe je een visueel hulpmiddel inzette om iets bespreekbaar te maken
 
 ---
 
 ### 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
-> - Laat je interessantste/complexste code zien en leg uit wat het doet
-> - Combineer meerdere technieken: bijv. API + database + framework + CSS
-> - Leg uit waarom je bepaalde keuzes hebt gemaakt in de code
+> - Laat je meest complexe of interessante code zien
+> - Combineer meerdere technieken en leg uit waarom je die combinatie hebt gekozen
 > - Zorg dat je de code zelf kunt uitleggen als ernaar gevraagd wordt
 
 ---
@@ -129,23 +114,20 @@
 ## Lerend vermogen
 
 ### 4.5.1 Blijft op de hoogte van internationale ontwikkelingen in het vakgebied, omarmt verandering en maakt zelfstandig keuzes over eigen ontwikkeling.
-> - Volg nieuwsbrieven/blogs: CSS Weekly, Frontend Focus, security.nl, etc.
-> - Beschrijf wat je hebt meegenomen uit een artikel en hoe je het hebt toegepast
-> - Geef antwoord op: wat voor type developer ben jij, en waarom?
-> - CodePen projectjes als bewijs dat je nieuwe technieken uitprobeert
+> - Beschrijf hoe je het vakgebied actief volgt (blogs, nieuwsbrieven, artikelen)
+> - Laat zien wat je hebt meegenomen uit een ontwikkeling en hoe je het hebt toegepast
+> - Geef een duidelijk antwoord op: wat voor type developer ben jij en waarom?
 
 ---
 
 ### 4.5.2 Maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
-> - Iets nieuws geleerd → direct toegepast in een project (link naar code)
-> - Kennis gedeeld: blog post, Teams bericht, uitleg aan teamgenoot
-> - Cursus of tutorial gevolgd en het resultaat laten zien
-> - Leren van anderen: feedback verwerkt, iemand om uitleg gevraagd
+> - Beschrijf iets wat je zelfstandig hebt geleerd en direct hebt toegepast
+> - Laat zien dat je je kennis hebt gedeeld met anderen
+> - Toon ook dat je hebt geleerd van anderen (feedback, cursus, gesprek)
 
 ---
 
 ### 4.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
-> - Beschrijf een moment waarbij je bewust hulp hebt ingeschakeld (en waarom)
-> - Geef een eerlijk beeld van wat je wel/niet kunt ten opzichte van medestudenten
-> - Waardeer het niveau van anderen expliciet in je STARR
-> - Bespreekbaar maken: heb je je beperkingen benoemd tegen een teamgenoot of docent?
+> - Geef een eerlijk beeld van wat je wel en niet kunt
+> - Beschrijf een moment waarbij je bewust hulp hebt ingeschakeld
+> - Laat zien dat je het vermogen van anderen hebt herkend en gewaardeerd
