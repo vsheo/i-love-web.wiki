@@ -167,19 +167,19 @@ Ik heb alle code in de vorm van functies geschreven die aangeroepen kunnen worde
 ![412-functie-gebruikt-2](https://github.com/user-attachments/assets/5e7c7fca-3bb6-4f9c-af58-c2e0f9dbfc9a)
 </details>
 
-<details>
-<summary>Functie gebruikt 3</summary>
-
-![412-functie-gebruikt-3](https://github.com/user-attachments/assets/d27e0d01-679c-4142-b63b-68a902a12241)
-</details>
-
 **Resultaat (R)**
 Dit bleek erg handig toen ik later nieuwe features wilde toevoegen, omdat ik bestaande functies eenvoudig opnieuw kon gebruiken zonder code te dupliceren.
 
 <details>
-<summary>Functie die later gemaakt werd</summary>
+<summary>Functie die later gemaakt werd 1</summary>
 
-![412-functie-die-later-kwam](https://github.com/user-attachments/assets/b8927b71-55fd-408c-8ae6-95d3cc792454)
+![412-functie-die-later-kwam-1](https://github.com/user-attachments/assets/b8927b71-55fd-408c-8ae6-95d3cc792454)
+</details>
+
+<details>
+<summary>Functie die later gemaakt werd 2</summary>
+
+![412-functie-die-later-kwam-2](https://github.com/user-attachments/assets/d27e0d01-679c-4142-b63b-68a902a12241)
 </details>
 
 **Reflectie (R)**
@@ -198,8 +198,23 @@ Voor mijn eigen project Arkaive was ik op zoek naar een geschikt font voor de we
 **Taak (T)**
 Ik moest een font kiezen dat zowel in de designs als op de website gebruikt kon worden.
 
+[font zoeken user story](https://github.com/vsheo/Arkaive/issues/15)  
+<details>
+<summary>Brand font</summary>
+
+![412-brand-font](https://github.com/user-attachments/assets/6e88d2f1-74a2-4b40-9a43-e23df643681f)
+</details>
+
+
 **Actie (A)**
 Tijdens het uitkiezen van een font dacht ik terug aan een workshop van Koop en besloot me te verdiepen in variable fonts. Uiteindelijk koos ik voor Roboto Flex als variable font, zodat ik maar een font file hoef te importeren en via CSS zelf alle variaties zoals bold en italic kan instellen.
+
+<details>
+<summary>Verdiepen in variable fonts</summary>
+
+![412-verdiepen-in-variable-fonts](https://github.com/user-attachments/assets/0b68b0b9-990d-49cf-ba6f-801ebc387424)
+</details>
+
 
 **Resultaat (R)**
 Ik heb nu een variable font waarmee ik alle gewenste fontvariaties zelf kan aanmaken in CSS. Daarnaast ontdekte ik dat er CLI tools bestaan om variable font files kleiner te maken, maar hier heb ik dit keer geen tijd aan besteed.
