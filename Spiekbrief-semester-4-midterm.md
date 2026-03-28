@@ -41,6 +41,42 @@ Ik heb een projectboard opgezet en issue templates aangemaakt met bijbehorende d
 
 **Resultaat**  
 Door het projectboard en de documentatie goed op te zetten kon ik makkelijk terugvinden wat mijn ideeën waren en hoe ik te werk moest gaan. Hoewel ik door de lange tussenpozen soms vergat welke issue template ik nodig had of wat mijn ideeën waren, zorgde de documentatie ervoor dat ik nieuwe issues consistent kon aanmaken op dezelfde manier als voorheen.
+
+Bewijs:
+- [Projectboard blog](https://github.com/vsheo/i-love-web/wiki/Project-Board-Workflow)
+- [issue templates documentatie](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/issue-templates.md)
+- [issue templates](https://github.com/vsheo/Arkaive/tree/main/.github/ISSUE_TEMPLATE)
+
+<details>
+<summary>Projectboard overzicht</summary>
+
+![411-arkaive-projectboard](https://github.com/user-attachments/assets/d4a297e2-a476-4010-9777-9357cc7b1294)
+</details>
+
+<details>
+<summary>Epic template</summary>
+
+![411-arkaive-epic](https://github.com/user-attachments/assets/1ef898fb-b379-4577-9577-a3ceb4d73614)
+</details>
+
+<details>
+<summary>User story template</summary>
+
+![411-arkaive-user-story](https://github.com/user-attachments/assets/977610ca-08c1-483d-9f55-bec360e0b382)
+</details>
+
+<details>
+<summary>Task template</summary>
+
+![411-arkaive-task](https://github.com/user-attachments/assets/9154ecb1-f8cf-446e-b096-7c2d6ebe5d0b)
+</details>
+
+<details>
+<summary>Blog delen op projectboard</summary>
+
+![projectboard blog delen](https://github.com/user-attachments/assets/74834cd5-1a55-47b7-9167-5e43ce18821a)
+</details>
+
 </details>
 
 ---
