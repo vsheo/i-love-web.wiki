@@ -431,7 +431,9 @@ Door snel te reviewen werd niemand te lang opgehouden. Daarnaast zorgde het ervo
 **Reflectie (R)**
 Ik heb geleerd dat het actief bijhouden van PR reviews een grote impact heeft op de voortgang van een team, vooral tijdens een korte hackathon. De volgende keer zal ik dezelfde aanpak hanteren.
 
-Feedback geven:
+<details>
+<summary>Feedback gegeven</summary>
+
 - [PR 41](https://github.com/Nayomekaia/Hackathon/pull/41)
 - [PR 40](https://github.com/Nayomekaia/Hackathon/pull/40)
 - [PR 38](https://github.com/Nayomekaia/Hackathon/pull/38)
@@ -439,11 +441,80 @@ Feedback geven:
 - [PR 33](https://github.com/Nayomekaia/Hackathon/pull/33)
 - [PR 8](https://github.com/Nayomekaia/Hackathon/pull/8)
 - [PR 15](https://github.com/Nayomekaia/Hackathon/pull/15)
-- [PR 17](https://github.com/Nayomekaia/Hackathon/pull/17)t
+- [PR 17](https://github.com/Nayomekaia/Hackathon/pull/17)
 
-Feedback ontvangen:
+**image versie van PR's**
+<details>
+<summary>PR review 1</summary>
+
+![422-pr-review-1](https://github.com/user-attachments/assets/425849bc-5361-4928-b666-1485633b10e0)
+</details>
+
+<details>
+<summary>PR review 2</summary>
+
+![422-pr-review-2](https://github.com/user-attachments/assets/dc30de38-1890-404f-8dbf-ab8d968cb358)
+</details>
+
+<details>
+<summary>PR review 3</summary>
+
+![422-pr-review-3](https://github.com/user-attachments/assets/9eca08f7-fbf0-4674-adb1-bed06ee53f63)
+</details>
+
+<details>
+<summary>PR review 4</summary>
+
+![422-pr-review-4](https://github.com/user-attachments/assets/d61c0521-58a1-4e64-8564-8552ac9d7406)
+</details>
+
+<details>
+<summary>PR review 5</summary>
+
+![422-pr-review-5](https://github.com/user-attachments/assets/6ff544fb-4f17-43af-8200-18f84c8c109b)
+</details>
+
+<details>
+<summary>PR review 6</summary>
+
+![422-pr-review-6](https://github.com/user-attachments/assets/86586123-a7eb-4e31-a4e9-ef4fc672ccc5)
+</details>
+
+<details>
+<summary>PR review 7</summary>
+
+![422-pr-review-7](https://github.com/user-attachments/assets/393ba3ab-d1ca-4a19-b907-ce37529cc005)
+</details>
+
+<details>
+<summary>PR review 8</summary>
+
+![422-pr-review-8](https://github.com/user-attachments/assets/82761faf-add1-4201-be47-ad66e4471783)
+</details>
+
+
+</details>
+
+<details>
+<summary>Feedback ontvangen en verwerkt</summary>
+
 - [PR 39](https://github.com/Nayomekaia/Hackathon/pull/39)
 - [PR 13](https://github.com/Nayomekaia/Hackathon/pull/13)
+
+<details>
+<summary>PR feedback verwerkt 1</summary>
+
+![422-pr-feedback-verwerkt-1](https://github.com/user-attachments/assets/898028ad-1278-4e4b-847b-c2f487e704b8)
+</details>
+
+<details>
+<summary>PR feedback verwerkt 2</summary>
+
+![422-pr-feedback-verwerkt-2](https://github.com/user-attachments/assets/6116c8e8-204b-4cc1-82da-d3f3ba93c809)
+</details>
+
+
+</details>
 
 </details>
 
