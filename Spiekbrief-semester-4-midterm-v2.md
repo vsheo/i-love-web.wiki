@@ -65,7 +65,7 @@ Bewijs:
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Tijdens mijn cybersecurity minor kreeg ik een Python leertaak waarbij ik samen met een teamgenoot een lijst van functies werkend moest krijgen. We verdeelden de taken onderling.
 <details>
 <summary>Trello Python eindopdracht</summary>
@@ -73,10 +73,10 @@ Tijdens mijn cybersecurity minor kreeg ik een Python leertaak waarbij ik samen m
 ![412-trello-python-eind-opdracht](https://github.com/user-attachments/assets/e74568c8-3182-4fb0-9827-e3752c9e7bb0)
 </details>
 
-**Taak (T)**
+**Taak (T)**  
 Mijn verantwoordelijkheid was om een deel van de functies te implementeren. Al snel merkte ik dat mijn code, verdeeld over slechts 2 bestanden, rommelig en onoverzichtelijk werd.
 
-**Actie (A)**
+**Actie (A)**  
 Ik dacht na over hoe ik de code beter kon indelen en kwam uit op Atomic Design. Ik paste dit als volgt toe:
 
 - **Atoms** -> de kleinste functies, zonder geneste zelfgemaakte functies
@@ -91,7 +91,7 @@ Ik dacht na over hoe ik de code beter kon indelen en kwam uit op Atomic Design. 
 </details>
 
 
-**Resultaat (R)**
+**Resultaat (R)**  
 De refactor resulteerde in een goed ingedeelde codebase die makkelijk leesbaar en schaalbaar is. Het was uiteindelijk een goede keuze om de code op deze manier te herstructureren.
 
 [code in github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/pythonTelegramBot)
@@ -102,7 +102,7 @@ De refactor resulteerde in een goed ingedeelde codebase die makkelijk leesbaar e
 </details>
 
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat het loont om vooraf na te denken over de structuur van je code. De volgende keer zal ik vóór ik begin al bewuster nadenken over hoe ik mijn code overzichtelijk kan houden, in plaats van achteraf te refactoren.
 </details>
 
@@ -110,13 +110,13 @@ Ik heb geleerd dat het loont om vooraf na te denken over de structuur van je cod
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Tijdens mijn cybersecurity minor kreeg ik een Python leertaak waarbij ik samen met een teamgenoot een lijst van functies werkend moest krijgen.
 
-**Taak (T)**
+**Taak (T)**  
 Toen ik merkte dat ik dezelfde code meerdere keren nodig had, zoals een functie om een PowerShell command uit te voeren vanuit Python, besloot ik deze te refactoren naar herbruikbare functies.
 
-**Actie (A)**
+**Actie (A)**  
 Ik heb alle code in de vorm van functies geschreven die aangeroepen kunnen worden waar ze nodig zijn. Zo schreef ik bijvoorbeeld een functie om PowerShell command's uit te voeren, die ik uiteindelijk 7 keer hergebruikte in plaats van dezelfde code telkens te herhalen.
 
 [run powershell command functie](https://github.com/vsheo/Minor-AD-CS-blok-3/blob/6ae953a9fdb11a3d6a45e35f3e8f3aeaac124778/pythonTelegramBot/molecules.py#L159-L171)  
@@ -138,7 +138,7 @@ Ik heb alle code in de vorm van functies geschreven die aangeroepen kunnen worde
 ![412-functie-gebruikt-2](https://github.com/user-attachments/assets/5e7c7fca-3bb6-4f9c-af58-c2e0f9dbfc9a)
 </details>
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Dit bleek erg handig toen ik later nieuwe features wilde toevoegen, omdat ik bestaande functies eenvoudig opnieuw kon gebruiken zonder code te dupliceren.
 
 <details>
@@ -153,7 +153,7 @@ Dit bleek erg handig toen ik later nieuwe features wilde toevoegen, omdat ik bes
 ![412-functie-die-later-kwam-2](https://github.com/user-attachments/assets/d27e0d01-679c-4142-b63b-68a902a12241)
 </details>
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Tijdens dit project heb ik ingezien waarom het altijd handig is om met functies te werken, omdat je nooit weet of je die code op een later moment opnieuw nodig hebt.
 </details>
 
@@ -161,10 +161,10 @@ Tijdens dit project heb ik ingezien waarom het altijd handig is om met functies 
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Voor mijn eigen project Arkaive was ik op zoek naar een geschikt font voor de website, zodat ik dit ook in mijn designs kon gebruiken en vooraf kon zien hoe het eindresultaat eruit zou zien.
 
-**Taak (T)**
+**Taak (T)**  
 Ik moest een font kiezen dat zowel in de designs als op de website gebruikt kon worden.
 
 [font zoeken user story](https://github.com/vsheo/Arkaive/issues/15)
@@ -175,7 +175,7 @@ Ik moest een font kiezen dat zowel in de designs als op de website gebruikt kon 
 </details>
 
 
-**Actie (A)**
+**Actie (A)**  
 Tijdens het uitkiezen van een font dacht ik terug aan een workshop van Koop en besloot me te verdiepen in variable fonts. Uiteindelijk koos ik voor Roboto Flex als variable font, zodat ik maar een font file hoef te importeren en via CSS zelf alle variaties zoals bold en italic kan instellen.
 
 <details>
@@ -185,10 +185,10 @@ Tijdens het uitkiezen van een font dacht ik terug aan een workshop van Koop en b
 </details>
 
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Ik heb nu een variable font waarmee ik alle gewenste fontvariaties zelf kan aanmaken in CSS. Daarnaast ontdekte ik dat er CLI tools bestaan om variable font files kleiner te maken, maar hier heb ik dit keer geen tijd aan besteed.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb meer geleerd over variable fonts en hoe je kunt herkennen of een font een variable font is. Ook ontdekte ik dat variable fonts veel extra's bevatten die je mogelijk niet nodig hebt. De volgende keer wil ik de CLI tool gebruiken om de font file te verkleinen.
 </details>
 
@@ -200,19 +200,19 @@ Ik heb meer geleerd over variable fonts en hoe je kunt herkennen of een font een
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Tijdens een hackathon teamproject had een teamgenoot al de functionaliteit gemaakt om controls te tonen die uitleggen welke interacties mogelijk zijn met een 3D object. Deze controls verdwenen na de eerste interactie en kwamen nooit meer terug.
 
-**Taak (T)**
+**Taak (T)**  
 Ik pakte het issue op om een manier te maken waarop de gebruiker de controls terug kon brengen op het scherm.
 
-**Actie (A)**
+**Actie (A)**  
 Ik voegde een info button toe waarmee de controls teruggebracht kunnen worden. Tijdens het testen ontdekte ik dat de afbeeldingen die de controls aanwijzen versleept konden worden, wat de gebruikerservaring verminderde. Dit loste ik op met `pointer-events: none` op de afbeeldingen en `user-select: none` op de container. Tijdens de PR review gaf mijn team feedback om het verdwijnen en terugkomen van de controls vloeiender te maken. Dit heb ik verwerkt door een fade-in/out animatie toe te voegen, het `click` event te vervangen door `mousedown` en een `aria-label` aan de knop toe te voegen.
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Het eindresultaat zijn controls die de gebruiker uitleggen welke interacties mogelijk zijn met het 3D object, zonder dat de gebruiker per ongeluk iets doet wat niet de bedoeling is of de gebruikerservaring vermindert.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Tijdens de coding spike werkte ik gehaast, waardoor ik bepaalde dingen over het hoofd zag zoals een transitie. De volgende keer wil ik niet alleen letten op wat er niet mis mag gaan, maar ook bewust aandacht besteden aan kleine verbeteringen die de gebruikerservaring verbeteren.
 
 [github issue](https://github.com/Nayomekaia/Hackathon/issues/24) 
@@ -228,7 +228,7 @@ Tijdens de coding spike werkte ik gehaast, waardoor ik bepaalde dingen over het 
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Voor mijn eigen project Arkaive wilde ik eerst een kleurenpalette bepalen voordat ik begon met het maken van designs, zodat de kleuren direct in de designs gebruikt konden worden.
 
 <details>
@@ -237,10 +237,10 @@ Voor mijn eigen project Arkaive wilde ik eerst een kleurenpalette bepalen voorda
 ![413-brand-colors-user-story](https://github.com/user-attachments/assets/6b18d84b-c5f3-471d-9e77-da97adee7955)
 </details>
 
-**Taak (T)**
+**Taak (T)**  
 Het was mijn eigen verantwoordelijkheid om een passende kleurenpalette te kiezen die professioneel overkomt en de gebruiker het gevoel geeft dat de website betrouwbaar is.
 
-**Actie (A)**
+**Actie (A)**  
 Ik heb eerst onderzocht welk gevoel verschillende kleuren oproepen bij mensen. Daarna probeerde ik verschillende kleurenpaletten uit in CodePen om te zien hoe de kleuren op en naast elkaar eruitzien en om het contrast te controleren. Uiteindelijk koos ik voor 2 hoofdkleuren, donkergrijs en goudgeel, elk met 4 extra varianten. Ik koos bewust voor 2 hoofdkleuren zodat ik makkelijker kon zorgen dat alle kleurcombinaties voldoende contrast hebben.
 
 <details>
@@ -259,7 +259,7 @@ Ik heb eerst onderzocht welk gevoel verschillende kleuren oproepen bij mensen. D
 ![413-palette-5](https://github.com/user-attachments/assets/da937c60-8da6-46bc-ad0e-462d89f708ab)
 </details>
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Ik had een duidelijke kleurenpalette waarmee ik kon beginnen aan de designs. Tijdens het proces merkte ik echter dat het vrijwel onmogelijk is om alle kleurcombinaties een goed contrast te geven.
 
 <details>
@@ -268,7 +268,7 @@ Ik had een duidelijke kleurenpalette waarmee ik kon beginnen aan de designs. Tij
 ![413-palette-final](https://github.com/user-attachments/assets/91a36c49-533e-4ead-9eef-0313ba409792)
 </details>
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat het niet realistisch is om te proberen alle kleurcombinaties goed contrast te geven. De volgende keer zal ik direct regels opstellen welke kleuren nooit op elkaar mogen staan, in plaats van te proberen alle combinaties werkend te krijgen.
 
 [brand colors github issue](https://github.com/vsheo/Arkaive/issues/14)
@@ -288,16 +288,16 @@ Ik heb geleerd dat het niet realistisch is om te proberen alle kleurcombinaties 
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Tijdens mijn cybersecurity minor kreeg ik wekelijks een risicomanagement opdracht samen met Muazma, met elke donderdag een deadline. De opdrachten werden op maandag gegeven en bestonden uit meerdere deeltaken per week, zoals het opstellen van een scope, een assetregister en het bepalen van kroonjuwelen.
 
-**Taak (T)**
+**Taak (T)**  
 Omdat Muazma naast cybersecurity ook HRM studeert, had ze soms na de maandagles nog een les voor haar andere studie. Ik probeerde in dat geval samen met haar een moment in te plannen waarop we aan de opdracht konden werken.
 
-**Actie (A)**
+**Actie (A)**  
 De eerste twee weken probeerde ik de opdrachten thuis zelf te maken en daarna te vergelijken met Muazma. Ik merkte echter dat ik hierdoor veel over het hoofd zag omdat ik toen nog weinig wist van cybersecurity, waardoor ik dubbel werk deed. Daarna kozen we ervoor om op woensdag, een dag waarop we meestal allebei vrij waren, samen naar school te komen en in het Wibauthuis te werken. Zo kon ik Muazma vragen of ik de goede richting op ging voordat ik ergens mee begon.
 
-**Resultaat (R)**
+**Resultaat (R)**  
 We hebben alle wekelijkse deadlines gehaald. Door samen te werken in plaats van apart zag ik meer risico's in het casusdocument en voorkwam ik dubbel werk.
 
 [projectboard met filter op risicomanagement issues](https://github.com/users/vsheo/projects/20/views/2?filterQuery=label%3Arisicomanagement)
@@ -314,7 +314,7 @@ We hebben alle wekelijkse deadlines gehaald. Door samen te werken in plaats van 
 ![421-risico-logboek-2](https://github.com/user-attachments/assets/c259e2a6-d7b7-498b-8d86-4092b6cc3197)
 </details>
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat risicomanagement een belangrijk onderdeel is van cybersecurity in het werkveld, maar dat mijn interesse vooral ligt bij het technische gedeelte zoals security testen. Het documenteren van risico's, toetsen aan wetgeving en management overtuigen van aanpassingen spreekt me minder aan. Dit heeft me geholpen een duidelijker beeld te krijgen van de richting waarin ik me verder wil ontwikkelen.
 
 [eindraport in portflow](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=6606&type=lti&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-1581090&srcou=6606&launchFramed=1&framedName=Portflow)  
@@ -334,19 +334,19 @@ Ik heb geleerd dat risicomanagement een belangrijk onderdeel is van cybersecurit
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Tijdens de CMD FDND hackathon voor Nebula Explorer maakten we in een team van 4 personen in 3,5 dag een website. We werkten met ThreeJS en hanteerden een werkwijze met pull requests voor alle wijzigingen.
 
-**Taak (T)**
+**Taak (T)**  
 Als er een PR werd aangemaakt probeerde ik deze zo snel mogelijk te reviewen. Dit deed ik uit eigen initiatief, omdat ik zag dat snelle reviews belangrijk waren om de voortgang van het team niet op te houden.
 
-**Actie (A)**
+**Actie (A)**  
 Wanneer er een PR klaarstond zette ik mijn eigen werk even stil om de review te doen. Als ik dezelfde persoon een tweede keer om feedback hoorde vragen, prioriteerde ik die review direct. Omdat we met ThreeJS werkten en ik de code niet altijd volledig begreep, testte ik de wijzigingen in de browser om te controleren of alles werkte, ook al kon ik dan geen diepgaande code feedback geven. Daarnaast verwerkte ik zelf ook feedback die ik ontving op mijn eigen PRs. In totaal gaf ik feedback op 8 PRs en ontving ik feedback op 2 PRs, van de 18 gesloten PRs in totaal.
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Door snel te reviewen werd niemand te lang opgehouden. Daarnaast zorgde het ervoor dat er nooit te veel open PRs of wijzigingen tegelijk waren, waardoor merge conflicts beperkt bleven.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat het actief bijhouden van PR reviews een grote impact heeft op de voortgang van een team, vooral tijdens een korte hackathon. De volgende keer zal ik dezelfde aanpak hanteren.
 
 <details>
@@ -444,19 +444,19 @@ Ik heb geleerd dat het actief bijhouden van PR reviews een grote impact heeft op
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Tijdens een Python teamopdracht voor mijn cybersecurity minor merkte ik dat mijn teamgenoot Muazma moeite had met mijn code begrijpen. Ze riep functies aan in bestanden zonder deze te importeren, en begreep niet wat het verschil was tussen zelfgemaakte functies en functies uit imports. Zo werkte bijvoorbeeld `time.time()` in één file maar niet in een andere, omdat die geen `import time` had.
 
-**Taak (T)**
+**Taak (T)**  
 Omdat het een teamopdracht was en ik zag dat ze de stof niet begreep, voelde ik me verantwoordelijk om het haar uit te leggen zodat we samen verder konden werken.
 
-**Actie (A)**
+**Actie (A)**  
 Ik ben samen met haar opnieuw begonnen met coderen en liet haar zien hoe ik documentatie en voorbeelden opzocht. Toen ik merkte dat ze functies probeerde aan te roepen die alleen op mijn laptop bestonden, begreep ik dat ze de Python basis nog niet volledig begreep. Ik adviseerde haar om alles in één file te houden met gerelateerde code bij elkaar, zodat ze de code beter kon overzien en begrijpen.
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Uiteindelijk kon Muazma zelfstandig 3 functionaliteiten schrijven en deze uitleggen tijdens het aftekenen.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat ik zelf gewend ben code op te splitsen in functies en bestanden voor meer overzicht, maar dat dit juist onoverzichtelijk is voor iemand die Python en programmeren nog niet goed begrijpt. De volgende keer zal ik eerder rekening houden met het niveau van mijn teamgenoot bij het bepalen van de codestructuur.
 
 <details>
@@ -480,13 +480,13 @@ Ik heb geleerd dat ik zelf gewend ben code op te splitsen in functies en bestand
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Voor mijn eigen project Arkaive had ik een database opgezet in Supabase. Omdat ik tijdens deze periode een minor volgde had ik niemand in mijn directe omgeving om feedback op mijn database te vragen. Op een vrijdag ging ik naar FDND Agency om te kijken of ik iemand kon vinden die feedback kon geven.
 
-**Taak (T)**
+**Taak (T)**  
 Ik wilde weten of mijn database opzet correct was voordat ik verder ging met het project, zodat ik niet op een verkeerd fundament verder zou bouwen.
 
-**Actie (A)**
+**Actie (A)**  
 Ik legde eerst het Arkaive project uit aan Justus en Joost en liet mijn designs zien. Daarna liet ik zien hoe ik van een sitemap naar een datamodel en vervolgens naar een dataschema was gekomen. Justus gaf aan dat de `author_handle` een onnodige secundaire koppeling was tussen de article en author tabel, omdat `author_id` al voldoende is. Hij noemde dat ik een SQL LEFT JOIN kon gebruiken om de `author_handle` toch op te halen. Omdat ik niet wist wat een LEFT JOIN was, vroeg ik Justus dit verder uit te leggen. Ik zocht daarna een voorbeeld op internet op en Justus bevestigde dat dit een goede uitleg was. Omdat ik FastAPI gebruik, gaf Justus aan dat ik dit via Python moest aanpakken in plaats van puur SQL. Dit zette me aan het denken over wat ik nog meer met SQL kon doen, waardoor ik ontdekte dat ik data in tabellen kon aanpassen via de Supabase SQL editor. Vervolgens onderzocht ik of ik de slug via SQL kon laten genereren en limieten kon instellen op de varchars. Dit heb ik uiteindelijk ook geïmplementeerd via SQL queries in de Supabase SQL editor, zodat de data in de kolommen correct wordt opgeslagen. Alle feedback en vervolgvragen heb ik gedocumenteerd en als nieuwe issues aangemaakt.
 
 [Arkaive Hi-Fi in figma](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
@@ -516,10 +516,10 @@ Ik legde eerst het Arkaive project uit aan Justus en Joost en liet mijn designs 
 ![431-docent-feedback-database](https://github.com/user-attachments/assets/cf5b453d-e89f-4057-a1a5-091f700005fb)
 </details>
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Ik heb nu een database waarop ik kan vertrouwen en die goed zal werken als fundament voor het verdere project.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat koppelingen tussen tabellen standaard via één foreign key verlopen, en dat je extra velden uit een andere tabel kunt ophalen via SQL in plaats van een extra koppeling te leggen. Daarnaast heb ik ontdekt dat je SQL ook kunnen gebruiken om instellingen op je tabellen te plaatsen, zoals limieten op kolommen of het automatisch genereren van slugs. De volgende keer zal ik zeker weer bewust feedback vragen, ook als dat betekent dat ik daar extra moeite voor moet doen.
 </details>
 
@@ -533,19 +533,19 @@ Ik heb geleerd dat koppelingen tussen tabellen standaard via één foreign key v
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Tijdens mijn cybersecurity minor was er wekelijks een "Weekly Hack" waarbij iedereen een PowerPoint presentatie moest voorbereiden. Op maandag werd willekeurig gekozen wie er die week mocht presenteren. Het publiek bestond uit medestudenten en docenten cybersecurity.
 
-**Taak (T)**
+**Taak (T)**  
 De opdracht was om elke week een presentatie voorbereid te hebben. Ik zocht bewust een onderwerp dat voor mij persoonlijk ook interessant was.
 
-**Actie (A)**
+**Actie (A)**  
 Ik vond het onderwerp op security.nl: Firefox 148 met de nieuwe Sanitizer API en opties om AI-functies uit te zetten. De Sanitizer API biedt betere bescherming tegen XSS-aanvallen, wat directe relevantie heeft voor cybersecurity. De AI killswitch geeft gebruikers de mogelijkheid om AI-functies in de browser uit te zetten. Om me goed voor te bereiden maakte ik een speaker notes bestand met per slide de punten en tekst die ik moest aanhalen, zodat ik de presentatie goed kon structureren en niet vergat wat ik wilde zeggen.
 
-**Resultaat (R)**
+**Resultaat (R)**  
 De presentatie verliep goed. De docenten vonden het een passend onderwerp voor mijn studie FDND, omdat het raakvlakken had met zowel cybersecurity als frontend development.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd hoe ik relevante onderwerpen kan opzoeken, een PowerPoint presentatie kan opbouwen en me kan voorbereiden met speaker notes. De volgende keer zal ik dezelfde aanpak hanteren, omdat de speaker notes me hielpen om gestructureerd te presenteren.
 </details>
 
@@ -565,13 +565,13 @@ Ik heb geleerd hoe ik relevante onderwerpen kan opzoeken, een PowerPoint present
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Voor mijn eigen project Arkaive werkte ik onregelmatig, omdat mijn aandacht voornamelijk bij mijn cybersecurity minor lag. Hierdoor was het belangrijk om goed bij te houden hoe het project was opgezet.
 
-**Taak (T)**
+**Taak (T)**  
 Ik wilde voorkomen dat ik op een gegeven moment veel moest documenteren en alles opnieuw moest uitzoeken hoe het precies werkte. Daarom koos ik ervoor om de documentatie vanaf het begin bij te houden.
 
-**Actie (A)**
+**Actie (A)**  
 Ik maakte gelijk een docs folder aan in de repository. Het eerste dat erin kwam was een workflow voor de frontend. Daarna voegde ik documentatie toe over de GitHub issue templates en waarvoor elke template bedoeld is. Naarmate het project groeide hield ik de docs up-to-date, zoals documentatie over hoe de database in Supabase werkt en hoe de eigen API, fastAPI, in een tweede repository de data ophaalt en verstuurt naar de frontend.
 
 - [docs folder](https://github.com/vsheo/Arkaive/tree/main/docs)
@@ -596,10 +596,10 @@ Ik maakte gelijk een docs folder aan in de repository. Het eerste dat erin kwam 
 
 
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Door de documentatie regelmatig bij te houden kan ik makkelijk teruglezen wat mijn eigen afspraken en werkwijze waren. Dit hielp me om consistentie te behouden in het project, ondanks dat ik er niet regelmatig aan werkte.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat documentatie goed bijhouden makkelijker is dan alles op het laatste moment verzamelen, wat ik voor een ander project wel moest doen (designing for recognition). Ook heb ik ontdekt dat documenteren eigenlijk al begint in de issues, want daar kan ik teruglezen wat ik gedaan heb en waarom. Als ik dat goed bijhoud, is het snel over te zetten naar officiële documentatie.
 
 In issues bijhouden wat ik doe:  
@@ -630,13 +630,13 @@ In issues bijhouden wat ik doe:
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Tijdens mijn cybersecurity minor kreeg ik de opdracht om een Python script te schrijven dat automatisch een Windows-gebruiker aanmaakt en dit te koppelen aan de Telegram bot die ik samen met mijn teamgenoot bouwde.
 
-**Taak (T)**
+**Taak (T)**  
 Mijn verantwoordelijkheid was om een werkende functie te schrijven waarmee via een slash command in Telegram een nieuwe Windows-gebruiker aangemaakt kon worden.
 
-**Actie (A)**
+**Actie (A)**  
 Ik begon met onderzoeken welke technieken beschikbaar waren om een Windows gebruiker aan te maken. Ik koos voor PowerShell via de bestaande `run_powershell_command()` functie die ik al had geschreven. Tijdens het uitproberen stuitte ik op twee knelpunten:
 
 1. Een nieuw aangemaakte gebruiker verscheen niet in het inlogscherm totdat ik ontdekte dat de gebruiker aan een groep toegevoegd moest worden via `Add-LocalGroupMember`.
@@ -650,10 +650,10 @@ Ik loste dit op door de drie PowerShell commands te chainen met `;`, zodat ze al
 ![441-uitgeschreven-issue](https://github.com/user-attachments/assets/a8fac75d-e32c-4335-98f9-0bae165c2536)
 </details>
 
-**Resultaat (R)**
+**Resultaat (R)**  
 De functie werkte volledig via de Telegram bot. Een gebruiker kon via een slash command een nieuwe Windows-gebruiker aanmaken, inclusief wachtwoord en groepslidmaatschap. De functie werd afgetekend en goedgekeurd.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat het belangrijk is om stap voor stap te testen en knelpunten te documenteren, zodat je gericht naar een oplossing kunt zoeken. Het chaining principe voor PowerShell commands was voor mij nieuw, maar bleek een elegante oplossing voor het probleem van meerdere terminalvensters.
 
 [volledige issue](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/35)
@@ -664,13 +664,13 @@ Ik heb geleerd dat het belangrijk is om stap voor stap te testen en knelpunten t
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Voor mijn eigen project Arkaive werkte ik onregelmatig vanwege mijn cybersecurity minor. Hierdoor was het belangrijk dat ik bij het oppakken van een nieuw idee al goed had nagedacht over de aanpak.
 
-**Taak (T)**
+**Taak (T)**  
 Ik wilde issue templates schrijven die me dwingen vooruit te denken, zodat ik makkelijk kon terugkomen op mijn oude gedachten ook als ik een tijdje niet aan het project had gewerkt.
 
-**Actie (A)**
+**Actie (A)**  
 Ik schreef issue templates met velden zoals een user story, problem, desired solution, dependencies, acceptance criteria en taken. Hierdoor was ik op het moment dat ik een issue aanmaakte al veel verder aan het nadenken over hoe ik het zou uitwerken. Zo werkte ik bijvoorbeeld voor de CRUD endpoints al uit welke GET, POST, PUT en DELETE routes er nodig waren, welke dependencies er waren en aan welke criteria het moest voldoen voordat het als klaar werd beschouwd.
 
 <details>
@@ -689,10 +689,10 @@ Ik schreef issue templates met velden zoals een user story, problem, desired sol
 ![441-uitgeschreven-issue](https://github.com/user-attachments/assets/49cfc042-1e93-4cdb-abf7-0895cd0010f2)
 </details>
 
-**Resultaat (R)**
+**Resultaat (R)**  
 De templates leverden duidelijke issues op die me herinnerden aan wat ik precies wilde bouwen. Daarnaast hielpen de acceptance criteria me om te controleren of ik echt klaar was. Meerdere keren dacht ik dat ik klaar was, maar zag ik bij het nalezen nog één of twee punten die ik nog niet had afgerond.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik zal zeker doorgaan met het gebruiken van issue templates. Ik wil wel proberen om de templates korter te maken, omdat ik nu niet uitkijk naar het schrijven van een issue omdat ik weet dat het veel tijd zal kosten. 
 </details>
 
@@ -707,13 +707,13 @@ Ik zal zeker doorgaan met het gebruiken van issue templates. Ik wil wel proberen
 #### Hoofdbewijslast: Designs maken voor Arkaive
 <details>
 <summary>STARR</summary>
-**Situatie (S)**
+**Situatie (S)**  
 Voor mijn eigen project Arkaive moest ik designs maken voordat ik kon beginnen met bouwen.
 
-**Taak (T)**
+**Taak (T)**  
 Het doel was om goede designs te maken die ik pixel perfect kon overzetten naar code.
 
-**Actie (A)**
+**Actie (A)**  
 Ik begon met schetsen op papier, daarna maakte ik lofi's en wireframes in Figma en als laatste hifi designs, ook in Figma. Tijdens de lofi en wireframes merkte ik dat ik moeite had met Figma, iets waar ik mezelf al vaker had voorgenomen om het te leren. Dit keer besloot ik sneller door te gaan naar de hifi fase en daar meer tijd aan te besteden, zodat ik Figma actief kon leren en toepassen tijdens het maken van de uiteindelijke designs. De hifi designs heb ik later ook gebruikt om Justus en Joost snel te laten begrijpen wat ik aan het bouwen was, voordat ik feedback vroeg op mijn database.
 
 
@@ -735,10 +735,10 @@ Ik begon met schetsen op papier, daarna maakte ik lofi's en wireframes in Figma 
 ![422-figma-component-design](https://github.com/user-attachments/assets/01fdffcd-1ce2-4bf3-becc-814c20bb7b71)
 </details>
 
-**Resultaat (R)**
+**Resultaat (R)**  
 De uiteindelijke designs zien er veel beter uit dan voorheen. Ze zijn ook goed opgebouwd, waardoor ik ze makkelijk kan aanpassen en verschillende prototypes kan testen. Ik kan nu Figma gebruiken, maar ik merk dat ik moeite heb met het bedenken van ideeën en layouts voor het designen zelf en het zichtbaar maken van ideeën in designs.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd hoe ik Figma moet gebruiken, maar er is nog veel dat ik niet weet. Ik heb nu wel een goede basis om verder op te bouwen. Voortaan zal ik Figma regelmatiger gebruiken om mijn skils verder uit te bouwen en meer functionaliteiten ontdekken.
 
 [Link naar figma](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
@@ -760,13 +760,13 @@ Ik heb geleerd hoe ik Figma moet gebruiken, maar er is nog veel dat ik niet weet
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Voor mijn eigen project Arkaive besloot ik alles zelf te doen om te ervaren hoe het is om een full stack developer te zijn.
 
-**Taak (T)**
+**Taak (T)**  
 Ik wilde meer leren over wat een full stack developer allemaal moet kunnen doen, door het zelf uit te proberen in plaats van alleen theorie te lezen.
 
-**Actie (A)**
+**Actie (A)**  
 Ik heb zelf een database opgezet in Supabase, een custom API geschreven in FastAPI en zelf designs gemaakt in Figma. Daarnaast ben ik van plan om DevOps uit te proberen met Docker en Kubernetes, met als doel alles zelf te hosten op een Raspberry Pi.
 
 [sveltekit repo opgzet](https://github.com/vsheo/Arkaive/issues/3)
@@ -778,10 +778,10 @@ Ik heb zelf een database opgezet in Supabase, een custom API geschreven in FastA
 [figma file](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
 
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Ik heb meer geleerd over het opzetten van databases en het schrijven van een eigen API. Daarnaast heb ik ontdekt dat ik later in het werkveld liever als frontender wil werken, omdat er zoveel is dat een full stack developer moet kennen. In een werkomgeving wil ik bezig zijn met dingen waarvan ik vertrouw dat ik ze goed kan uitvoeren. In persoonlijke projecten wil ik echter wel doorgaan met het maken van full stack websites en apps.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat full stack development veel omvat en dat het waardevol is om te weten wat er achter de schermen gebeurt, ook als je je later specialiseert als frontender. Door dit zelf uit te proberen heb ik een beter beeld gekregen van mijn eigen interesses en sterktes.
 </details>
 
@@ -789,19 +789,19 @@ Ik heb geleerd dat full stack development veel omvat en dat het waardevol is om 
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Tijdens mijn cybersecurity minor was er wekelijks een "Weekly Hack" waarbij iedereen een presentatie moest voorbereiden. Op maandag werd willekeurig gekozen wie er die week mocht presenteren.
 
-**Taak (T)**
+**Taak (T)**  
 De opdracht was om elke week een presentatie voorbereid te hebben over een actueel cybersecurity onderwerp.
 
-**Actie (A)**
+**Actie (A)**  
 Ik zocht wekelijks een recent onderwerp op security.nl, zocht daar meer informatie over op en verwerkte dit in een presentatie. Deze weken werd ik niet gekozen om te presenteren, maar ik had de presentaties wel voorbereid.
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Door wekelijks een onderwerp uit te zoeken leerde ik meer over cybersecurity aanvallen en bleef ik op de hoogte van actuele kwetsbaarheden.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat het belangrijk is om het cybersecurity nieuws actief te blijven volgen. Als er een kwetsbaarheid ontdekt wordt in een systeem of tool die je gebruikt, ben je dan direct op de hoogte en kun je snel actie ondernemen. 
 
 [INCOMPLEET] weekly hacks pdfs ook hier uploaden
@@ -815,13 +815,13 @@ Ik heb geleerd dat het belangrijk is om het cybersecurity nieuws actief te blijv
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Aan het begin van het blok wilde ik het projectboard voor Arkaive goed opzetten. Tijdens een eerdere teamepdracht, Designing for Recognition, had ik meerdere dingen ontdekt die ik anders wilde doen, maar niet kon aanpassen omdat het een teamopdracht was. Zo zag ik dat er meerdere labels op een issue werden gezet, zoals "Must have" en "Should have", terwijl maar één waarde per issue logisch is. Ook had ik te laat door wat iteraties waren, waardoor ik die niet had gebruikt om per sprint bij te houden wat er gedaan was.
 
-**Taak (T)**
+**Taak (T)**  
 Ik wilde het projectboard goed opzetten voordat ik ermee ging werken, zodat ik er daarna niet meer over hoefde na te denken en me volledig kon focussen op het project zelf.
 
-**Actie (A)**
+**Actie (A)**  
 Ik zocht uit wat elk veld in GitHub issues deed, zoals priority met de MoSCoW methode, size met de Fibonacci schaal voor Planning Poker, en iteraties voor sprints. Ook zocht ik uit hoe ik kon voorkomen dat issues in een "No status" kolom terechtkwamen door de standaard workflows aan te passen. Hierdoor ontdekte ik dat ik via de workflow "Pull request linked to issue" een issue automatisch naar de Review kolom kon verplaatsen zodra een PR werd aangemaakt, zonder GitHub Actions te gebruiken. Daarnaast ontdekte ik dat door bepaalde velden correct in te vullen GitHub automatisch een burndown chart kan genereren. Omdat ik vond dat dit nuttige informatie was voor medestudenten, schreef ik hier een blog over en deelde deze in Teams.
 
 <details>
@@ -838,10 +838,10 @@ Ik zocht uit wat elk veld in GitHub issues deed, zoals priority met de MoSCoW me
 ![452-projectboard-blog](https://github.com/user-attachments/assets/9751ae23-5ea2-4cb6-8885-ae2cb1599866)
 </details>
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Ik heb een goed opgezet projectboard waarmee ik gestructureerd kan werken. Issues worden automatisch in de juiste kolom geplaatst en ik kan per sprint bijhouden wat er gedaan is via iteraties.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat het loont om vooraf te investeren in een goede projectboard opzet. Door eerdere ervaringen bij Designing for Recognition wist ik al wat ik wilde verbeteren, en door dit gelijk toe te passen hoefde ik er later niet meer over na te denken.
 </details>
 
@@ -850,13 +850,13 @@ Ik heb geleerd dat het loont om vooraf te investeren in een goede projectboard o
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 Ik vond Figma altijd lastig omdat ik niet wist hoe ik het goed moest gebruiken. Vooral wanneer een design werd aangepast moest ik die wijziging overal handmatig doorvoeren.
 
-**Taak (T)**
+**Taak (T)**  
 Ik besloot zelfstandig meer over Figma te leren, zodat ik efficiënter kon werken met designs en minder tijd kwijt was aan handmatige aanpassingen.
 
-**Actie (A)**
+**Actie (A)**  
 Ik volgde een cursus op Udemy en ontdekte twee belangrijke functies. Ten eerste components, waarmee je een component aanmaakt en varianten ervan in je designs gebruikt. Als je de hoofdcomponent aanpast, veranderen alle varianten automatisch mee. Ten tweede auto layout, dat werkt als `display: flex` in CSS, waarmee je richting, padding, margins en gaps kunt instellen zonder elementen handmatig te slepen. Ik deelde deze kennis met de squad door een post te schrijven met uitleg, voorbeeldvideo's en links naar de officiële Figma documentatie.
 
 
@@ -868,10 +868,10 @@ Ik volgde een cursus op Udemy en ontdekte twee belangrijke functies. Ten eerste 
 
 [de zelfde pots maar op github](https://github.com/vsheo/i-love-web/wiki/components-in-figma)
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Ik kan nu efficiënter werken in Figma. Door components en auto layout te gebruiken hoef ik aanpassingen nog maar op één plek door te voeren in plaats van overal handmatig.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat zelfstandig een tool leren via een cursus een goede manier is om snel vooruitgang te boeken. Door de kennis daarna te delen met de squad kon ik anderen ook helpen efficiënter te werken in Figma.
 </details>
 
@@ -883,19 +883,19 @@ Ik heb geleerd dat zelfstandig een tool leren via een cursus een goede manier is
 <details>
 <summary>STARR</summary>
 
-**Situatie (S)**
+**Situatie (S)**  
 In sprint 19 werkte ik aan mijn eigen project Arkaive en mijn cybersecurity minor. Ik had altijd het idee dat full stack developer worden heel veel zou vereisen, maar door er beter naar te kijken leek het minder ver weg dan gedacht.
 
-**Taak (T)**
+**Taak (T)**  
 Ik wilde mezelf nieuwe dingen leren die me dichter bij een full stack developer brengen, met als doel het minimum te beheersen dat nodig is om een volledige full stack website te kunnen bouwen en deployen.
 
-**Actie (A)**
+**Actie (A)**  
 Op het gebied van backend leerde ik hoe ik een database opzet en een eigen API maak om data op te halen en door te sturen naar de frontend. Tijdens de cybersecurity minor leerde ik meer over netwerken, waardoor ik denk zelf een server te kunnen opzetten en websites te kunnen deployen. Daarnaast werkte ik opnieuw met Docker, dat ik in 2022 tijdens mijn cybersecurity HBO al had geleerd maar grotendeels vergeten was. Dit refreshde ik en wil ik gebruiken om mijn Arkaive project te hosten. Frontend beheerste ik al redelijk goed, waardoor ik me kon focussen op de ontbrekende onderdelen.
 
-**Resultaat (R)**
+**Resultaat (R)**  
 Ik heb concrete stappen gezet op het gebied van databases, API development, netwerken en Docker. Hoe meer ik bezig ben, hoe duidelijker het wordt wat een full stack developer moet kunnen. Mijn doel is nu om het minimum per onderdeel te beheersen en daarna in mijn project in de vorm van issues te verdiepen. Zo wil ik bijvoorbeeld een issue maken om mijn GET routes verder uit te werken, zodat de API niet per project opnieuw gebouwd hoeft te worden maar ook op andere databases toegepast kan worden.
 
-**Reflectie (R)**
+**Reflectie (R)**  
 Ik heb geleerd dat full stack development minder overweldigend is als je het opdeelt in kleine stukken en per onderdeel het minimum leert voordat je verdiept. Door stap voor stap te werken in plaats van alles tegelijk te willen leren, maak ik meer vooruitgang.
 
 project repo's:  
