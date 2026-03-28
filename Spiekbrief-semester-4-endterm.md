@@ -23,7 +23,7 @@
 
 ### 4.1.1 Richt projecten efficiënt en effectief in volgens de development-lifecycle en houdt rekening met de beschikbare tijd.
 > - Laat zien hoe je een project hebt opgezet (planning, structuur, prioritering)
-> - Toon dat je de development-lifecycle hebt gevolgd (ontwerp → bouwen → testen → opleveren)
+> - Toon dat je de development-lifecycle hebt gevolgd (ontwerp, bouwen, testen, opleveren)
 > - Laat zien dat je rekening hield met tijd (deadlines, sprints, bijsturen)
 
 ---
