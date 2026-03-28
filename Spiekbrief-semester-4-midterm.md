@@ -677,11 +677,50 @@ Ik wilde voorkomen dat ik op een gegeven moment veel moest documenteren en alles
 **Actie (A)**
 Ik maakte gelijk een docs folder aan in de repository. Het eerste dat erin kwam was een workflow voor de frontend. Daarna voegde ik documentatie toe over de GitHub issue templates en waarvoor elke template bedoeld is. Naarmate het project groeide hield ik de docs up-to-date, zoals documentatie over hoe de database in Supabase werkt en hoe de eigen API, fastAPI, in een tweede repository de data ophaalt en verstuurt naar de frontend.
 
+- [docs folder](https://github.com/vsheo/Arkaive/tree/main/docs)
+  - [docs overzicht](https://github.com/vsheo/Arkaive/blob/main/docs/docs-overview.md)
+  - [Project Structure - Frontend](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/project-structure-frontend.md)
+  - [Project Structure - Backend](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/project-structure-backend.md)
+  - [Database](https://github.com/vsheo/Arkaive/tree/main/docs/database)
+    - <details>
+      <summary>New issue maken</summary>
+
+       [Datamodel](https://github.com/vsheo/Arkaive/blob/main/docs/database/datamodel.md)  
+      ![433-datamodel](https://github.com/user-attachments/assets/4ad64f37-3b8c-4f5f-8ca6-a09dfe348f79)  
+       [Schema](https://github.com/vsheo/Arkaive/blob/main/docs/database/schema.md)  
+      ![433-data-schema](https://github.com/user-attachments/assets/00218940-8e48-4da4-94b6-5cd3751efed0)  
+      </details>
+- .[github issue templates](https://github.com/vsheo/Arkaive/tree/main/.github/ISSUE_TEMPLATE)
+  - <details>
+      <summary>New issue maken</summary>
+
+      ![433-new-issue-maken](https://github.com/user-attachments/assets/882f6a69-a9b1-4995-bfa5-23c4077d076c)
+    </details>
+
+
+
 **Resultaat (R)**
-Door de documentatie regelmatig bij te houden kan ik makkelijk teruglezen wat mijn eigen afspraken en werkwijze waren. Dit hielp me om consistentie te bewaren in het project, ondanks dat ik er niet regelmatig aan werkte.
+Door de documentatie regelmatig bij te houden kan ik makkelijk teruglezen wat mijn eigen afspraken en werkwijze waren. Dit hielp me om consistentie te behouden in het project, ondanks dat ik er niet regelmatig aan werkte.
 
 **Reflectie (R)**
 Ik heb geleerd dat documentatie goed bijhouden makkelijker is dan alles op het laatste moment verzamelen, wat ik voor een ander project wel moest doen (designing for recognition). Ook heb ik ontdekt dat documenteren eigenlijk al begint in de issues, want daar kan ik teruglezen wat ik gedaan heb en waarom. Als ik dat goed bijhoud, is het snel over te zetten naar officiële documentatie.
+
+In issues bijhouden wat ik doe:  
+[site map structure and data models](https://github.com/vsheo/Arkaive/issues/26)
+<details>
+<summary>screenshot versie: Datamodel issue volledig</summary>
+
+![433-datamodel-issue-volledig](https://github.com/user-attachments/assets/87eefcca-7069-481e-88fc-625f3dd51b4d)
+</details>
+
+[Data model to SQL](https://github.com/vsheo/Arkaive/issues/27)
+<details>
+<summary>screenshot versie: Data schema issue volledig</summary>
+
+![433-data-schema-issue-volledig](https://github.com/user-attachments/assets/75308eae-5803-4283-a330-f1a899f79bb0)
+</details>
+
+
 </details>
 
 ---
