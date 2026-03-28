@@ -549,11 +549,11 @@ De presentatie verliep goed. De docenten vonden het een passend onderwerp voor m
 Ik heb geleerd hoe ik relevante onderwerpen kan opzoeken, een PowerPoint presentatie kan opbouwen en me kan voorbereiden met speaker notes. De volgende keer zal ik dezelfde aanpak hanteren, omdat de speaker notes me hielpen om gestructureerd te presenteren.
 </details>
 
-[github issue waar ik weekly hacks heb bijgehouden](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/23)
-[weekly hack 1](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w1)
-[weekly hack 2](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w3)
-[weekly hack 3 - deze gepresenteerd](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w5)
-[weekly hack 4](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w6)
+[github issue waar ik weekly hacks heb bijgehouden](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/23)  
+[weekly hack 1](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w1)  
+[weekly hack 2](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w3)  
+[weekly hack 3 - deze gepresenteerd](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w5)  
+[weekly hack 4](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w6)  
 
 [INCOMPLEET] weekly hacks pdf files uploaden in portflow
 
@@ -580,7 +580,7 @@ Ik maakte gelijk een docs folder aan in de repository. Het eerste dat erin kwam 
   - [Project Structure - Backend](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/project-structure-backend.md)
   - [Database](https://github.com/vsheo/Arkaive/tree/main/docs/database)
     - <details>
-      <summary>New issue maken</summary>
+      <summary>Databasemodel & Data schema</summary>
 
        [Datamodel](https://github.com/vsheo/Arkaive/blob/main/docs/database/datamodel.md)
       ![433-datamodel](https://github.com/user-attachments/assets/4ad64f37-3b8c-4f5f-8ca6-a09dfe348f79)  
@@ -707,6 +707,7 @@ Ik zal zeker doorgaan met het gebruiken van issue templates. Ik wil wel proberen
 #### Hoofdbewijslast: Designs maken voor Arkaive
 <details>
 <summary>STARR</summary>
+
 **Situatie (S)**  
 Voor mijn eigen project Arkaive moest ik designs maken voordat ik kon beginnen met bouwen.
 
@@ -716,21 +717,23 @@ Het doel was om goede designs te maken die ik pixel perfect kon overzetten naar 
 **Actie (A)**  
 Ik begon met schetsen op papier, daarna maakte ik lofi's en wireframes in Figma en als laatste hifi designs, ook in Figma. Tijdens de lofi en wireframes merkte ik dat ik moeite had met Figma, iets waar ik mezelf al vaker had voorgenomen om het te leren. Dit keer besloot ik sneller door te gaan naar de hifi fase en daar meer tijd aan te besteden, zodat ik Figma actief kon leren en toepassen tijdens het maken van de uiteindelijke designs. De hifi designs heb ik later ook gebruikt om Justus en Joost snel te laten begrijpen wat ik aan het bouwen was, voordat ik feedback vroeg op mijn database.
 
-
+[Lofi schetsen github](https://github.com/vsheo/Arkaive/issues/13)
 <details>
-<summary>[Lofi schetsen](https://github.com/vsheo/Arkaive/issues/13)</summary>
+<summary>Lofi schetsen screenshot</summary>
 
 ![422-lofi-schetsen](https://github.com/user-attachments/assets/41d82ffc-47bd-4f53-8ddc-fc689cfda09a)
 </details>
 
+[Lofi wireframes github](https://github.com/vsheo/Arkaive/issues/19)
 <details>
-<summary>[Lofi wireframes](https://github.com/vsheo/Arkaive/issues/19)</summary>
+<summary>Lofi wireframes screenshot</summary>
 
 ![442-lofi-wireframes](https://github.com/user-attachments/assets/f5b4bf21-6f21-4399-afaa-bd1666bb8b97)
 </details>
 
+[Figma component design github](https://github.com/vsheo/Arkaive/issues/16)
 <details>
-<summary>[Figma component design](https://github.com/vsheo/Arkaive/issues/16)</summary>
+<summary>Figma component design screenshot</summary>
 
 ![422-figma-component-design](https://github.com/user-attachments/assets/01fdffcd-1ce2-4bf3-becc-814c20bb7b71)
 </details>
