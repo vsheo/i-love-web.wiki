@@ -14,14 +14,6 @@ Template:
 </details>
 ```
 
-- als free text
-- alleen beste bewijslast per indicator.  
-- als dat niet genoeg is extra meegeven, en melden in de hoofd.  
-- alles wat bij elkaar hoordt bij elkaar, zodat docenten niet door meerdere bewijslast dingen langs moeten gaan
-- goede context per indicator. en niet lange lappen tekst
-- alles in portflow moet opzich zelf kunnen staan. dus geen linkjes.
-
-
 # Bewijslast
 
 ## Methodisch handelen
@@ -343,6 +335,10 @@ ook voor 4.3.2 omdat ik eerst heb zitten uitleggen wat mijn project was. en wat 
 
 ---
 
+hackathon samen barain strom issue
+
+---
+
 ### 4.3.2 Presenteert en onderbouwt op overtuigende wijze ontwerpkeuzes, eigen ideeën en producten passend bij het publiek.
 
 > technische docs  
@@ -406,6 +402,7 @@ Ik heb geleerd dat documentatie goed bijhouden makkelijker is dan alles op het l
 
 Extra:
 - minor projectboard met bijgehouden issues
+- hackathon PR
 
 ---
 
@@ -513,11 +510,133 @@ Ik heb geleerd hoe ik Figma moet gebruiken, maar er is nog veel dat ik niet weet
 > onder begeleiding, wat voor type frontender ben jij. na sem 4 moet je duidelijk antwoord op kunnen geven
 > CSS weekly frontend focus blogs
 
+---
+
+### Full stack development uitproberen met Arkaive
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Voor mijn eigen project Arkaive besloot ik alles zelf te doen om te ervaren hoe het is om een full stack developer te zijn.
+
+**Taak (T)**
+Ik wilde meer leren over wat een full stack developer allemaal moet kunnen doen, door het zelf uit te proberen in plaats van alleen theorie te lezen.
+
+**Actie (A)**
+Ik heb zelf een database opgezet in Supabase, een custom API geschreven in FastAPI en zelf designs gemaakt in Figma. Daarnaast ben ik van plan om DevOps uit te proberen met Docker en Kubernetes, met als doel alles zelf te hosten op een Raspberry Pi.
+
+**Resultaat (R)**
+Ik heb meer geleerd over het opzetten van databases en het schrijven van een eigen API. Daarnaast heb ik ontdekt dat ik later in het werkveld liever als frontender wil werken, omdat er zoveel is dat een full stack developer moet kennen. In een werkomgeving wil ik bezig zijn met dingen waarvan ik vertrouw dat ik ze goed kan uitvoeren. In persoonlijke projecten wil ik echter wel doorgaan met het maken van full stack websites en apps.
+
+**Reflectie (R)**
+Ik heb geleerd dat full stack development veel omvat en dat het waardevol is om te weten wat er achter de schermen gebeurt, ook als je je later specialiseert als frontender. Door dit zelf uit te proberen heb ik een beter beeld gekregen van mijn eigen interesses en sterktes.
+</details>
+
+---
+
+voor cyber security heb ik wekelijks een presentatie voorbereid, meestal nam ik een onder werp die recent was op security.nl. zocht ik meer erover uit en bereide ik een presentatie voor.
+
+### Wekelijkse voorbereiding Weekly Hack presentaties
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Tijdens mijn cybersecurity minor was er wekelijks een "Weekly Hack" waarbij iedereen een presentatie moest voorbereiden. Op maandag werd willekeurig gekozen wie er die week mocht presenteren.
+
+**Taak (T)**
+De opdracht was om elke week een presentatie voorbereid te hebben over een actueel cybersecurity onderwerp.
+
+**Actie (A)**
+Ik zocht wekelijks een recent onderwerp op security.nl, zocht daar meer informatie over op en verwerkte dit in een presentatie. Deze weken werd ik niet gekozen om te presenteren, maar ik had de presentaties wel voorbereid.
+
+**Resultaat (R)**
+Door wekelijks een onderwerp uit te zoeken leerde ik meer over cybersecurity aanvallen en bleef ik op de hoogte van actuele kwetsbaarheden.
+
+**Reflectie (R)**
+Ik heb geleerd dat het belangrijk is om het cybersecurity nieuws actief te blijven volgen. Als er een kwetsbaarheid ontdekt wordt in een systeem of tool die je gebruikt, ben je dan direct op de hoogte en kun je snel actie ondernemen. 
+</details>
+
+---
+
+Extra:
+- networking snel leren, samenvattingen maken tot eindopdracht
+
+---
+
 ### 4.5.2 Maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
 
 > bij mentor programma issues met linkjes
+
+---
+
+### Project board opzetten voor Arkaive
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Aan het begin van het blok wilde ik het projectboard voor Arkaive goed opzetten. Tijdens een eerdere teamepdracht, Designing for Recognition, had ik meerdere dingen ontdekt die ik anders wilde doen, maar niet kon aanpassen omdat het een teamopdracht was. Zo zag ik dat er meerdere labels op een issue werden gezet, zoals "Must have" en "Should have", terwijl maar één waarde per issue logisch is. Ook had ik te laat door wat iteraties waren, waardoor ik die niet had gebruikt om per sprint bij te houden wat er gedaan was.
+
+**Taak (T)**
+Ik wilde het projectboard goed opzetten voordat ik ermee ging werken, zodat ik er daarna niet meer over hoefde na te denken en me volledig kon focussen op het project zelf.
+
+**Actie (A)**
+Ik zocht uit wat elk veld in GitHub issues deed, zoals priority met de MoSCoW methode, size met de Fibonacci schaal voor Planning Poker, en iteraties voor sprints. Ook zocht ik uit hoe ik kon voorkomen dat issues in een "No status" kolom terechtkwamen door de standaard workflows aan te passen. Hierdoor ontdekte ik dat ik via de workflow "Pull request linked to issue" een issue automatisch naar de Review kolom kon verplaatsen zodra een PR werd aangemaakt, zonder GitHub Actions te gebruiken. Daarnaast ontdekte ik dat door bepaalde velden correct in te vullen GitHub automatisch een burndown chart kan genereren. Omdat ik vond dat dit nuttige informatie was voor medestudenten, schreef ik hier een blog over en deelde deze in Teams.
+
+**Resultaat (R)**
+Ik heb een goed opgezet projectboard waarmee ik gestructureerd kan werken. Issues worden automatisch in de juiste kolom geplaatst en ik kan per sprint bijhouden wat er gedaan is via iteraties.
+
+**Reflectie (R)**
+Ik heb geleerd dat het loont om vooraf te investeren in een goede projectboard opzet. Door eerdere ervaringen bij Designing for Recognition wist ik al wat ik wilde verbeteren, en door dit gelijk toe te passen hoefde ik er later niet meer over na te denken.
+</details>
+
+---
+
+### Figma zelfstandig leren en kennis delen met de squad
+
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+Ik vond Figma altijd lastig omdat ik niet wist hoe ik het goed moest gebruiken. Vooral wanneer een design werd aangepast moest ik die wijziging overal handmatig doorvoeren.
+
+**Taak (T)**
+Ik besloot zelfstandig meer over Figma te leren, zodat ik efficiënter kon werken met designs en minder tijd kwijt was aan handmatige aanpassingen.
+
+**Actie (A)**
+Ik volgde een cursus op Udemy en ontdekte twee belangrijke functies. Ten eerste components, waarmee je een component aanmaakt en varianten ervan in je designs gebruikt. Als je de hoofdcomponent aanpast, veranderen alle varianten automatisch mee. Ten tweede auto layout, dat werkt als `display: flex` in CSS, waarmee je richting, padding, margins en gaps kunt instellen zonder elementen handmatig te slepen. Ik deelde deze kennis met de squad door een post te schrijven met uitleg, voorbeeldvideo's en links naar de officiële Figma documentatie.
+
+**Resultaat (R)**
+Ik kan nu efficiënter werken in Figma. Door components en auto layout te gebruiken hoef ik aanpassingen nog maar op één plek door te voeren in plaats van overal handmatig.
+
+**Reflectie (R)**
+Ik heb geleerd dat zelfstandig een tool leren via een cursus een goede manier is om snel vooruitgang te boeken. Door de kennis daarna te delen met de squad kon ik anderen ook helpen efficiënter te werken in Figma.
+</details>
+
+---
 
 ### 4.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
 
 > inschatten van je eigen niveau opzichte van alle andere studenten  
 > waarmee ben ik bezeig wat doen anderen. wat kan ik dat andere niet kunnen. wat zet mij apart van anderen
+
+
+### Stappen zetten richting full stack development in sprint 19
+### 
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**
+In sprint 19 werkte ik aan mijn eigen project Arkaive en mijn cybersecurity minor. Ik had altijd het idee dat full stack developer worden heel veel zou vereisen, maar door er beter naar te kijken leek het minder ver weg dan gedacht.
+
+**Taak (T)**
+Ik wilde mezelf nieuwe dingen leren die me dichter bij een full stack developer brengen, met als doel het minimum te beheersen dat nodig is om een volledige full stack website te kunnen bouwen en deployen.
+
+**Actie (A)**
+Op het gebied van backend leerde ik hoe ik een database opzet en een eigen API maak om data op te halen en door te sturen naar de frontend. Tijdens de cybersecurity minor leerde ik meer over netwerken, waardoor ik denk zelf een server te kunnen opzetten en websites te kunnen deployen. Daarnaast werkte ik opnieuw met Docker, dat ik in 2022 tijdens mijn cybersecurity HBO al had geleerd maar grotendeels vergeten was. Dit refreshde ik en wil ik gebruiken om mijn Arkaive project te hosten. Frontend beheerste ik al redelijk goed, waardoor ik me kon focussen op de ontbrekende onderdelen.
+
+**Resultaat (R)**
+Ik heb concrete stappen gezet op het gebied van databases, API development, netwerken en Docker. Hoe meer ik bezig ben, hoe duidelijker het wordt wat een full stack developer moet kunnen. Mijn doel is nu om het minimum per onderdeel te beheersen en daarna in mijn project in de vorm van issues te verdiepen. Zo wil ik bijvoorbeeld een issue maken om mijn GET routes verder uit te werken, zodat de API niet per project opnieuw gebouwd hoeft te worden maar ook op andere databases toegepast kan worden.
+
+**Reflectie (R)**
+Ik heb geleerd dat full stack development minder overweldigend is als je het opdeelt in kleine stukken en per onderdeel het minimum leert voordat je verdiept. Door stap voor stap te werken in plaats van alles tegelijk te willen leren, maak ik meer vooruitgang.
+</details>
