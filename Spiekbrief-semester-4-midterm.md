@@ -755,6 +755,22 @@ Ik wilde issue templates schrijven die me dwingen vooruit te denken, zodat ik ma
 **Actie (A)**
 Ik schreef issue templates met velden zoals een user story, problem, desired solution, dependencies, acceptance criteria en taken. Hierdoor was ik op het moment dat ik een issue aanmaakte al veel verder aan het nadenken over hoe ik het zou uitwerken. Zo werkte ik bijvoorbeeld voor de CRUD endpoints al uit welke GET, POST, PUT en DELETE routes er nodig waren, welke dependencies er waren en aan welke criteria het moest voldoen voordat het als klaar werd beschouwd.
 
+<details>
+<summary>[Issue templates](https://github.com/vsheo/Arkaive/tree/main/.github/ISSUE_TEMPLATE)</summary>
+
+![441-issue-temp-epic](https://github.com/user-attachments/assets/a1d0b250-93ec-4d71-a89e-eebac75ffba3)
+![441-issue-temp-feedback](https://github.com/user-attachments/assets/e85e53aa-ad76-4579-9e65-56c39ea85e44)
+![441-issue-temp-task](https://github.com/user-attachments/assets/c4e21b6f-d09c-48ab-aeca-f27b78bfc9fe)
+![441-issue-temp-user-story](https://github.com/user-attachments/assets/10f9d867-df77-4aff-9a66-b815824fbe66)
+![441-issue-temp-documentatie](https://github.com/user-attachments/assets/82b7ee16-38e3-4ec4-bc14-737af40ee55a)
+</details>
+
+<details>
+<summary>[Uitgeschreven issue](https://github.com/vsheo/Arkaive-FastAPI/issues/2)</summary>
+
+![441-uitgeschreven-issue](https://github.com/user-attachments/assets/49cfc042-1e93-4cdb-abf7-0895cd0010f2)
+</details>
+
 **Resultaat (R)**
 De templates leverden duidelijke issues op die me herinnerden aan wat ik precies wilde bouwen. Daarnaast hielpen de acceptance criteria me om te controleren of ik echt klaar was. Meerdere keren dacht ik dat ik klaar was, maar zag ik bij het nalezen nog één of twee punten die ik nog niet had afgerond.
 
@@ -769,25 +785,41 @@ Ik zal zeker doorgaan met het gebruiken van issue templates. Ik wil wel proberen
 <summary>STARR</summary>
 
 **Situatie (S)**
-Tijdens mijn cybersecurity minor kreeg ik de opdracht om een Python-script te schrijven dat automatisch een Windows-gebruiker aanmaakt en dit te koppelen aan de Telegram bot die ik samen met mijn teamgenoot bouwde.
+Tijdens mijn cybersecurity minor kreeg ik de opdracht om een Python script te schrijven dat automatisch een Windows-gebruiker aanmaakt en dit te koppelen aan de Telegram bot die ik samen met mijn teamgenoot bouwde.
 
 **Taak (T)**
 Mijn verantwoordelijkheid was om een werkende functie te schrijven waarmee via een slash command in Telegram een nieuwe Windows-gebruiker aangemaakt kon worden.
 
 **Actie (A)**
-Ik begon met onderzoeken welke technieken beschikbaar waren om een Windows-gebruiker aan te maken. Ik koos voor PowerShell via de bestaande `run_powershell_command()` functie die ik al had geschreven. Tijdens het uitproberen stuitte ik op twee knelpunten:
+Ik begon met onderzoeken welke technieken beschikbaar waren om een Windows gebruiker aan te maken. Ik koos voor PowerShell via de bestaande `run_powershell_command()` functie die ik al had geschreven. Tijdens het uitproberen stuitte ik op twee knelpunten:
 
 1. Een nieuw aangemaakte gebruiker verscheen niet in het inlogscherm totdat ik ontdekte dat de gebruiker aan een groep toegevoegd moest worden via `Add-LocalGroupMember`.
 2. Omdat ik `run_powershell_command()` drie keer aanriep voor het instellen van het wachtwoord, aanmaken van de gebruiker en toevoegen aan een groep, werden drie aparte terminals geopend. Hierdoor kon het wachtwoord niet doorgegeven worden aan de volgende stap.
 
 Ik loste dit op door de drie PowerShell commands te chainen met `;`, zodat ze als één command in één terminal werden uitgevoerd.
 
+<details>
+<summary>Uitgeschreven issue</summary>
+
+![441-uitgeschreven-issue](https://github.com/user-attachments/assets/a8fac75d-e32c-4335-98f9-0bae165c2536)
+</details>
+
 **Resultaat (R)**
 De functie werkte volledig via de Telegram bot. Een gebruiker kon via een slash command een nieuwe Windows-gebruiker aanmaken, inclusief wachtwoord en groepslidmaatschap. De functie werd afgetekend en goedgekeurd.
 
 **Reflectie (R)**
 Ik heb geleerd dat het belangrijk is om stap voor stap te testen en knelpunten te documenteren, zodat je gericht naar een oplossing kunt zoeken. Het chaining principe voor PowerShell commands was voor mij nieuw, maar bleek een elegante oplossing voor het probleem van meerdere terminalvensters.
+
+[volledige issue](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/35)
+
 </details>
+
+---
+
+Extra:
+- [python telegram API](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/21)
+- [windows defender uitzetten](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/20)
+  - laten beide ook zien hoe ik de vraag analyseer en hoe ik eerst voorbeelden en documentatie opzoek voordat ik begin te werken
 
 ---
 
