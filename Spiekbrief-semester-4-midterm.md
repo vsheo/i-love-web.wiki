@@ -603,13 +603,11 @@ Ik legde eerst het Arkaive project uit aan Justus en Joost en liet mijn designs 
 ![431-docent-feedback-database](https://github.com/user-attachments/assets/cf5b453d-e89f-4057-a1a5-091f700005fb)
 </details>
 
-
-
 **Resultaat (R)**
 Ik heb nu een database waarop ik kan vertrouwen en die goed zal werken als fundament voor het verdere project.
 
 **Reflectie (R)**
-Ik heb geleerd dat koppelingen tussen tabellen standaard via één foreign key verlopen, en dat je extra velden uit een andere tabel kunt ophalen via SQL in plaats van een extra koppeling te leggen. Daarnaast heb ik ontdekt dat je SQL ook kunt gebruiken om instellingen op je tabellen te plaatsen, zoals limieten op kolommen of het automatisch genereren van slugs. De volgende keer zal ik zeker weer bewust feedback vragen, ook als dat betekent dat ik daar extra moeite voor moet doen.
+Ik heb geleerd dat koppelingen tussen tabellen standaard via één foreign key verlopen, en dat je extra velden uit een andere tabel kunt ophalen via SQL in plaats van een extra koppeling te leggen. Daarnaast heb ik ontdekt dat je SQL ook kunnen gebruiken om instellingen op je tabellen te plaatsen, zoals limieten op kolommen of het automatisch genereren van slugs. De volgende keer zal ik zeker weer bewust feedback vragen, ook als dat betekent dat ik daar extra moeite voor moet doen.
 </details>
 ook voor 4.3.2 omdat ik eerst heb zitten uitleggen wat mijn project was. en wat ik tot nu toe had in designs
 
@@ -647,6 +645,14 @@ De presentatie verliep goed. De docenten vonden het een passend onderwerp voor m
 **Reflectie (R)**
 Ik heb geleerd hoe ik relevante onderwerpen kan opzoeken, een PowerPoint presentatie kan opbouwen en me kan voorbereiden met speaker notes. De volgende keer zal ik dezelfde aanpak hanteren, omdat de speaker notes me hielpen om gestructureerd te presenteren.
 </details>
+
+[github issue waar ik weekly hacks heb bijgehouden](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/23)  
+[weekly hack 1](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w1)
+[weekly hack 2](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w3)
+[weekly hack 3 - deze gepresenteerd](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w5)
+[weekly hack 4](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w6)
+
+weekly hacks pdf files uploaden in portflow
 
 ---
 
