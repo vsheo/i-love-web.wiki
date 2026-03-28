@@ -347,6 +347,16 @@ Uiteindelijk kon Muazma zelfstandig 3 functionaliteiten schrijven en deze uitleg
 
 **Reflectie (R)**
 Ik heb geleerd dat ik zelf gewend ben code op te splitsen in functies en bestanden voor meer overzicht, maar dat dit juist onoverzichtelijk is voor iemand die Python en programmeren nog niet goed begrijpt. De volgende keer zal ik eerder rekening houden met het niveau van mijn teamgenoot bij het bepalen van de codestructuur.
+
+<details>
+<summary>Python mijn versie</summary>
+
+[- code op github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/pythonTelegramBot)
+![421-python-mijn-versie](https://github.com/user-attachments/assets/904da971-08b5-413e-8d59-5ce1c5b7cddc)
+</details>
+
+- muazma's versie
+
 </details>
 staat ook bij 4.2.3
 
@@ -368,8 +378,31 @@ De eerste twee weken probeerde ik de opdrachten thuis zelf te maken en daarna te
 **Resultaat (R)**
 We hebben alle wekelijkse deadlines gehaald. Door samen te werken in plaats van apart zag ik meer risico's in het casusdocument en voorkwam ik dubbel werk.
 
+[projectboard met filter op risicomanagement issues](https://github.com/users/vsheo/projects/20/views/2?filterQuery=label%3Arisicomanagement)  
+
+<details>
+<summary>Risicomanagement in trello board</summary>
+
+[trello board](https://trello.com/b/LoYPZU38/duo-blok-3)
+
+![421-risico-1](https://github.com/user-attachments/assets/dac3c2bb-e03a-4131-958c-94712445a738)
+![421-risico-2](https://github.com/user-attachments/assets/09def4e3-fecf-46f6-856a-08b6687cf288)
+![421-risico-3](https://github.com/user-attachments/assets/a4ced517-ffa8-45c0-83eb-5945c0ec0297)
+![421-risico-4](https://github.com/user-attachments/assets/ac3350ec-4f51-4e5d-928b-9655ae799ce5)
+![421-risico-logboek-1](https://github.com/user-attachments/assets/1ce79152-ea5d-4e55-9212-63426186173a)
+![421-risico-logboek-2](https://github.com/user-attachments/assets/c259e2a6-d7b7-498b-8d86-4092b6cc3197)
+</details>
+
 **Reflectie (R)**
 Ik heb geleerd dat risicomanagement een belangrijk onderdeel is van cybersecurity in het werkveld, maar dat mijn interesse vooral ligt bij het technische gedeelte zoals security testen. Het documenteren van risico's, toetsen aan wetgeving en management overtuigen van aanpassingen spreekt me minder aan. Dit heeft me geholpen een duidelijker beeld te krijgen van de richting waarin ik me verder wil ontwikkelen.
+
+[eindraport in portflow](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=6606&type=lti&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-1581090&srcou=6606&launchFramed=1&framedName=Portflow)  
+[risicomanagement files op github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/risicomanagement)  
+<details>
+<summary>path in portflow</summary>
+
+![image](https://github.com/user-attachments/assets/1e9bac76-e473-499e-af08-61ab73c8b529)
+</details>
 </details>
 
 
@@ -377,7 +410,7 @@ Ik heb geleerd dat risicomanagement een belangrijk onderdeel is van cybersecurit
 
 ### 4.2.2 Draagt verantwoording voor eigen en teamresultaten en stuurt verwachtingen van belanghebbenden.
 
-> taken optijd af. geven ebn verwerken van feedback
+> taken optijd af. geven en verwerken van feedback
 
 ### Feedback geven en ontvangen tijdens hackathon
 <details>
