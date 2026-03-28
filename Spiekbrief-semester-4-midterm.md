@@ -903,6 +903,15 @@ Ik wilde meer leren over wat een full stack developer allemaal moet kunnen doen,
 **Actie (A)**
 Ik heb zelf een database opgezet in Supabase, een custom API geschreven in FastAPI en zelf designs gemaakt in Figma. Daarnaast ben ik van plan om DevOps uit te proberen met Docker en Kubernetes, met als doel alles zelf te hosten op een Raspberry Pi.
 
+[sveltekit repo opgzet](https://github.com/vsheo/Arkaive/issues/3)
+
+[Supabase opgezet](https://github.com/vsheo/Arkaive/issues/21)
+
+[FastAPI repo opgezet](https://github.com/vsheo/Arkaive-FastAPI/issues/1)
+
+[figma file](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
+
+
 **Resultaat (R)**
 Ik heb meer geleerd over het opzetten van databases en het schrijven van een eigen API. Daarnaast heb ik ontdekt dat ik later in het werkveld liever als frontender wil werken, omdat er zoveel is dat een full stack developer moet kennen. In een werkomgeving wil ik bezig zijn met dingen waarvan ik vertrouw dat ik ze goed kan uitvoeren. In persoonlijke projecten wil ik echter wel doorgaan met het maken van full stack websites en apps.
 
@@ -912,7 +921,7 @@ Ik heb geleerd dat full stack development veel omvat en dat het waardevol is om 
 
 ---
 
-voor cyber security heb ik wekelijks een presentatie voorbereid, meestal nam ik een onder werp die recent was op security.nl. zocht ik meer erover uit en bereide ik een presentatie voor.
+voor cyber security heb ik wekelijks een presentatie voorbereid, meestal nam ik een onderwerpen die recent was op security.nl. zocht ik meer erover uit en bereide ik een presentatie voor.
 
 ### Wekelijkse voorbereiding Weekly Hack presentaties
 <details>
@@ -932,12 +941,15 @@ Door wekelijks een onderwerp uit te zoeken leerde ik meer over cybersecurity aan
 
 **Reflectie (R)**
 Ik heb geleerd dat het belangrijk is om het cybersecurity nieuws actief te blijven volgen. Als er een kwetsbaarheid ontdekt wordt in een systeem of tool die je gebruikt, ben je dan direct op de hoogte en kun je snel actie ondernemen. 
+
+weekly hacks pdfs ook hier uploaden
 </details>
 
 ---
 
 Extra:
 - networking snel leren, samenvattingen maken tot eindopdracht
+- css functions en if
 
 ---
 
@@ -959,6 +971,20 @@ Ik wilde het projectboard goed opzetten voordat ik ermee ging werken, zodat ik e
 
 **Actie (A)**
 Ik zocht uit wat elk veld in GitHub issues deed, zoals priority met de MoSCoW methode, size met de Fibonacci schaal voor Planning Poker, en iteraties voor sprints. Ook zocht ik uit hoe ik kon voorkomen dat issues in een "No status" kolom terechtkwamen door de standaard workflows aan te passen. Hierdoor ontdekte ik dat ik via de workflow "Pull request linked to issue" een issue automatisch naar de Review kolom kon verplaatsen zodra een PR werd aangemaakt, zonder GitHub Actions te gebruiken. Daarnaast ontdekte ik dat door bepaalde velden correct in te vullen GitHub automatisch een burndown chart kan genereren. Omdat ik vond dat dit nuttige informatie was voor medestudenten, schreef ik hier een blog over en deelde deze in Teams.
+
+<details>
+<summary>Arkaive projectboard</summary>
+
+![452-arkaive-projectboard](https://github.com/user-attachments/assets/5c9f1e5b-10b4-46e7-b2c7-cb64ba706bdc)
+</details>
+
+[Project Board Workflow blog](https://github.com/vsheo/i-love-web/wiki/Project-Board-Workflow) die ik heb gedeelt in teams
+
+<details>
+<summary>Projectboard blog</summary>
+
+![452-projectboard-blog](https://github.com/user-attachments/assets/9751ae23-5ea2-4cb6-8885-ae2cb1599866)
+</details>
 
 **Resultaat (R)**
 Ik heb een goed opgezet projectboard waarmee ik gestructureerd kan werken. Issues worden automatisch in de juiste kolom geplaatst en ik kan per sprint bijhouden wat er gedaan is via iteraties.
@@ -982,6 +1008,15 @@ Ik besloot zelfstandig meer over Figma te leren, zodat ik efficiënter kon werke
 
 **Actie (A)**
 Ik volgde een cursus op Udemy en ontdekte twee belangrijke functies. Ten eerste components, waarmee je een component aanmaakt en varianten ervan in je designs gebruikt. Als je de hoofdcomponent aanpast, veranderen alle varianten automatisch mee. Ten tweede auto layout, dat werkt als `display: flex` in CSS, waarmee je richting, padding, margins en gaps kunt instellen zonder elementen handmatig te slepen. Ik deelde deze kennis met de squad door een post te schrijven met uitleg, voorbeeldvideo's en links naar de officiële Figma documentatie.
+
+
+<details>
+<summary>Figma kennis delen</summary>
+
+![452-figma-kennis-delen](https://github.com/user-attachments/assets/97171372-5803-4ace-b2b7-e1e2b0524879)
+</details>
+
+[de zelfde pots maar op github](https://github.com/vsheo/i-love-web/wiki/components-in-figma)
 
 **Resultaat (R)**
 Ik kan nu efficiënter werken in Figma. Door components en auto layout te gebruiken hoef ik aanpassingen nog maar op één plek door te voeren in plaats van overal handmatig.
@@ -1017,4 +1052,9 @@ Ik heb concrete stappen gezet op het gebied van databases, API development, netw
 
 **Reflectie (R)**
 Ik heb geleerd dat full stack development minder overweldigend is als je het opdeelt in kleine stukken en per onderdeel het minimum leert voordat je verdiept. Door stap voor stap te werken in plaats van alles tegelijk te willen leren, maak ik meer vooruitgang.
+
+project repo's:  
+- [Arkaive (frontend)](https://github.com/vsheo/Arkaive)
+- [Arkaive-FastAPI](https://github.com/vsheo/Arkaive-FastAPI)
+- [Supabase](https://supabase.com/dashboard/project/rkzefstpbxaxgnowfiqy)
 </details>
