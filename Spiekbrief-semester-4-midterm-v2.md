@@ -21,9 +21,9 @@ Ik heb een projectboard opgezet en issue templates aangemaakt met bijbehorende d
 Door het projectboard en de documentatie goed op te zetten kon ik makkelijk terugvinden wat mijn ideeën waren en hoe ik te werk moest gaan. Hoewel ik door de lange tussenpozen soms vergat welke issue template ik nodig had of wat mijn ideeën waren, zorgde de documentatie ervoor dat ik nieuwe issues consistent kon aanmaken op dezelfde manier als voorheen.
 
 Bewijs:
-- [[Projectboard blog](https://github.com/vsheo/i-love-web/wiki/Project-Board-Workflow)](https://github.com/vsheo/i-love-web/wiki/Project-Board-Workflow)
-- [[issue templates documentatie](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/issue-templates.md)](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/issue-templates.md)
-- [[issue templates](https://github.com/vsheo/Arkaive/tree/main/.github/ISSUE_TEMPLATE)](https://github.com/vsheo/Arkaive/tree/main/.github/ISSUE_TEMPLATE)
+- [Projectboard blog](https://github.com/vsheo/i-love-web/wiki/Project-Board-Workflow)
+- [issue templates documentatie](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/issue-templates.md)
+- [issue templates](https://github.com/vsheo/Arkaive/tree/main/.github/ISSUE_TEMPLATE)
 
 <details>
 <summary>Projectboard overzicht</summary>
@@ -83,7 +83,7 @@ Ik dacht na over hoe ik de code beter kon indelen en kwam uit op Atomic Design. 
 - **Molecules** -> functies die een of meerdere atoms bevatten met extra logica
 - **Organisms** -> async functies die als slash commands in een Telegram-chat worden uitgevoerd
 
-[[refactor volgens atomic design](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/33)](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/33)  
+[refactor volgens atomic design](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/33) 
 <details>
 <summary>Python atomic refactor</summary>
 
@@ -94,7 +94,7 @@ Ik dacht na over hoe ik de code beter kon indelen en kwam uit op Atomic Design. 
 **Resultaat (R)**
 De refactor resulteerde in een goed ingedeelde codebase die makkelijk leesbaar en schaalbaar is. Het was uiteindelijk een goede keuze om de code op deze manier te herstructureren.
 
-[[code in github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/pythonTelegramBot)](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/pythonTelegramBot)
+[code in github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/pythonTelegramBot)
 <details>
 <summary>Screenshot atomic design</summary>
 
@@ -119,7 +119,7 @@ Toen ik merkte dat ik dezelfde code meerdere keren nodig had, zoals een functie 
 **Actie (A)**
 Ik heb alle code in de vorm van functies geschreven die aangeroepen kunnen worden waar ze nodig zijn. Zo schreef ik bijvoorbeeld een functie om PowerShell command's uit te voeren, die ik uiteindelijk 7 keer hergebruikte in plaats van dezelfde code telkens te herhalen.
 
-[[run powershell command functie](https://github.com/vsheo/Minor-AD-CS-blok-3/blob/6ae953a9fdb11a3d6a45e35f3e8f3aeaac124778/pythonTelegramBot/molecules.py#L159-L171)](https://github.com/vsheo/Minor-AD-CS-blok-3/blob/6ae953a9fdb11a3d6a45e35f3e8f3aeaac124778/pythonTelegramBot/molecules.py#L159-L171)  
+[run powershell command functie](https://github.com/vsheo/Minor-AD-CS-blok-3/blob/6ae953a9fdb11a3d6a45e35f3e8f3aeaac124778/pythonTelegramBot/molecules.py#L159-L171)  
 <details>
 <summary>PowerShell functie</summary>
 
@@ -167,7 +167,7 @@ Voor mijn eigen project Arkaive was ik op zoek naar een geschikt font voor de we
 **Taak (T)**
 Ik moest een font kiezen dat zowel in de designs als op de website gebruikt kon worden.
 
-[[font zoeken user story](https://github.com/vsheo/Arkaive/issues/15)](https://github.com/vsheo/Arkaive/issues/15)  
+[font zoeken user story](https://github.com/vsheo/Arkaive/issues/15)
 <details>
 <summary>Brand font</summary>
 
@@ -215,8 +215,8 @@ Het eindresultaat zijn controls die de gebruiker uitleggen welke interacties mog
 **Reflectie (R)**
 Tijdens de coding spike werkte ik gehaast, waardoor ik bepaalde dingen over het hoofd zag zoals een transitie. De volgende keer wil ik niet alleen letten op wat er niet mis mag gaan, maar ook bewust aandacht besteden aan kleine verbeteringen die de gebruikerservaring verbeteren.
 
-[[github issue](https://github.com/Nayomekaia/Hackathon/issues/24)](https://github.com/Nayomekaia/Hackathon/issues/24)  
-[[github Pull request](https://github.com/Nayomekaia/Hackathon/pull/39)](https://github.com/Nayomekaia/Hackathon/pull/39)  
+[github issue](https://github.com/Nayomekaia/Hackathon/issues/24) 
+[github Pull request](https://github.com/Nayomekaia/Hackathon/pull/39)
 <details>
 <summary>Full PR image</summary>
 
@@ -271,12 +271,12 @@ Ik had een duidelijke kleurenpalette waarmee ik kon beginnen aan de designs. Tij
 **Reflectie (R)**
 Ik heb geleerd dat het niet realistisch is om te proberen alle kleurcombinaties goed contrast te geven. De volgende keer zal ik direct regels opstellen welke kleuren nooit op elkaar mogen staan, in plaats van te proberen alle combinaties werkend te krijgen.
 
-[[brand colors github issue](https://github.com/vsheo/Arkaive/issues/14)](https://github.com/vsheo/Arkaive/issues/14)
+[brand colors github issue](https://github.com/vsheo/Arkaive/issues/14)
 
 </details>
 
 #### Aanvullend bewijs
-- [[PR getest](https://github.com/Nayomekaia/Hackathon/pull/36)](https://github.com/Nayomekaia/Hackathon/pull/36) en feedback gegeven
+- [PR getest](https://github.com/Nayomekaia/Hackathon/pull/36) en feedback gegeven
 
 ---
 
@@ -300,8 +300,7 @@ De eerste twee weken probeerde ik de opdrachten thuis zelf te maken en daarna te
 **Resultaat (R)**
 We hebben alle wekelijkse deadlines gehaald. Door samen te werken in plaats van apart zag ik meer risico's in het casusdocument en voorkwam ik dubbel werk.
 
-[[projectboard met filter op risicomanagement issues](https://github.com/users/vsheo/projects/20/views/2?filterQuery=label%3Arisicomanagement)](https://github.com/users/vsheo/projects/20/views/2?filterQuery=label%3Arisicomanagement)  
-
+[projectboard met filter op risicomanagement issues](https://github.com/users/vsheo/projects/20/views/2?filterQuery=label%3Arisicomanagement)
 <details>
 <summary>Risicomanagement in [trello board](https://trello.com/b/LoYPZU38/duo-blok-3)</summary>
 
@@ -318,8 +317,8 @@ We hebben alle wekelijkse deadlines gehaald. Door samen te werken in plaats van 
 **Reflectie (R)**
 Ik heb geleerd dat risicomanagement een belangrijk onderdeel is van cybersecurity in het werkveld, maar dat mijn interesse vooral ligt bij het technische gedeelte zoals security testen. Het documenteren van risico's, toetsen aan wetgeving en management overtuigen van aanpassingen spreekt me minder aan. Dit heeft me geholpen een duidelijker beeld te krijgen van de richting waarin ik me verder wil ontwikkelen.
 
-[[eindraport in portflow](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=6606&type=lti&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-1581090&srcou=6606&launchFramed=1&framedName=Portflow)](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=6606&type=lti&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-1581090&srcou=6606&launchFramed=1&framedName=Portflow)  
-[[risicomanagement files op github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/risicomanagement)](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/risicomanagement)  
+[eindraport in portflow](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=6606&type=lti&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-1581090&srcou=6606&launchFramed=1&framedName=Portflow)  
+[risicomanagement files op github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/risicomanagement)  
 <details>
 <summary>path in portflow</summary>
 
@@ -353,14 +352,14 @@ Ik heb geleerd dat het actief bijhouden van PR reviews een grote impact heeft op
 <details>
 <summary>Feedback gegeven</summary>
 
-- [[PR 41](https://github.com/Nayomekaia/Hackathon/pull/41)](https://github.com/Nayomekaia/Hackathon/pull/41)
-- [[PR 40](https://github.com/Nayomekaia/Hackathon/pull/40)](https://github.com/Nayomekaia/Hackathon/pull/40)
-- [[PR 38](https://github.com/Nayomekaia/Hackathon/pull/38)](https://github.com/Nayomekaia/Hackathon/pull/38)
-- [[PR 36](https://github.com/Nayomekaia/Hackathon/pull/36)](https://github.com/Nayomekaia/Hackathon/pull/36)
-- [[PR 33](https://github.com/Nayomekaia/Hackathon/pull/33)](https://github.com/Nayomekaia/Hackathon/pull/33)
-- [[PR 8](https://github.com/Nayomekaia/Hackathon/pull/8)](https://github.com/Nayomekaia/Hackathon/pull/8)
-- [[PR 15](https://github.com/Nayomekaia/Hackathon/pull/15)](https://github.com/Nayomekaia/Hackathon/pull/15)
-- [[PR 17](https://github.com/Nayomekaia/Hackathon/pull/17)](https://github.com/Nayomekaia/Hackathon/pull/17)
+- [PR 41](https://github.com/Nayomekaia/Hackathon/pull/41)
+- [PR 40](https://github.com/Nayomekaia/Hackathon/pull/40)
+- [PR 38](https://github.com/Nayomekaia/Hackathon/pull/38)
+- [PR 36](https://github.com/Nayomekaia/Hackathon/pull/36)
+- [PR 33](https://github.com/Nayomekaia/Hackathon/pull/33)
+- [PR 8](https://github.com/Nayomekaia/Hackathon/pull/8)
+- [PR 15](https://github.com/Nayomekaia/Hackathon/pull/15)
+- [PR 17](https://github.com/Nayomekaia/Hackathon/pull/17)
 
 **image versie van PR's**
 <details>
@@ -417,8 +416,8 @@ Ik heb geleerd dat het actief bijhouden van PR reviews een grote impact heeft op
 <details>
 <summary>Feedback ontvangen en verwerkt</summary>
 
-- [[PR 39](https://github.com/Nayomekaia/Hackathon/pull/39)](https://github.com/Nayomekaia/Hackathon/pull/39)
-- [[PR 13](https://github.com/Nayomekaia/Hackathon/pull/13)](https://github.com/Nayomekaia/Hackathon/pull/13)
+- [PR 39](https://github.com/Nayomekaia/Hackathon/pull/39)
+- [PR 13](https://github.com/Nayomekaia/Hackathon/pull/13)
 
 <details>
 <summary>PR feedback verwerkt 1</summary>
@@ -463,11 +462,11 @@ Ik heb geleerd dat ik zelf gewend ben code op te splitsen in functies en bestand
 <details>
 <summary>Python mijn versie</summary>
 
-[[- code op github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/pythonTelegramBot)](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/pythonTelegramBot)
+[code op github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/pythonTelegramBot)  
 ![421-python-mijn-versie](https://github.com/user-attachments/assets/904da971-08b5-413e-8d59-5ce1c5b7cddc)
 </details>
 
-- [INCOMPLEET] muazma's versie van dezelfde code op github
+[INCOMPLEET] muazma's versie van dezelfde code op github
 
 </details>
 
@@ -490,21 +489,21 @@ Ik wilde weten of mijn database opzet correct was voordat ik verder ging met het
 **Actie (A)**
 Ik legde eerst het Arkaive project uit aan Justus en Joost en liet mijn designs zien. Daarna liet ik zien hoe ik van een sitemap naar een datamodel en vervolgens naar een dataschema was gekomen. Justus gaf aan dat de `author_handle` een onnodige secundaire koppeling was tussen de article en author tabel, omdat `author_id` al voldoende is. Hij noemde dat ik een SQL LEFT JOIN kon gebruiken om de `author_handle` toch op te halen. Omdat ik niet wist wat een LEFT JOIN was, vroeg ik Justus dit verder uit te leggen. Ik zocht daarna een voorbeeld op internet op en Justus bevestigde dat dit een goede uitleg was. Omdat ik FastAPI gebruik, gaf Justus aan dat ik dit via Python moest aanpakken in plaats van puur SQL. Dit zette me aan het denken over wat ik nog meer met SQL kon doen, waardoor ik ontdekte dat ik data in tabellen kon aanpassen via de Supabase SQL editor. Vervolgens onderzocht ik of ik de slug via SQL kon laten genereren en limieten kon instellen op de varchars. Dit heb ik uiteindelijk ook geïmplementeerd via SQL queries in de Supabase SQL editor, zodat de data in de kolommen correct wordt opgeslagen. Alle feedback en vervolgvragen heb ik gedocumenteerd en als nieuwe issues aangemaakt.
 
-[[Arkaive Hi-Fi in figma](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)  
+[Arkaive Hi-Fi in figma](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
 <details>
 <summary>Arkaive hifi Figma</summary>
 
 ![431-arkaive-hifi-figma](https://github.com/user-attachments/assets/31c95873-f637-48aa-9368-537b7c0560f0)
 </details>
 
-[[data model issue](https://github.com/vsheo/Arkaive/issues/26)](https://github.com/vsheo/Arkaive/issues/26)
+[data model issue](https://github.com/vsheo/Arkaive/issues/26)
 <details>
 <summary>Data model</summary>
 
 ![Image](https://github.com/user-attachments/assets/4ad64f37-3b8c-4f5f-8ca6-a09dfe348f79)
 </details>
 
-[[Data model to SQL issue](https://github.com/vsheo/Arkaive/issues/27)](https://github.com/vsheo/Arkaive/issues/27)
+[Data model to SQL issue](https://github.com/vsheo/Arkaive/issues/27)
 <details>
 <summary>Data schema</summary>
 
@@ -550,11 +549,11 @@ De presentatie verliep goed. De docenten vonden het een passend onderwerp voor m
 Ik heb geleerd hoe ik relevante onderwerpen kan opzoeken, een PowerPoint presentatie kan opbouwen en me kan voorbereiden met speaker notes. De volgende keer zal ik dezelfde aanpak hanteren, omdat de speaker notes me hielpen om gestructureerd te presenteren.
 </details>
 
-[[github issue waar ik weekly hacks heb bijgehouden](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/23)](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/23)  
-[[weekly hack 1](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w1)](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w1)
-[[weekly hack 2](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w3)](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w3)
-[[weekly hack 3 - deze gepresenteerd](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w5)](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w5)
-[[weekly hack 4](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w6)](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w6)
+[github issue waar ik weekly hacks heb bijgehouden](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/23)
+[weekly hack 1](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w1)
+[weekly hack 2](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w3)
+[weekly hack 3 - deze gepresenteerd](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w5)
+[weekly hack 4](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/road-to-young-profesional/weekly-hack-w6)
 
 [INCOMPLEET] weekly hacks pdf files uploaden in portflow
 
@@ -575,20 +574,20 @@ Ik wilde voorkomen dat ik op een gegeven moment veel moest documenteren en alles
 **Actie (A)**
 Ik maakte gelijk een docs folder aan in de repository. Het eerste dat erin kwam was een workflow voor de frontend. Daarna voegde ik documentatie toe over de GitHub issue templates en waarvoor elke template bedoeld is. Naarmate het project groeide hield ik de docs up-to-date, zoals documentatie over hoe de database in Supabase werkt en hoe de eigen API, fastAPI, in een tweede repository de data ophaalt en verstuurt naar de frontend.
 
-- [[docs folder](https://github.com/vsheo/Arkaive/tree/main/docs)](https://github.com/vsheo/Arkaive/tree/main/docs)
-  - [[docs overzicht](https://github.com/vsheo/Arkaive/blob/main/docs/docs-overview.md)](https://github.com/vsheo/Arkaive/blob/main/docs/docs-overview.md)
-  - [[Project Structure - Frontend](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/project-structure-frontend.md)](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/project-structure-frontend.md)
-  - [[Project Structure - Backend](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/project-structure-backend.md)](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/project-structure-backend.md)
-  - [[Database](https://github.com/vsheo/Arkaive/tree/main/docs/database)](https://github.com/vsheo/Arkaive/tree/main/docs/database)
+- [docs folder](https://github.com/vsheo/Arkaive/tree/main/docs)
+  - [docs overzicht](https://github.com/vsheo/Arkaive/blob/main/docs/docs-overview.md)
+  - [Project Structure - Frontend](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/project-structure-frontend.md)
+  - [Project Structure - Backend](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/project-structure-backend.md)
+  - [Database](https://github.com/vsheo/Arkaive/tree/main/docs/database)
     - <details>
       <summary>New issue maken</summary>
 
-       [[Datamodel](https://github.com/vsheo/Arkaive/blob/main/docs/database/datamodel.md)](https://github.com/vsheo/Arkaive/blob/main/docs/database/datamodel.md)  
+       [Datamodel](https://github.com/vsheo/Arkaive/blob/main/docs/database/datamodel.md)
       ![433-datamodel](https://github.com/user-attachments/assets/4ad64f37-3b8c-4f5f-8ca6-a09dfe348f79)  
-       [[Schema](https://github.com/vsheo/Arkaive/blob/main/docs/database/schema.md)](https://github.com/vsheo/Arkaive/blob/main/docs/database/schema.md)  
+       [Schema](https://github.com/vsheo/Arkaive/blob/main/docs/database/schema.md)  
       ![433-data-schema](https://github.com/user-attachments/assets/00218940-8e48-4da4-94b6-5cd3751efed0)  
       </details>
-- .[[github issue templates](https://github.com/vsheo/Arkaive/tree/main/.github/ISSUE_TEMPLATE)](https://github.com/vsheo/Arkaive/tree/main/.github/ISSUE_TEMPLATE)
+- [.github issue templates](https://github.com/vsheo/Arkaive/tree/main/.github/ISSUE_TEMPLATE)
   - <details>
       <summary>New issue maken</summary>
 
@@ -604,14 +603,14 @@ Door de documentatie regelmatig bij te houden kan ik makkelijk teruglezen wat mi
 Ik heb geleerd dat documentatie goed bijhouden makkelijker is dan alles op het laatste moment verzamelen, wat ik voor een ander project wel moest doen (designing for recognition). Ook heb ik ontdekt dat documenteren eigenlijk al begint in de issues, want daar kan ik teruglezen wat ik gedaan heb en waarom. Als ik dat goed bijhoud, is het snel over te zetten naar officiële documentatie.
 
 In issues bijhouden wat ik doe:  
-[[site map structure and data models](https://github.com/vsheo/Arkaive/issues/26)](https://github.com/vsheo/Arkaive/issues/26)
+[site map structure and data models](https://github.com/vsheo/Arkaive/issues/26)
 <details>
 <summary>screenshot versie: Datamodel issue volledig</summary>
 
 ![433-datamodel-issue-volledig](https://github.com/user-attachments/assets/87eefcca-7069-481e-88fc-625f3dd51b4d)
 </details>
 
-[[Data model to SQL](https://github.com/vsheo/Arkaive/issues/27)](https://github.com/vsheo/Arkaive/issues/27)
+[Data model to SQL](https://github.com/vsheo/Arkaive/issues/27)
 <details>
 <summary>screenshot versie: Data schema issue volledig</summary>
 
@@ -657,7 +656,7 @@ De functie werkte volledig via de Telegram bot. Een gebruiker kon via een slash 
 **Reflectie (R)**
 Ik heb geleerd dat het belangrijk is om stap voor stap te testen en knelpunten te documenteren, zodat je gericht naar een oplossing kunt zoeken. Het chaining principe voor PowerShell commands was voor mij nieuw, maar bleek een elegante oplossing voor het probleem van meerdere terminalvensters.
 
-[[volledige issue](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/35)](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/35)
+[volledige issue](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/35)
 
 </details>
 
@@ -698,8 +697,8 @@ Ik zal zeker doorgaan met het gebruiken van issue templates. Ik wil wel proberen
 </details>
 
 #### Aanvullend bewijs
-- [[python telegram API](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/21)](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/21)
-- [[windows defender uitzetten](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/20)](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/20)
+- [python telegram API](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/21)
+- [windows defender uitzetten](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/20)
 
 ---
 
@@ -742,7 +741,7 @@ De uiteindelijke designs zien er veel beter uit dan voorheen. Ze zijn ook goed o
 **Reflectie (R)**
 Ik heb geleerd hoe ik Figma moet gebruiken, maar er is nog veel dat ik niet weet. Ik heb nu wel een goede basis om verder op te bouwen. Voortaan zal ik Figma regelmatiger gebruiken om mijn skils verder uit te bouwen en meer functionaliteiten ontdekken.
 
-[[Link naar figma](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
+[Link naar figma](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
 </details>
 
 ---
@@ -770,13 +769,13 @@ Ik wilde meer leren over wat een full stack developer allemaal moet kunnen doen,
 **Actie (A)**
 Ik heb zelf een database opgezet in Supabase, een custom API geschreven in FastAPI en zelf designs gemaakt in Figma. Daarnaast ben ik van plan om DevOps uit te proberen met Docker en Kubernetes, met als doel alles zelf te hosten op een Raspberry Pi.
 
-[[sveltekit repo opgzet](https://github.com/vsheo/Arkaive/issues/3)](https://github.com/vsheo/Arkaive/issues/3)
+[sveltekit repo opgzet](https://github.com/vsheo/Arkaive/issues/3)
 
-[[Supabase opgezet](https://github.com/vsheo/Arkaive/issues/21)](https://github.com/vsheo/Arkaive/issues/21)
+[Supabase opgezet](https://github.com/vsheo/Arkaive/issues/21)
 
-[[FastAPI repo opgezet](https://github.com/vsheo/Arkaive-FastAPI/issues/1)](https://github.com/vsheo/Arkaive-FastAPI/issues/1)
+[FastAPI repo opgezet](https://github.com/vsheo/Arkaive-FastAPI/issues/1)
 
-[[figma file](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
+[figma file](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
 
 
 **Resultaat (R)**
@@ -831,7 +830,7 @@ Ik zocht uit wat elk veld in GitHub issues deed, zoals priority met de MoSCoW me
 ![452-arkaive-projectboard](https://github.com/user-attachments/assets/5c9f1e5b-10b4-46e7-b2c7-cb64ba706bdc)
 </details>
 
-[[Project Board Workflow blog](https://github.com/vsheo/i-love-web/wiki/Project-Board-Workflow)](https://github.com/vsheo/i-love-web/wiki/Project-Board-Workflow) die ik heb gedeelt in teams
+[Project Board Workflow blog](https://github.com/vsheo/i-love-web/wiki/Project-Board-Workflow) die ik heb gedeelt in teams
 
 <details>
 <summary>Projectboard blog</summary>
@@ -867,7 +866,7 @@ Ik volgde een cursus op Udemy en ontdekte twee belangrijke functies. Ten eerste 
 ![452-figma-kennis-delen](https://github.com/user-attachments/assets/97171372-5803-4ace-b2b7-e1e2b0524879)
 </details>
 
-[[de zelfde pots maar op github](https://github.com/vsheo/i-love-web/wiki/components-in-figma)](https://github.com/vsheo/i-love-web/wiki/components-in-figma)
+[de zelfde pots maar op github](https://github.com/vsheo/i-love-web/wiki/components-in-figma)
 
 **Resultaat (R)**
 Ik kan nu efficiënter werken in Figma. Door components en auto layout te gebruiken hoef ik aanpassingen nog maar op één plek door te voeren in plaats van overal handmatig.
@@ -900,7 +899,7 @@ Ik heb concrete stappen gezet op het gebied van databases, API development, netw
 Ik heb geleerd dat full stack development minder overweldigend is als je het opdeelt in kleine stukken en per onderdeel het minimum leert voordat je verdiept. Door stap voor stap te werken in plaats van alles tegelijk te willen leren, maak ik meer vooruitgang.
 
 project repo's:  
-- [[Arkaive (frontend)](https://github.com/vsheo/Arkaive)](https://github.com/vsheo/Arkaive)
-- [[Arkaive-FastAPI](https://github.com/vsheo/Arkaive-FastAPI)](https://github.com/vsheo/Arkaive-FastAPI)
-- [[Supabase](https://supabase.com/dashboard/project/rkzefstpbxaxgnowfiqy)](https://supabase.com/dashboard/project/rkzefstpbxaxgnowfiqy)
+- [Arkaive (frontend)](https://github.com/vsheo/Arkaive)
+- [Arkaive-FastAPI](https://github.com/vsheo/Arkaive-FastAPI)
+- [Supabase](https://supabase.com/dashboard/project/rkzefstpbxaxgnowfiqy)
 </details>
