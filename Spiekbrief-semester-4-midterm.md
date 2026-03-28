@@ -99,7 +99,6 @@ Tijdens mijn cybersecurity minor kreeg ik een Python leertaak waarbij ik samen m
 ![412-trello-python-eind-opdracht](https://github.com/user-attachments/assets/e74568c8-3182-4fb0-9827-e3752c9e7bb0)
 </details>
 
-
 **Taak (T)**
 Mijn verantwoordelijkheid was om een deel van de functies te implementeren. Al snel merkte ik dat mijn code, verdeeld over slechts 2 bestanden, rommelig en onoverzichtelijk werd.
 
@@ -239,17 +238,48 @@ Ik heb meer geleerd over variable fonts en hoe je kunt herkennen of een font een
 **Situatie (S)**
 Voor mijn eigen project Arkaive wilde ik eerst een kleurenpalette bepalen voordat ik begon met het maken van designs, zodat de kleuren direct in de designs gebruikt konden worden.
 
+<details>
+<summary>Brand colors user story</summary>
+
+![413-brand-colors-user-story](https://github.com/user-attachments/assets/6b18d84b-c5f3-471d-9e77-da97adee7955)
+</details>
+
 **Taak (T)**
 Het was mijn eigen verantwoordelijkheid om een passende kleurenpalette te kiezen die professioneel overkomt en de gebruiker het gevoel geeft dat de website betrouwbaar is.
 
 **Actie (A)**
 Ik heb eerst onderzocht welk gevoel verschillende kleuren oproepen bij mensen. Daarna probeerde ik verschillende kleurenpaletten uit in CodePen om te zien hoe de kleuren op en naast elkaar eruitzien en om het contrast te controleren. Uiteindelijk koos ik voor 2 hoofdkleuren, donkergrijs en goudgeel, elk met 4 extra varianten. Ik koos bewust voor 2 hoofdkleuren zodat ik makkelijker kon zorgen dat alle kleurcombinaties voldoende contrast hebben.
 
+<details>
+<summary>Effect of color</summary>
+
+![413-effect-of-color](https://github.com/user-attachments/assets/39b3b9b7-1c8d-4e7c-ab17-33adc810bab1)
+</details>
+
+<details>
+<summary>Palettes</summary>
+
+![413-palette-1](https://github.com/user-attachments/assets/c572d069-651a-4d30-bfac-4711f8b69b1a)
+![413-palette-2](https://github.com/user-attachments/assets/658a041f-2fcc-4b72-9e6e-8626892173ca)
+![413-palette-3](https://github.com/user-attachments/assets/9705fb49-624f-4686-a5ae-d6894e2d0643)
+![413-palette-4](https://github.com/user-attachments/assets/dee8006d-6cdd-48c7-8b6a-d9b72c1f1f70)
+![413-palette-5](https://github.com/user-attachments/assets/da937c60-8da6-46bc-ad0e-462d89f708ab)
+</details>
+
 **Resultaat (R)**
 Ik had een duidelijke kleurenpalette waarmee ik kon beginnen aan de designs. Tijdens het proces merkte ik echter dat het vrijwel onmogelijk is om alle kleurcombinaties een goed contrast te geven.
 
+<details>
+<summary>Palette final</summary>
+
+![413-palette-final](https://github.com/user-attachments/assets/91a36c49-533e-4ead-9eef-0313ba409792)
+</details>
+
 **Reflectie (R)**
 Ik heb geleerd dat het niet realistisch is om te proberen alle kleurcombinaties goed contrast te geven. De volgende keer zal ik direct regels opstellen welke kleuren nooit op elkaar mogen staan, in plaats van te proberen alle combinaties werkend te krijgen.
+
+[brand colors github issue](https://github.com/vsheo/Arkaive/issues/14)
+
 </details>
 ook voor 4.1.2
 
@@ -273,6 +303,14 @@ Het eindresultaat zijn controls die de gebruiker uitleggen welke interacties mog
 
 **Reflectie (R)**
 Tijdens de coding spike werkte ik gehaast, waardoor ik bepaalde dingen over het hoofd zag zoals een transitie. De volgende keer wil ik niet alleen letten op wat er niet mis mag gaan, maar ook bewust aandacht besteden aan kleine verbeteringen die de gebruikerservaring verbeteren.
+
+[github issue](https://github.com/Nayomekaia/Hackathon/issues/24)  
+[github Pull request](https://github.com/Nayomekaia/Hackathon/pull/39)  
+<details>
+<summary>Full PR image</summary>
+
+![413-controls-pr-feedback verwerkt](https://github.com/user-attachments/assets/2f866f06-170e-45af-aee8-ac54a409896d)
+</details>
 </details>
 
 ---
