@@ -544,6 +544,11 @@ Uiteindelijk kon Muazma zelfstandig 3 functionaliteiten schrijven en deze uitleg
 
 **Reflectie (R)**
 Ik heb geleerd dat ik zelf gewend ben code op te splitsen in functies en bestanden voor meer overzicht, maar dat dit juist onoverzichtelijk is voor iemand die Python en programmeren nog niet goed begrijpt. De volgende keer zal ik eerder rekening houden met het niveau van mijn teamgenoot bij het bepalen van de codestructuur.
+
+bewijs:
+- [mijn code op github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/pythonTelegramBot)
+- haar versie van dezelfde code op github
+
 </details>
 staat ook bij 4.2.1
 
@@ -570,6 +575,35 @@ Ik wilde weten of mijn database opzet correct was voordat ik verder ging met het
 
 **Actie (A)**
 Ik legde eerst het Arkaive project uit aan Justus en Joost en liet mijn designs zien. Daarna liet ik zien hoe ik van een sitemap naar een datamodel en vervolgens naar een dataschema was gekomen. Justus gaf aan dat de `author_handle` een onnodige secundaire koppeling was tussen de article en author tabel, omdat `author_id` al voldoende is. Hij noemde dat ik een SQL LEFT JOIN kon gebruiken om de `author_handle` toch op te halen. Omdat ik niet wist wat een LEFT JOIN was, vroeg ik Justus dit verder uit te leggen. Ik zocht daarna een voorbeeld op internet op en Justus bevestigde dat dit een goede uitleg was. Omdat ik FastAPI gebruik, gaf Justus aan dat ik dit via Python moest aanpakken in plaats van puur SQL. Dit zette me aan het denken over wat ik nog meer met SQL kon doen, waardoor ik ontdekte dat ik data in tabellen kon aanpassen via de Supabase SQL editor. Vervolgens onderzocht ik of ik de slug via SQL kon laten genereren en limieten kon instellen op de varchars. Dit heb ik uiteindelijk ook geïmplementeerd via SQL queries in de Supabase SQL editor, zodat de data in de kolommen correct wordt opgeslagen. Alle feedback en vervolgvragen heb ik gedocumenteerd en als nieuwe issues aangemaakt.
+
+[Arkaive Hi-Fi in figma](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)  
+<details>
+<summary>Arkaive hifi Figma</summary>
+
+![431-arkaive-hifi-figma](https://github.com/user-attachments/assets/31c95873-f637-48aa-9368-537b7c0560f0)
+</details>
+
+[data model issue](https://github.com/vsheo/Arkaive/issues/26)
+<details>
+<summary>Data model</summary>
+
+![Image](https://github.com/user-attachments/assets/4ad64f37-3b8c-4f5f-8ca6-a09dfe348f79)
+</details>
+
+[Data model to SQL issue](https://github.com/vsheo/Arkaive/issues/27)
+<details>
+<summary>Data schema</summary>
+
+![431-data-schema](https://github.com/user-attachments/assets/e8072782-2e34-4459-9613-19df2a0a2adb)
+</details>
+
+<details>
+<summary>Docent feedback op database</summary>
+
+![431-docent-feedback-database](https://github.com/user-attachments/assets/cf5b453d-e89f-4057-a1a5-091f700005fb)
+</details>
+
+
 
 **Resultaat (R)**
 Ik heb nu een database waarop ik kan vertrouwen en die goed zal werken als fundament voor het verdere project.
