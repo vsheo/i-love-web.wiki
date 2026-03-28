@@ -93,6 +93,12 @@ Bewijs:
 
 **Situatie (S)**
 Tijdens mijn cybersecurity minor kreeg ik een Python leertaak waarbij ik samen met een teamgenoot een lijst van functies werkend moest krijgen. We verdeelden de taken onderling.
+<details>
+<summary>Trello Python eindopdracht</summary>
+
+![412-trello-python-eind-opdracht](https://github.com/user-attachments/assets/e74568c8-3182-4fb0-9827-e3752c9e7bb0)
+</details>
+
 
 **Taak (T)**
 Mijn verantwoordelijkheid was om een deel van de functies te implementeren. Al snel merkte ik dat mijn code, verdeeld over slechts 2 bestanden, rommelig en onoverzichtelijk werd.
@@ -104,8 +110,24 @@ Ik dacht na over hoe ik de code beter kon indelen en kwam uit op Atomic Design. 
 - **Molecules** -> functies die een of meerdere atoms bevatten met extra logica
 - **Organisms** -> async functies die als slash commands in een Telegram-chat worden uitgevoerd
 
+[refactor volgens atomic design](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/33)  
+<details>
+<summary>Python atomic refactor</summary>
+
+![412-python-atomic-refactor](https://github.com/user-attachments/assets/55e7518d-8692-4cb2-806c-6fd25b9bcebb)
+</details>
+
+
 **Resultaat (R)**
 De refactor resulteerde in een goed ingedeelde codebase die makkelijk leesbaar en schaalbaar is. Het was uiteindelijk een goede keuze om de code op deze manier te herstructureren.
+
+[code in github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/pythonTelegramBot)
+<details>
+<summary>Screenshot atomic design</summary>
+
+![412-screenshot-atomic-design](https://github.com/user-attachments/assets/390efc7e-d11a-4b8b-a012-b6cbb04103be)
+</details>
+
 
 **Reflectie (R)**
 Ik heb geleerd dat het loont om vooraf na te denken over de structuur van je code. De volgende keer zal ik vóór ik begin al bewuster nadenken over hoe ik mijn code overzichtelijk kan houden, in plaats van achteraf te refactoren.
@@ -126,8 +148,39 @@ Toen ik merkte dat ik dezelfde code meerdere keren nodig had, zoals een functie 
 **Actie (A)**
 Ik heb alle code in de vorm van functies geschreven die aangeroepen kunnen worden waar ze nodig zijn. Zo schreef ik bijvoorbeeld een functie om PowerShell command's uit te voeren, die ik uiteindelijk 7 keer hergebruikte in plaats van dezelfde code telkens te herhalen.
 
+[run powershell command functie](https://github.com/vsheo/Minor-AD-CS-blok-3/blob/6ae953a9fdb11a3d6a45e35f3e8f3aeaac124778/pythonTelegramBot/molecules.py#L159-L171)  
+<details>
+<summary>PowerShell functie</summary>
+
+![412-powershell-functie](https://github.com/user-attachments/assets/1eddb6bb-4891-4bbc-b6cb-5343972517b1)
+</details>
+
+<details>
+<summary>Functie gebruikt 1</summary>
+
+![412-functie-gebruikt-1](https://github.com/user-attachments/assets/7e9c5dc4-1991-4329-b267-fe5cca51934c)
+</details>
+
+<details>
+<summary>Functie gebruikt 2</summary>
+
+![412-functie-gebruikt-2](https://github.com/user-attachments/assets/5e7c7fca-3bb6-4f9c-af58-c2e0f9dbfc9a)
+</details>
+
+<details>
+<summary>Functie gebruikt 3</summary>
+
+![412-functie-gebruikt-3](https://github.com/user-attachments/assets/d27e0d01-679c-4142-b63b-68a902a12241)
+</details>
+
 **Resultaat (R)**
 Dit bleek erg handig toen ik later nieuwe features wilde toevoegen, omdat ik bestaande functies eenvoudig opnieuw kon gebruiken zonder code te dupliceren.
+
+<details>
+<summary>Functie die later gemaakt werd</summary>
+
+![412-functie-die-later-kwam](https://github.com/user-attachments/assets/b8927b71-55fd-408c-8ae6-95d3cc792454)
+</details>
 
 **Reflectie (R)**
 Tijdens dit project heb ik ingezien waarom het altijd handig is om met functies te werken, omdat je nooit weet of je die code op een later moment opnieuw nodig hebt.
