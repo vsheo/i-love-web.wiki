@@ -929,7 +929,7 @@ Ik heb geleerd dat het belangrijk is om het cybersecurity nieuws actief te blijv
 
 ### 4.5.2 Maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
 
-### Hoofdbewijslast: Nieuwe CSS features ontdekken en toepassen als accessibility feature
+#### Hoofdbewijslast: Nieuwe CSS features ontdekken en toepassen als accessibility feature
 <details>
 <summary>STARR</summary>
 
@@ -952,7 +952,7 @@ Ik merk dat ik nu moeilijkere concepten in CSS begin te begrijpen. Het verbaast 
 codepen expiriment:  
 [if() for color blindness](https://codepen.io/vrsh/pen/yyJPBea?editors=0100)  
 
-blogs over if() gelezen
+blogs over if() gelezen:  
 [Exploring what we can do with if()](https://css-tricks.com/poking-at-the-css-if-function-a-little-more-conditional-color-theming/)  
 [CSS @function + CSS if()](https://www.bram.us/2025/02/18/css-at-function-and-css-if/)  
 [css tricks blog - light and dark via if()](https://css-tricks.com/almanac/functions/l/light-dark/#light-dark-can-be-replicated-with-css-if-function)  
