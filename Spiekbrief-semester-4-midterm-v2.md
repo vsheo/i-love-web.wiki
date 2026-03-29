@@ -752,7 +752,96 @@ Ik heb geleerd hoe ik Figma moet gebruiken, maar er is nog veel dat ik niet weet
 
 ### 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
 
-[INCOMPLEET] Geen bewijsstuk beschikbaar voor deze indicator.
+#### CSS @function: verbetering op eerdere code
+<details>
+<summary>STARR</summary>
+
+**Situatie**  
+Ik had eerder een CSS color generator gemaakt waarbij de kleuren op de elementen afhankelijk zijn van classes die je in HTML meegeeft. Nadat ik CSS @function ontdekte, probeerde ik die toe te passen op wat ik al had en te onderzoeken of ik de code verder kon verbeteren.
+
+**Taak**  
+Ik wilde mijn color generator refactoren om deze met @function te laten werken. Ik wist vooraf dat het kon, maar ik wilde onderzoeken of dit de code kwaliteit kon verbeteren en of het mogelijk was om fallbacks te schrijven.
+
+**Actie**  
+Ik heb eerst getest of fallbacks mogelijk zijn voor @functions in een box-shadow (CodePen). Eerst keek ik verkeerd naar dit probleem: ik probeerde fallbacks voor kleuren in de functie zelf toe te voegen, in plaats van fallbacks voor de functie zelf.
+
+Daarna ben ik mijn oude code gaan verbeteren met functions. Gelijk zag ik dat de code met de function-variant veel beter leesbaar was.
+
+**Resultaat**  
+Ik ben erachter gekomen dat fallbacks voor functions mogelijk zijn: je schrijft de code zonder functions en voegt dan functions toe. Als je beide versies ondersteunt, resulteert dit in dubbele code.
+Ik heb mijn kleurenpalette wel kunnen verbeteren. De code met @functions is aanzienlijk beter leesbaar en onderhoudbaarder geworden.
+
+**Reflectie**  
+Dit was voor mijn code een grote stap vooruit. In mijn vorige project werkte de oude versie prima, maar na verloop van tijd vond ik het steeds lastig om naar de HTML te gaan om een kleur aan te passen. Met de function-variant hoeft dat niet meer. Echter, omdat @functions nog zo nieuw zijn, zijn ze op dit moment niet echt bruikbaar vanwege het ontbreken van fallbacks voor oudere browsers. Ik kan dit wel opvangen, maar dan moet ik dubbele code schrijven: een versie zonder functions en een versie met functions.
+
+Bewijs:  
+[@function - box shadow](https://codepen.io/vrsh/pen/jEravNv)  
+[color function - @function alternitive - clean](https://codepen.io/vrsh/pen/PwzEYvw)  
+[@function - light & dark mode](https://codepen.io/vrsh/pen/RNRLzBK)  
+[box-shadow blog](https://github.com/vsheo/i-love-web/wiki/@function-%E2%80%90-box-shadow)
+
+
+<details>
+<summary>Code verschillen</summary>
+
+**Oude versie:**
+```HTML
+<ul class="primary">
+```
+```CSS
+ul {
+	display: flex;
+	flex-direction: row;
+	gap: 1em;
+	list-style-type: none;
+
+	li:nth-of-type(2) div {
+		background-color: var(--dark-2);
+	}
+
+	li:nth-of-type(3) div {
+		background-color: var(--dark-1);
+	}
+
+	li:nth-of-type(4) div {
+		background-color: var(--color);
+		border: 1px solid red;
+	}
+
+	li:nth-of-type(5) div {
+		background-color: var(--light-1);
+	}
+
+	li:nth-of-type(6) div {
+		background-color: var(--light-2);
+		/* border: 1px solid; */
+	}
+}
+```
+
+**Probleem:** De kleur is afhankelijk van de HTML class, het is niet goed terug te zien in CSS als kleur je gebruikt. en er kan maar 1 kleur class staan per HTML element.
+
+**Nieuwe versie met CSS functions:**
+```HTML
+<article>
+	<h2>Color variations with @function</h2>
+	<img src="https://picsum.photos/200/200" alt="Dummy afbeelding">
+</article>
+```
+```CSS
+article {
+	border: 2px solid --lightest(var(--neutral));
+	box-shadow: 0 10px 50px --lighten(var(--primary));
+	/* 	background-color: --lightest(var(--secondary)); */
+	color: --darken(var(--secondary));
+}
+```
+
+**Voordeel:** In de nieuwe versie hoeven color classes niet meer toegevoegd te worden. Alles staat in CSS, waardoor de code beter leesbaar en onderhoudbaarder is geworden.
+
+</details>
+</details>
+
 
 ---
 
