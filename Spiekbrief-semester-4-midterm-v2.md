@@ -4,12 +4,12 @@
 
 ### 4.1.1 Richt projecten efficiënt en effectief in volgens de development-lifecycle en houdt rekening met de beschikbare tijd.
 
-#### Hoofdbewijslast: Arkaive project setup en documentatie
+#### Hoofdbewijslast: Arkaive project workflow en documentatie
 <details>
 <summary>STARR</summary>
 
 **Situatie**  
-Aan het begin van semester 2 startte ik een eigen project genaamd Arkaive. Omdat mijn aandacht voornamelijk bij mijn cybersecurity minor lag, besteedde ik weinig tijd aan dit project en werkte ik er onregelmatig aan.
+Aan het begin van semester 2 startte ik een eigen project genaamd Arkaive. Omdat mijn aandacht voornamelijk bij mijn cybersecurity minor lag, besteedde ik weinig tijd aan dit project en werkte ik er onregelmatig aan
 
 **Taak**  
 Ik wilde het project goed opzetten zodat ik, ondanks de onregelmatige aandacht, altijd snel weer kon oppakken waar ik gebleven was.
@@ -18,10 +18,9 @@ Ik wilde het project goed opzetten zodat ik, ondanks de onregelmatige aandacht, 
 Ik heb een projectboard opgezet en issue templates aangemaakt met bijbehorende documentatie over waarvoor elke template gebruikt wordt. Daarnaast heb ik de issues geprioriteerd: eerst fonts en kleuren kiezen, daarna designs maken, vervolgens de database opzetten en tot slot API endpoints aanmaken zodat frontend en backend met elkaar kunnen communiceren.
 
 **Resultaat**  
-Door het projectboard en de documentatie goed op te zetten kon ik makkelijk terugvinden wat mijn ideeën waren en hoe ik te werk moest gaan. Hoewel ik door de lange tussenpozen soms vergat welke issue template ik nodig had of wat mijn ideeën waren, zorgde de documentatie ervoor dat ik nieuwe issues consistent kon aanmaken op dezelfde manier als voorheen.
+Door het projectboard en de documentatie goed op te zetten kon ik makkelijk terugvinden wat mijn ideeën waren en hoe ik te werk moest gaan. Hoewel ik door de lange tussenpozen soms vergat welke issue template ik nodig had of wat mijn ideeën waren, zorgde de documentatie ervoor dat ik nieuwe issues consistent kon aanmaken op dezelfde manier als voorheen
 
 Bewijs:
-- [Projectboard blog](https://github.com/vsheo/i-love-web/wiki/Project-Board-Workflow)
 - [issue templates documentatie](https://github.com/vsheo/Arkaive/blob/main/docs/workflow/issue-templates.md)
 - [issue templates](https://github.com/vsheo/Arkaive/tree/main/.github/ISSUE_TEMPLATE)
 
@@ -835,6 +834,9 @@ Ik zocht uit wat elk veld in GitHub issues deed, zoals priority met de MoSCoW me
 ![452-arkaive-projectboard](https://github.com/user-attachments/assets/5c9f1e5b-10b4-46e7-b2c7-cb64ba706bdc)
 </details>
 
+**Resultaat (R)**  
+Ik heb een goed opgezet projectboard waarmee ik gestructureerd kan werken. Issues worden automatisch in de juiste kolom geplaatst en ik kan per sprint bijhouden wat er gedaan is via iteraties. Daarnaast heb ik een blog geschreven waarin ik mijn aanpak voor het opzetten van een projectboard deel met medestudenten.
+
 [Project Board Workflow blog](https://github.com/vsheo/i-love-web/wiki/Project-Board-Workflow) die ik heb gedeelt in teams
 
 <details>
@@ -842,9 +844,6 @@ Ik zocht uit wat elk veld in GitHub issues deed, zoals priority met de MoSCoW me
 
 ![452-projectboard-blog](https://github.com/user-attachments/assets/9751ae23-5ea2-4cb6-8885-ae2cb1599866)
 </details>
-
-**Resultaat (R)**  
-Ik heb een goed opgezet projectboard waarmee ik gestructureerd kan werken. Issues worden automatisch in de juiste kolom geplaatst en ik kan per sprint bijhouden wat er gedaan is via iteraties.
 
 **Reflectie (R)**  
 Ik heb geleerd dat het loont om vooraf te investeren in een goede projectboard opzet. Door eerdere ervaringen bij Designing for Recognition wist ik al wat ik wilde verbeteren, en door dit gelijk toe te passen hoefde ik er later niet meer over na te denken.
