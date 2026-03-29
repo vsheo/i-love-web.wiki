@@ -841,6 +841,28 @@ article {
 </details>
 </details>
 
+#### Python telegram API
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**  
+Tijdens mijn cybersecurity minor kreeg ik een eindopdracht om virus te schrijven. De code moest via een Telegram bot aangeroepen kunnen worden en uitvoeren op de computer van het slachtoffer.
+
+**Taak (T)**  
+Mijn eerste doel was om de Telegram bot op te zetten, omdat deze de basis vormde waarop alle andere features (zoals webcam, screenshots en keylogging) gebouwd zouden worden.
+
+**Actie (A)**  
+Ik zocht eerst uit of ik de Discord of Telegram API moest gebruiken en koos voor Telegram omdat het makkelijker op te zetten was. Via de officiële documentatie en een blog vond ik een werkend voorbeeld dat ik eerst overnam om te controleren of het werkte. Daarna heb ik de code verbeterd door weg te halen wat ik niet nodig had en de code op te splitsen in main.py en functions.py. Daarnaast zette ik een virtual environment op en gebruikte ik een .env bestand om de API token veilig te houden.
+
+**Resultaat (R)**  
+Ik had een werkende Telegram bot die als basis diende voor alle features die we in de weken erna toevoegden. De opzet werd afgetekend met een voldoende.
+
+**Reflectie (R)**  
+Ik heb geleerd dat het handig is om eerst een werkend voorbeeld over te nemen en dat daarna stap voor stap te verbeteren. Daarnaast leerde ik dat het opzetten van een goede projectstructuur (venv, .env, code opsplitsen) vanaf het begin veel tijd bespaart als het project later groeit.
+
+[issue waar ik hieraan heb gewerkt](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/21)
+</details>
+
 
 ---
 
