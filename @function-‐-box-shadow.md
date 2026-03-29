@@ -1,7 +1,7 @@
 # @function - box shadow
 
 ## First Impressions
-
+ 
 I was experimenting with the new `@function` rule in CSS and realized it's a perfect tool for creating consistent box shadows. I created a simple function that accepts a color and transforms it into a shadow definition:
 
 ```CSS
