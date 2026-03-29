@@ -789,6 +789,10 @@ Ik heb meer geleerd over het opzetten van databases en het schrijven van een eig
 Ik heb geleerd dat full stack development veel omvat en dat het waardevol is om te weten wat er achter de schermen gebeurt, ook als je je later specialiseert als frontender. Door dit zelf uit te proberen heb ik een beter beeld gekregen van mijn eigen interesses en sterktes.
 </details>
 
+---
+iets over frontend op de hoogte blijven aanhalen
+---
+
 #### Aanvullend bewijs: Wekelijkse voorbereiding Weekly Hack presentaties
 <details>
 <summary>STARR</summary>
