@@ -297,7 +297,7 @@ Tijdens mijn cybersecurity minor kreeg ik wekelijks een risicomanagement opdrach
 Omdat Muazma naast cybersecurity ook HRM studeert, had ze soms na de maandagles nog een les voor haar andere studie. Ik probeerde in dat geval samen met haar een moment in te plannen waarop we aan de opdracht konden werken.
 
 **Actie (A)**  
-De eerste twee weken probeerde ik de opdrachten thuis zelf te maken en daarna te vergelijken met Muazma. Ik merkte echter dat ik hierdoor veel over het hoofd zag omdat ik toen nog weinig wist van cybersecurity, waardoor ik dubbel werk deed. Daarna kozen we ervoor om op woensdag, een dag waarop we meestal allebei vrij waren, samen naar school te komen en in het Wibauthuis te werken. Zo kon ik Muazma vragen of ik de goede richting op ging voordat ik ergens mee begon.
+De eerste twee weken probeerde ik de opdrachten thuis zelf te maken en deze daarna op woensdag te vergelijken met Muazma, onze vaste dag om samen naar school te komen en in het Wibauthuis te werken. Tijdens het vergelijken merkte ik echter dat ik veel over het hoofd zag omdat ik toen nog weinig wist van cybersecurity, waardoor ik dubbel werk deed. Daarna besloot ik om de opdrachten niet meer thuis voor te bereiden, maar direct samen met Muazma te maken. Zo kon ik haar vragen of ik de goede richting op ging voordat ik ergens mee begon.
 
 **Resultaat (R)**  
 We hebben alle wekelijkse deadlines gehaald. Door samen te werken in plaats van apart zag ik meer risico's in het casusdocument en voorkwam ik dubbel werk.
@@ -317,7 +317,7 @@ We hebben alle wekelijkse deadlines gehaald. Door samen te werken in plaats van 
 </details>
 
 **Reflectie (R)**  
-Ik heb geleerd dat risicomanagement een belangrijk onderdeel is van cybersecurity in het werkveld, maar dat mijn interesse vooral ligt bij het technische gedeelte zoals security testen. Het documenteren van risico's, toetsen aan wetgeving en management overtuigen van aanpassingen spreekt me minder aan. Dit heeft me geholpen een duidelijker beeld te krijgen van de richting waarin ik me verder wil ontwikkelen.
+Ik heb geleerd dat risicomanagement een belangrijk onderdeel is van cybersecurity in het werkveld, maar dat mijn interesse vooral ligt bij het technische gedeelte zoals security testen. Het documenteren van risico's, toetsen aan wetgeving en management overtuigen van aanpassingen spreekt me minder aan. Dit heeft me geholpen een duidelijker beeld te krijgen van de richting waarin ik me verder wil ontwikkelen. Bij dit opdracht heeft Muazma me meer kunnen helpen omdat zij als cybersecurity student hier al meer kennis over had. Ik denk dat ik deze opdracht zonder haar niet had kunnen afmaken.
 
 [eindraport in portflow](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=6606&type=lti&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-1581090&srcou=6606&launchFramed=1&framedName=Portflow)  
 [risicomanagement files op github](https://github.com/vsheo/Minor-AD-CS-blok-3/tree/main/risicomanagement)  
@@ -539,16 +539,16 @@ Ik heb geleerd dat koppelingen tussen tabellen standaard via één foreign key v
 Tijdens mijn cybersecurity minor was er wekelijks een "Weekly Hack" waarbij iedereen een PowerPoint presentatie moest voorbereiden. Op maandag werd willekeurig gekozen wie er die week mocht presenteren. Het publiek bestond uit medestudenten en docenten cybersecurity.
 
 **Taak (T)**  
-De opdracht was om elke week een presentatie voorbereid te hebben. Ik zocht bewust een onderwerp dat voor mij persoonlijk ook interessant was.
+De opdracht was om elke week een presentatie voorbereid te hebben. Omdat het onderwerp vrij te kiezen was, zocht ik bewust iets dat aansloot bij mijn eigen studie FDND en mij persoonlijk ook interesseerde.
 
 **Actie (A)**  
-Ik vond het onderwerp op security.nl: Firefox 148 met de nieuwe Sanitizer API en opties om AI-functies uit te zetten. De Sanitizer API biedt betere bescherming tegen XSS-aanvallen, wat directe relevantie heeft voor cybersecurity. De AI killswitch geeft gebruikers de mogelijkheid om AI-functies in de browser uit te zetten. Om me goed voor te bereiden maakte ik een speaker notes bestand met per slide de punten en tekst die ik moest aanhalen, zodat ik de presentatie goed kon structureren en niet vergat wat ik wilde zeggen.
+Ik vond het onderwerp op security.nl: Firefox 148 met de nieuwe Sanitizer API en opties om AI-functies uit te zetten. De Sanitizer API biedt betere bescherming tegen XSS aanvallen, wat directe relevantie heeft voor cybersecurity. De AI killswitch geeft gebruikers de mogelijkheid om AI functies in de browser uit te zetten. Om me goed voor te bereiden maakte ik een speaker notes bestand met per slide de punten en tekst die ik moest aanhalen, zodat ik de presentatie goed kon structureren en niet vergat wat ik wilde zeggen.
 
 **Resultaat (R)**  
-De presentatie verliep goed. De docenten vonden het een passend onderwerp voor mijn studie FDND, omdat het raakvlakken had met zowel cybersecurity als frontend development.
+De presentatie verliep goed. De docenten vonden het een passend onderwerp voor mijn studie FDND, omdat het raakvlakken had met zowel cybersecurity als frontend development. Tijdens de presentatie kreeg ik ook een vraag van een medestudent of de Sanitizer API open source was en of hij die ook kon gebruiken. Ik gaf aan dat ik niet zeker wist of het open source was, maar dat ik wel documentatie had gevonden over het gebruik ervan. Vervolgens liet ik de officiële documentatie zien waarin staat hoe de API gebruikt kan worden.
 
 **Reflectie (R)**  
-Ik heb geleerd hoe ik relevante onderwerpen kan opzoeken, een PowerPoint presentatie kan opbouwen en me kan voorbereiden met speaker notes. De volgende keer zal ik dezelfde aanpak hanteren, omdat de speaker notes me hielpen om gestructureerd te presenteren.
+Ik heb geleerd hoe ik relevante onderwerpen kan opzoeken, een PowerPoint presentatie kan opbouwen en me kan voorbereiden met speaker notes. De volgende keer zal ik dezelfde aanpak hanteren, omdat de speaker notes me hielpen om gestructureerd te presenteren. Wel zal ik, de volgende keer, tijdens de voorbereiding meer nadenken over mogelijke vragen die gesteld kunnen worden, zodat ik daar beter op voorbereid ben.
 </details>
 
 [github issue waar ik weekly hacks heb bijgehouden](https://github.com/vsheo/Minor-AD-CS-blok-3/issues/23)  
@@ -741,7 +741,7 @@ Ik begon met schetsen op papier, daarna maakte ik lofi's en wireframes in Figma 
 </details>
 
 **Resultaat (R)**  
-De uiteindelijke designs zien er veel beter uit dan voorheen. Ze zijn ook goed opgebouwd, waardoor ik ze makkelijk kan aanpassen en verschillende prototypes kan testen. Ik kan nu Figma gebruiken, maar ik merk dat ik moeite heb met het bedenken van ideeën en layouts voor het designen zelf en het zichtbaar maken van ideeën in designs.
+De uiteindelijke designs zien er veel beter uit dan designs die ik voor eerdere websites heb gemaakt. Ze zijn ook goed opgebouwd, waardoor ik ze makkelijk kan aanpassen en verschillende prototypes kan testen. Ik kan nu Figma gebruiken, maar ik merk dat ik moeite heb met het bedenken van ideeën en layouts voor het designen zelf en het zichtbaar maken van ideeën in designs.
 
 **Reflectie (R)**  
 Ik heb geleerd hoe ik Figma moet gebruiken, maar er is nog veel dat ik niet weet. Ik heb nu wel een goede basis om verder op te bouwen. Voortaan zal ik Figma regelmatiger gebruiken om mijn skils verder uit te bouwen en meer functionaliteiten ontdekken.
