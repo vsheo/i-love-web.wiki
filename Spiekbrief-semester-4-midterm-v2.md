@@ -929,7 +929,37 @@ Ik heb geleerd dat het belangrijk is om het cybersecurity nieuws actief te blijv
 
 ### 4.5.2 Maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
 
-#### Hoofdbewijslast: Project board opzetten voor Arkaive
+### Hoofdbewijslast: Nieuwe CSS features ontdekken en toepassen als accessibility feature
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**  
+Tijdens het verdiepen in CSS functions kwam ik terecht op `if()` in CSS, een nieuwe functie die bijna een jaar bestaat. Ik zag gelijk dat dit goed zou kunnen samenwerken met `@function` en zocht hier meer over op.
+
+**Taak (T)**  
+Ik wilde begrijpen wat de mogelijkheden waren van deze nieuwe CSS features en onderzoeken of ik ze kon toepassen in mijn eigen project, Arkaive.
+
+**Actie (A)**  
+Ik kwam terecht bij een artikel van Bram.us waarin hij `if()` gebruikte om het light/dark mode systeem van CSS uit te breiden. Standaard werkt `prefers-color-scheme` alleen voor kleuren, maar hij liet zien hoe je met `if()` ook andere CSS properties zoals `line-height` kunt laten meeveranderen. Ik heb dit nagemaakt in een CodePen om te begrijpen hoe het werkt.  
+Omdat ik voor Arkaive al op zoek was naar een manier om meerdere kleurenpaletten te gebruiken, zag ik hierin een mogelijkheid. Uiteindelijk heb ik dit verder uitgewerkt tot een accessibility feature waarbij gebruikers het kleurenpalet kunnen aanpassen op basis van hun type kleurenblindheid.
+
+**Resultaat (R)**  
+Ik heb een werkende accessibility feature die gebruikers de mogelijkheid geeft om het kleurenpalet aan te passen aan hun type kleurenblindheid, gebouwd met nieuwe CSS features die ik zal proberen toe te passen in mijn Arkaive project.
+
+**Reflectie (R)**  
+Ik merk dat ik nu moeilijkere concepten in CSS begin te begrijpen. Het verbaast me hoe mensen dit kunnen bereiken met CSS, en het motiveert me om mezelf verder te verdiepen in deze manier van CSS schrijven. Ik ben nu bezig met hele nieuwe CSS features, waarvoor het moeilijk is om fallbacks te bedenken. 
+
+codepen expiriment:  
+[if() for color blindness](https://codepen.io/vrsh/pen/yyJPBea?editors=0100)  
+
+blogs over if() gelezen
+[Exploring what we can do with if()](https://css-tricks.com/poking-at-the-css-if-function-a-little-more-conditional-color-theming/)  
+[CSS @function + CSS if()](https://www.bram.us/2025/02/18/css-at-function-and-css-if/)  
+[css tricks blog - light and dark via if()](https://css-tricks.com/almanac/functions/l/light-dark/#light-dark-can-be-replicated-with-css-if-function)  
+
+</details>
+
+#### aanvullend bewijslast: Project board opzetten voor Arkaive
 <details>
 <summary>STARR</summary>
 
