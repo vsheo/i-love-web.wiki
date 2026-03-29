@@ -911,3 +911,10 @@ project repo's:
 - [Arkaive-FastAPI](https://github.com/vsheo/Arkaive-FastAPI)
 - [Supabase](https://supabase.com/dashboard/project/rkzefstpbxaxgnowfiqy)
 </details>
+
+
+Wat ik denk dat mij op dit apart zet van de andere studenten, is dat ik nu al bezig ben met wat ik na deze opleiding wil gaan doen en in welk gebied ik mezelf verder wil verdiepen. Tijdens mijn cybersecurity minor leerde ik weer werken met Python en Docker, en leerde ik over netwerken. Toen begon ik na te denken over wat ik eigenlijk nog miste om full stack developer te worden, en gaandeweg viel me op dat het minder ver weg was dan ik altijd had gedacht.
+
+Dat was het moment waarop ik besloot mijn eigen project Arkaive uit te breiden naar een website die ik helemaal zelf zou inrichten en opzetten: zelf een database maken, API's schrijven, de frontend bouwen en Docker gebruiken om het hosten makkelijker te maken, en alles wat ik nog erbij zal komen. In plaats van alles tegelijk te verdiepen, zette ik zelfstandig gerichte stappen. Mijn doel was om eerst het minimum van al deze onderdelen te beheersen en iets werkends te creëren. Ik leerde een database op te zetten en een eigen API te bouwen om data naar de frontend te sturen. Tijdens mijn minor leerde ik over netwerken, die ik straks kan toepassen om een eigen server (een Raspberry Pi) met het internet te verbinden.
+
+Door dit project ontdekte ik dat full stack developer minder overweldigend wordt zodra je het opknipt in kleine stukken en per onderdeel eerst het minimum leert. Hoewel ik besef dat een full stack developer veel skills moet beheersen, heb ik op dit moment alleen vertrouwen in mijn frontend skills. Door mijn Arkaive project wil ik meer vertrouwen opbouwen in mijn backend skills om uiteindelijk als full stack developer te kunnen werken.
