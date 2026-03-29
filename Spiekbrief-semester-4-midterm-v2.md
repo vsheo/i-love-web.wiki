@@ -777,7 +777,6 @@ Dit was voor mijn code een grote stap vooruit. In mijn vorige project werkte de 
 Bewijs:  
 [@function - box shadow](https://codepen.io/vrsh/pen/jEravNv)  
 [color function - @function alternitive - clean](https://codepen.io/vrsh/pen/PwzEYvw)  
-[@function - light & dark mode](https://codepen.io/vrsh/pen/RNRLzBK)  
 [box-shadow blog](https://github.com/vsheo/i-love-web/wiki/@function-%E2%80%90-box-shadow)
 
 
