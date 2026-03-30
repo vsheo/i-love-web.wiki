@@ -870,65 +870,6 @@ Ik heb geleerd dat het handig is om eerst een werkend voorbeeld over te nemen en
 
 ### 4.5.1 Blijft op de hoogte van internationale ontwikkelingen in het vakgebied, omarmt verandering en maakt zelfstandig keuzes over eigen ontwikkeling.
 
-#### Hoofdbewijslast: Full stack development uitproberen met Arkaive
-<details>
-<summary>STARR</summary>
-
-**Situatie (S)**  
-Voor mijn eigen project Arkaive besloot ik alles zelf te doen om te ervaren hoe het is om een full stack developer te zijn.
-
-**Taak (T)**  
-Ik wilde meer leren over wat een full stack developer allemaal moet kunnen doen, door het zelf uit te proberen in plaats van alleen theorie te lezen.
-
-**Actie (A)**  
-Ik heb zelf een database opgezet in Supabase, een custom API geschreven in FastAPI en zelf designs gemaakt in Figma. Daarnaast ben ik van plan om DevOps uit te proberen met Docker en Kubernetes, met als doel alles zelf te hosten op een Raspberry Pi.
-
-[sveltekit repo opgzet](https://github.com/vsheo/Arkaive/issues/3)
-
-[Supabase opgezet](https://github.com/vsheo/Arkaive/issues/21)
-
-[FastAPI repo opgezet](https://github.com/vsheo/Arkaive-FastAPI/issues/1)
-
-[figma file](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
-
-
-**Resultaat (R)**  
-Ik heb meer geleerd over het opzetten van databases en het schrijven van een eigen API. Daarnaast heb ik ontdekt dat ik later in het werkveld liever als frontender wil werken, omdat er zoveel is dat een full stack developer moet kennen. In een werkomgeving wil ik bezig zijn met dingen waarvan ik vertrouw dat ik ze goed kan uitvoeren. In persoonlijke projecten wil ik echter wel doorgaan met het maken van full stack websites en apps.
-
-**Reflectie (R)**  
-Ik heb geleerd dat full stack development veel omvat en dat het waardevol is om te weten wat er achter de schermen gebeurt, ook als je je later specialiseert als frontender. Door dit zelf uit te proberen heb ik een beter beeld gekregen van mijn eigen interesses en sterktes.
-</details>
-
----
-iets over frontend op de hoogte blijven aanhalen
----
-
-#### Aanvullend bewijs: Wekelijkse voorbereiding Weekly Hack presentaties
-<details>
-<summary>STARR</summary>
-
-**Situatie (S)**  
-Tijdens mijn cybersecurity minor was er wekelijks een "Weekly Hack" waarbij iedereen een presentatie moest voorbereiden. Op maandag werd willekeurig gekozen wie er die week mocht presenteren.
-
-**Taak (T)**  
-De opdracht was om elke week een presentatie voorbereid te hebben over een actueel cybersecurity onderwerp.
-
-**Actie (A)**  
-Ik zocht wekelijks een recent onderwerp op security.nl, zocht daar meer informatie over op en verwerkte dit in een presentatie. Deze weken werd ik niet gekozen om te presenteren, maar ik had de presentaties wel voorbereid.
-
-**Resultaat (R)**  
-Door wekelijks een onderwerp uit te zoeken leerde ik meer over cybersecurity aanvallen en bleef ik op de hoogte van actuele kwetsbaarheden.
-
-**Reflectie (R)**  
-Ik heb geleerd dat het belangrijk is om het cybersecurity nieuws actief te blijven volgen. Als er een kwetsbaarheid ontdekt wordt in een systeem of tool die je gebruikt, ben je dan direct op de hoogte en kun je snel actie ondernemen. 
-
-[INCOMPLEET] weekly hacks pdfs ook hier uploaden
-</details>
-
----
-
-### 4.5.2 Maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
-
 #### Hoofdbewijslast: Nieuwe CSS features ontdekken en toepassen als accessibility feature
 <details>
 <summary>STARR</summary>
@@ -959,7 +900,62 @@ blogs over if() gelezen:
 
 </details>
 
-#### aanvullend bewijslast: Project board opzetten voor Arkaive
+#### Aanvullend bewijs: Full stack development uitproberen met Arkaive
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**  
+Voor mijn eigen project Arkaive besloot ik alles zelf te doen om te ervaren hoe het is om een full stack developer te zijn.
+
+**Taak (T)**  
+Ik wilde meer leren over wat een full stack developer allemaal moet kunnen doen, door het zelf uit te proberen in plaats van alleen theorie te lezen.
+
+**Actie (A)**  
+Ik heb zelf een database opgezet in Supabase, een custom API geschreven in FastAPI en zelf designs gemaakt in Figma. Daarnaast ben ik van plan om DevOps uit te proberen met Docker en Kubernetes, met als doel alles zelf te hosten op een Raspberry Pi.
+
+[sveltekit repo opgzet](https://github.com/vsheo/Arkaive/issues/3)
+
+[Supabase opgezet](https://github.com/vsheo/Arkaive/issues/21)
+
+[FastAPI repo opgezet](https://github.com/vsheo/Arkaive-FastAPI/issues/1)
+
+[figma file](https://www.figma.com/design/qY60q86fxdFeRO5ZMdGyJt/Designs?node-id=0-1&t=3YxWAFeNNKYVjEm6-1)
+
+
+**Resultaat (R)**  
+Ik heb meer geleerd over het opzetten van databases en het schrijven van een eigen API. Daarnaast heb ik ontdekt dat ik later in het werkveld liever als frontender wil werken, omdat er zoveel is dat een full stack developer moet kennen. In een werkomgeving wil ik bezig zijn met dingen waarvan ik vertrouw dat ik ze goed kan uitvoeren. In persoonlijke projecten wil ik echter wel doorgaan met het maken van full stack websites en apps.
+
+**Reflectie (R)**  
+Ik heb geleerd dat full stack development veel omvat en dat het waardevol is om te weten wat er achter de schermen gebeurt, ook als je je later specialiseert als frontender. Door dit zelf uit te proberen heb ik een beter beeld gekregen van mijn eigen interesses en sterktes.
+</details>
+
+#### Aanvullend bewijs: Wekelijkse voorbereiding Weekly Hack presentaties
+<details>
+<summary>STARR</summary>
+
+**Situatie (S)**  
+Tijdens mijn cybersecurity minor was er wekelijks een "Weekly Hack" waarbij iedereen een presentatie moest voorbereiden. Op maandag werd willekeurig gekozen wie er die week mocht presenteren.
+
+**Taak (T)**  
+De opdracht was om elke week een presentatie voorbereid te hebben over een actueel cybersecurity onderwerp.
+
+**Actie (A)**  
+Ik zocht wekelijks een recent onderwerp op security.nl, zocht daar meer informatie over op en verwerkte dit in een presentatie. Deze weken werd ik niet gekozen om te presenteren, maar ik had de presentaties wel voorbereid.
+
+**Resultaat (R)**  
+Door wekelijks een onderwerp uit te zoeken leerde ik meer over cybersecurity aanvallen en bleef ik op de hoogte van actuele kwetsbaarheden.
+
+**Reflectie (R)**  
+Ik heb geleerd dat het belangrijk is om het cybersecurity nieuws actief te blijven volgen. Als er een kwetsbaarheid ontdekt wordt in een systeem of tool die je gebruikt, ben je dan direct op de hoogte en kun je snel actie ondernemen. 
+
+[INCOMPLEET] weekly hacks pdfs ook hier uploaden
+</details>
+
+---
+
+### 4.5.2 Maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
+
+#### Hoofdbewijslast: Project board opzetten voor Arkaive
 <details>
 <summary>STARR</summary>
 
