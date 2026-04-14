@@ -48,43 +48,43 @@
 
 ## Week 5
 
-- sprint 20 ‐ ch21 ‐ 11 05
-- sprint 20 ‐ ch22 ‐ 12 05
-- sprint 20 ‐ ch23 ‐ 13 05
-- sprint 20 ‐ ch24 ‐ 14 05
-- sprint 20 ‐ ch25 ‐ 15 05
+- [sprint 20 ‐ ch21 ‐ 11 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch21-%E2%80%90-11-05)
+- [sprint 20 ‐ ch22 ‐ 12 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch22-%E2%80%90-12-05)
+- [sprint 20 ‐ ch23 ‐ 13 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch23-%E2%80%90-13-05)
+- [sprint 20 ‐ ch24 ‐ 14 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch24-%E2%80%90-14-05)
+- [sprint 20 ‐ ch25 ‐ 15 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch25-%E2%80%90-15-05)
 
 ## Week 6
 
-- sprint 20 ‐ ch26 ‐ 18 05
-- sprint 20 ‐ ch27 ‐ 19 05
-- sprint 20 ‐ ch28 ‐ 20 05
-- sprint 20 ‐ ch29 ‐ 21 05
-- sprint 20 ‐ ch30 ‐ 22 05
+- [sprint 20 ‐ ch26 ‐ 18 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch26-%E2%80%90-18-05)
+- [sprint 20 ‐ ch27 ‐ 19 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch27-%E2%80%90-19-05)
+- [sprint 20 ‐ ch28 ‐ 20 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch28-%E2%80%90-20-05)
+- [sprint 20 ‐ ch29 ‐ 21 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch29-%E2%80%90-21-05)
+- [sprint 20 ‐ ch30 ‐ 22 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch30-%E2%80%90-22-05)
 
 ## Week 7
 
-- sprint 20 ‐ ch31 ‐ 25 05
-- sprint 20 ‐ ch32 ‐ 26 05
-- sprint 20 ‐ ch33 ‐ 27 05
-- sprint 20 ‐ ch34 ‐ 28 05
-- sprint 20 ‐ ch35 ‐ 29 05
+- [sprint 20 ‐ ch31 ‐ 25 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch31-%E2%80%90-25-05)
+- [sprint 20 ‐ ch32 ‐ 26 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch32-%E2%80%90-26-05)
+- [sprint 20 ‐ ch33 ‐ 27 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch33-%E2%80%90-27-05)
+- [sprint 20 ‐ ch34 ‐ 28 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch34-%E2%80%90-28-05)
+- [sprint 20 ‐ ch35 ‐ 29 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch35-%E2%80%90-29-05)
 
 ## Week 8
 
-- sprint 20 ‐ ch36 ‐ 01 06
-- sprint 20 ‐ ch37 ‐ 02 06
-- sprint 20 ‐ ch38 ‐ 03 06
-- sprint 20 ‐ ch39 ‐ 04 06
-- sprint 20 ‐ ch40 ‐ 05 06
+- [sprint 20 ‐ ch36 ‐ 01 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch36-%E2%80%90-01-06)
+- [sprint 20 ‐ ch37 ‐ 02 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch37-%E2%80%90-02-06)
+- [sprint 20 ‐ ch38 ‐ 03 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch38-%E2%80%90-03-06)
+- [sprint 20 ‐ ch39 ‐ 04 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch39-%E2%80%90-04-06)
+- [sprint 20 ‐ ch40 ‐ 05 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch40-%E2%80%90-05-06)
 
 ## Week 9
 
-- sprint 20 ‐ ch41 ‐ 08 06
-- sprint 20 ‐ ch42 ‐ 09 06
-- sprint 20 ‐ ch43 ‐ 10 06
-- sprint 20 ‐ ch44 ‐ 11 06
-- sprint 20 ‐ ch45 ‐ 12 06
+- [sprint 20 ‐ ch41 ‐ 08 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch41-%E2%80%90-08-06)
+- [sprint 20 ‐ ch42 ‐ 09 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch42-%E2%80%90-09-06)
+- [sprint 20 ‐ ch43 ‐ 10 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch43-%E2%80%90-10-06)
+- [sprint 20 ‐ ch44 ‐ 11 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch44-%E2%80%90-11-06)
+- [sprint 20 ‐ ch45 ‐ 12 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch45-%E2%80%90-12-06)
 
 
 
