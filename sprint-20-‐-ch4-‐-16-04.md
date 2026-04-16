@@ -10,3 +10,7 @@ bespreken:
 - Of eerst verder gaan met wat de opdrachtgever nog wil toevoegen aan de website en daarna alles in één keer verbeteren en klaar maken voor een soft launch.
 
 Misschien kunnen we met Sidney in een call alle frontend-issues doornemen en deze netjes in de backlog toevoegen en uitschrijven, zodat degene die het oppakt precies weet wat hij of zij moet doen
+
+[design system file gemaakt](https://docs.google.com/document/d/1jHTMuGEUtjaJFxBmaFEcumMiy0w1ZdTMJsASfCEYqBE/edit?tab=t.1fhq66iedfl0), met links naar FDND repo's om CMDér te helpen
+
+---
