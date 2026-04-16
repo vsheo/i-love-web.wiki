@@ -6,7 +6,7 @@ daily stand up
 ---
 
 ik heb extra paginas gevonden, login screen en de admin pannel met meerdere pagina's. de gelukken waren de meeste admin paginas hetzelfde.  
-het is mij en Sidney gelukt om alle paginas getest te hebben vandaag, in de Issue hebben we samenvatting gemaakt van wat allemaal verbeterd moet worden.  
+het is mij en Sidney gelukt om alle paginas getest te hebben vandaag, in de Issue hebben we [samenvatting gemaakt van wat allemaal verbeterd moet worden](https://github.com/fdnd-agency/adconnect/issues/481).  
 morgen bespreken we met het team hoe we verder gaan.
 
 ---
