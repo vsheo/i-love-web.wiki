@@ -29,6 +29,8 @@ ook hebben we besloten om het project board op te schonen en beter in te richten
 
 </details>
 
+we kaan de extra kolom mischien laten voor de backenders
+
 
 
 
