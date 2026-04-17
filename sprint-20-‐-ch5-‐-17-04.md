@@ -11,7 +11,13 @@ Daily standup
 - CMD gaan een design system maken, daarmee waren ze als bezeig en gaan daarmee verder
   - het is besloten dan beide CMD'ers samen werken aan beide projecten
 
+ook hebben we besloten om het project board op te schonen en beter in te richten. voorheen waren alleen de backendersd hierin bezig dus het is vooral op hun werk gericht.  
+ik heb aan besloten om dit netter op te sletten volgens de FDND richtlijnen:
+
+
 
 ---
+
+
 
 
