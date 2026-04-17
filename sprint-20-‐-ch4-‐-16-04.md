@@ -28,3 +28,5 @@ we hebben besproken om morgen beter te plannen en projectboard inrichten, zodat 
 backenders hadden een afspraak / waren er niet bij de meeting.
 
 ---
+
+begonnen met screenreader verbeteren op de hele website, ik heb vandaag 5 paginas kunnen afmaken: [issue 500](https://github.com/fdnd-agency/adconnect/issues/500)
