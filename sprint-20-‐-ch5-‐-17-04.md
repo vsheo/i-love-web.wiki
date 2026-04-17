@@ -12,11 +12,16 @@ Daily standup
   - het is besloten dan beide CMD'ers samen werken aan beide projecten
 
 ook hebben we besloten om het project board op te schonen en beter in te richten. voorheen waren alleen de backendersd hierin bezig dus het is vooral op hun werk gericht.  
-ik heb aan besloten om dit netter op te sletten volgens de FDND richtlijnen:
+<details>
+<summary>ik heb aan besloten om dit netter op te sletten volgens de FDND richtlijnen:  </summary>
 
+![projectboard-richtlijnen](https://github.com/user-attachments/assets/1f5438c2-8a97-401a-aa30-859f89209c70)
+
+</details>
 
 
 ---
+
 
 
 
