@@ -1,1 +1,17 @@
-sprint 20 ‐ ch5 ‐ 17 04
+Daily standup
+- ik heb samen met sidney alle problemen [samengevat](https://github.com/fdnd-agency/adconnect/issues/481#issuecomment-4258349955) we hebben besloten dat elke nummer een eigen issue wordt, ik ben begonnen met screenreader verbeteren
+- ik heb geen problemen, 
+- vandaag ga ik verder met screenreader improvements
+
+---
+
+- Met team besproken, backenders zeggen dat hun code geteste en ook al refactored is, dat is goed.  
+- voor frontend hebben we besloten om eerst wat we hebben, bij RAPPE tests, te verbeteren en daarna doorgaan met features die de opdrachtgever wilt.  
+- we hebben ook besloten om komende sprint de opdrachtgever op de hoogte te brengen: dat de verbeteringen best wel wat tijd zal nemen, ik schat in dat het 2 sprints wordt, maar om veilig te zijn zullen we 3 sprints zeggen.
+- CMD gaan een design system maken, daarmee waren ze als bezeig en gaan daarmee verder
+  - het is besloten dan beide CMD'ers samen werken aan beide projecten
+
+
+---
+
+
