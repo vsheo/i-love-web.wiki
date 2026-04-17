@@ -19,6 +19,18 @@ ook hebben we besloten om het project board op te schonen en beter in te richten
 
 </details>
 
+<details>
+<summary>projectboard before</summary>
+
+![projectboard-before](https://github.com/user-attachments/assets/a692603c-701f-46b7-8a05-d174dfec9925)
+
+![projectboard-before](https://github.com/user-attachments/assets/26b5eb09-69b3-4006-8b7b-8af1838fb18b)
+![projectboard-before](https://github.com/user-attachments/assets/cefc451b-cfb9-40ea-bb64-222de787ee45)
+
+</details>
+
+
+
 
 ---
 
