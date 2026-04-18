@@ -1,3 +1,5 @@
+[inhoudsopgave sprint 20](https://github.com/vsheo/i-love-web/wiki/sprint-20-checkouts)
+
 Daily standup
 - ik heb samen met sidney alle problemen [samengevat](https://github.com/fdnd-agency/adconnect/issues/481#issuecomment-4258349955) we hebben besloten dat elke nummer een eigen issue wordt, ik ben begonnen met screenreader verbeteren
 - ik heb geen problemen, 
