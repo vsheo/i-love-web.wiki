@@ -1,3 +1,5 @@
+[inhoudsopgave sprint 20](https://github.com/vsheo/i-love-web/wiki/sprint-20-checkouts)
+
 Daily standup
 - ik heb samen met sidney alle paginas kunnen testen, het heeft uiteindelijk 2 dagen geduurd. maar nu if die af, en ook grondig getest en gedocumenteerd.
 - ik heb geen problemen, 
