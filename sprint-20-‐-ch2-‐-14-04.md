@@ -1,3 +1,5 @@
+[inhoudsopgave sprint 20](https://github.com/vsheo/i-love-web/wiki/sprint-20-checkouts)
+
 standup:
 - vanochtend begonnen met testen, ad-dag pagina getest op responsiveness & accessibility
 - ik heb geen problemen/ zit nergens vast
