@@ -1,1 +1,1 @@
-sprint 20 ‐ ch7 ‐ 21 04
+[inhoudsopgave sprint 20](https://github.com/vsheo/i-love-web/wiki/sprint-20-checkouts)
