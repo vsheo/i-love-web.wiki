@@ -1,3 +1,5 @@
+[inhoudsopgave sprint 20](https://github.com/vsheo/i-love-web/wiki/sprint-20-checkouts)
+
 daily stand up
 - gister heb ik 4 paginas volledig RAPPE getest en gedocumenteerd wat allemaal fout was of berter kon
 - ik heb geen problemen of hulp nodig
