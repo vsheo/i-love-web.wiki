@@ -29,8 +29,7 @@ ook hebben we besloten om het project board op te schonen en beter in te richten
 
 </details>
 
-we kaan de extra kolom mischien laten voor de backenders
-
+we gaan nieuwe view maken 1 die de kolom heeft voor usere stories zodat de backenders niet in de waar raken, en 1 viewe voor de frontenders/cmd studenten
 
 
 
