@@ -1,3 +1,5 @@
+[inhoudsopgave sprint 20](https://github.com/vsheo/i-love-web/wiki/sprint-20-checkouts)
+
 Team ontmoet  
 samen met Sidney gekeken naar de staat van het project 
 plan van aanpak met Sidney gemaakt, in [google docs](https://docs.google.com/document/d/1jHTMuGEUtjaJFxBmaFEcumMiy0w1ZdTMJsASfCEYqBE/edit?tab=t.0)  
