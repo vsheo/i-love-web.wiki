@@ -14,3 +14,6 @@ ik heb deze 2 epics met user stories geschreven voor de CMD'ers:
 
 In deze EPICS staan ook links naar FDND conventies voor naamgeving Figma variables, figma styles figma structuur en links naar figma uitleg over auto layout en componenten.
 
+Foundations heb ik sub-issues/ user stories geschreven, als stappen plan, voor CDm die nog niet weten te werken met Project board.  
+voor Components heb ik richtlijnen geschreven voor elke user story die ze in die EPIC moeten maken
+
