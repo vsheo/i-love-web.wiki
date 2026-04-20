@@ -7,4 +7,10 @@ daily standup
 
 ---
 
-[Deze Epic gemaakt voor CDM](https://github.com/fdnd-agency/adconnect/issues/524) waarin ook links naar FDND conventies voor naamgeving Figma variables, figma styles figma structuur en links naar figma uitleg over auto layout en componenten
+
+ik heb deze 2 epics met user stories geschreven voor de CMD'ers:
+- [ADConnect Design System - Foundations](https://github.com/fdnd-agency/adconnect/issues/524)
+- [ADConnect Design System - Components](https://github.com/fdnd-agency/adconnect/issues/530)
+
+In deze EPICS staan ook links naar FDND conventies voor naamgeving Figma variables, figma styles figma structuur en links naar figma uitleg over auto layout en componenten.
+
