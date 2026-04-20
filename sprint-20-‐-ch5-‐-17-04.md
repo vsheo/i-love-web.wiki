@@ -37,7 +37,12 @@ we gaan nieuwe view maken 1 die de kolom heeft voor usere stories zodat de backe
 
 ---
 
+de oplossing die ik heb gevonden:  
 
+<details>
+<summary>een nieuwe view maken waar de user story column van de backenders niet te zien is </summary>
 
+![img](https://github.com/user-attachments/assets/23f35ec4-22bd-4079-88c5-651b88596a9b)
+</details>
 
 
