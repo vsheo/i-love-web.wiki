@@ -45,4 +45,6 @@ de oplossing die ik heb gevonden:
 ![img](https://github.com/user-attachments/assets/23f35ec4-22bd-4079-88c5-651b88596a9b)
 </details>
 
+Maandag zal ik de backenders vragen om de todo column op te schonen en alleen erin laten wat deze sprint nog opgapakt wordt.  
+
 
