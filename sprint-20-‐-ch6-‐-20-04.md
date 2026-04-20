@@ -6,3 +6,5 @@ daily standup
 - ik ga vandaag een van de RAPPE issues oppaken en daaraan verder werken
 
 ---
+
+[Deze Epic gemaakt voor CDM](https://github.com/fdnd-agency/adconnect/issues/524) waarin ook links naar FDND conventies voor naamgeving Figma variables, figma styles figma structuur en links naar figma uitleg over auto layout en componenten
