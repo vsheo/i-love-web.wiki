@@ -17,3 +17,7 @@ In deze EPICS staan ook links naar FDND conventies voor naamgeving Figma variabl
 Foundations heb ik sub-issues/ user stories geschreven, als stappen plan, voor CDm die nog niet weten te werken met Project board.  
 voor Components heb ik richtlijnen geschreven voor elke user story die ze in die EPIC moeten maken
 
+---
+
+begonnen met [static image optimizations](https://github.com/fdnd-agency/adconnect/issues/514)  
+morgen ga ik hiermee door
