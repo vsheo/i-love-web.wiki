@@ -31,3 +31,40 @@ Het idee is om eerst de website in de browser te analyseren welke onderdelen eig
 
 De opdrachtgever gaf ook aan dat er eerstejaars studenten aan dit project hebben gewerkt. Hij vroeg of we willen kijken of zij al dingen hebben gemaakt die we kunnen hergebruiken, om dubbel werk te voorkomen. Dit nemen we mee in de komende sprint.
 
+---
+
+## terug koppeling
+
+Beste Erwin en Mariëtte,
+Hierbij sturen wij de terugkoppeling van de sprint review van vandaag.
+1. Feedbackpunten en nieuwe wensen
+Naar aanleiding van de demo zijn de volgende wensen en aandachtspunten naar voren gekomen:
+Directus-login en offline halen website:
+De opdrachtgevers geven aan hier graag zo snel mogelijk actie op te zien. Dit punt wordt besproken met Joost.
+Url van de website:
+De URL van de website dient gewijzigd te worden naar [https://www.deassociatedegree.nl/.](https://www.deassociatedegree.nl/) Dit punt dient ook zo snel mogelijk besproken te worden met Joost.
+Vervanging huidige website:
+De opdrachtgevers willen voor de softlaunch de huidige website vervangen door de ADconnect-website. Daarbij is het van belang dat de nieuwe site technisch op orde is en in lijn is met de huidige website.
+Lijst met opleidingen:
+De huidige weergave van de opleidingenlijst schiet tekort. Gezien het feit dat er meer dan 100+ opleidingen zijn, is een verbeterde implementatie van de lijst noodzakelijk.
+Content-beheer en softlaunch:
+De opdrachtgevers geven aan dat het voor de softlaunch essentieel is dat pagina-inhoud aanpasbaar is vanuit het beheerpaneel. Er is aangegeven dat dit in de huidige staat van het project vrijwel niet realiseerbaar is met de beschikbare resources. Dit punt wordt nader besproken binnen het team.
+Video-implementatie:
+Voor de integratie van video's op de website wordt gebruikgemaakt van Directus. De verdere uitwerking hiervan wordt eveneens besproken met het team.
+2. Technische prioriteiten
+Naar aanleiding van de bespreking binnen het team zijn de volgende technische prioriteiten vastgesteld:
+Front-end:
+Het front-end team heeft een analyse gemaakt van de technische knelpunten in de huidige codebase en een voorstel gedaan voor de aanpak van de komende periode. De opdrachtgever hebben bevestigd dat het refactoren van de bestaande codebase prioriteit heeft boven de ontwikkeling van nieuwe front-end functionaliteiten. Verder dient de samenwerking met de eerstejaars studenten voortgezet te worden, met aandacht voor consistentie in de codebase en het eventueel waarborgen van de opgeleverde kwaliteit.
+Back-end (sprint 6):
+Voor de komende sprint richt het back-end team zich op het rechttrekken van de LADO's in het adminpaneel en het toevoegen van de mogelijkheid om opleidingen en sectorale adviescolleges aan te maken. Indien er extra tijd beschikbaar is, wordt de mogelijkheid om video's toe te voegen aan de website geïmplementeerd.
+CMD:
+Het CMD-team werkt aan het ontwerpsysteem en onderzoekt mogelijke verbeteringen aan de website om de gebruiksvriendelijkheid te verhogen.
+3. Afspraken
+De kwestie rondom de Directus-login en het offline halen van de website wordt besproken met Joost.
+De samenwerking met de eerstejaars studenten wordt voortgezet, met als doel een consistente codebase te waarborgen.
+De URL van de website dient bij een softlaunch gewijzigd te worden naar [https://www.deassociatedegree.nl/.](https://www.deassociatedegree.nl/)
+De bevindingen omtrent video-implementatie en pagina-beheer worden besproken binnen het team en als daar tijd voor over is geïmplementeerd in de komende sprint.
+Het refactoren van de codebase wordt opgepakt als prioriteit in de komende sprints, conform de wens van de opdrachtgevers.
+Mocht er iets ontbreken of niet correct zijn verwoord, dan horen wij dat graag.
+Met vriendelijke groet,
+Team ADConnect
