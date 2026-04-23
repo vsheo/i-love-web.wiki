@@ -7,3 +7,6 @@ daily standup
 
 ---
 
+alle statische images zijn omgezet naar, enhanced images,  
+tijdens het testen kwam ik erachter dat ook alle images vanuit directus img elementen zijn.  
+met Sidney heb ik besproken dat het handig is om nu gelijk alle img elementen tot een component te maken die ingeladen wordt op alle img plekken
