@@ -32,11 +32,7 @@
 
 ## Week 3 Meivakantie
 
-- [sprint 20 ‐ ch11 ‐ 27 04](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch11-%E2%80%90-27-04)
-- [sprint 20 ‐ ch12 ‐ 28 04](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch12-%E2%80%90-28-04)
-- [sprint 20 ‐ ch13 ‐ 29 04](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch13-%E2%80%90-29-04)
-- [sprint 20 ‐ ch14 ‐ 30 04](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch14-%E2%80%90-30-04)
-- [sprint 20 ‐ ch15 ‐ 01 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch15-%E2%80%90-01-05)
+...
 
 ## Week 4
 
