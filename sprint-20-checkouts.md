@@ -36,8 +36,8 @@
 
 ## Week 4
 
-- [sprint 20 ‐ ch16 ‐ 04 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch16-%E2%80%90-04-05)
-- [sprint 20 ‐ ch17 ‐ 05 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch17-%E2%80%90-05-05)
+- Maandag vrij
+- Dinsdag vrij
 - [sprint 20 ‐ ch18 ‐ 06 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch18-%E2%80%90-06-05)
 - [sprint 20 ‐ ch19 ‐ 07 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch19-%E2%80%90-07-05)
 - [sprint 20 ‐ ch20 ‐ 08 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch20-%E2%80%90-08-05)
