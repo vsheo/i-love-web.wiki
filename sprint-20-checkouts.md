@@ -47,8 +47,8 @@
 - [sprint 20 ‐ ch21 ‐ 11 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch21-%E2%80%90-11-05)
 - [sprint 20 ‐ ch22 ‐ 12 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch22-%E2%80%90-12-05)
 - [sprint 20 ‐ ch23 ‐ 13 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch23-%E2%80%90-13-05)
-- [sprint 20 ‐ ch24 ‐ 14 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch24-%E2%80%90-14-05)
-- [sprint 20 ‐ ch25 ‐ 15 05](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch25-%E2%80%90-15-05)
+- Donderdag vrij
+- Vrijdag vrij
 
 ## Week 6
 
