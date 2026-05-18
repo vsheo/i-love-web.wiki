@@ -72,7 +72,7 @@
 - [sprint 20 ‐ ch37 ‐ 02 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch37-%E2%80%90-02-06)
 - [sprint 20 ‐ ch38 ‐ 03 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch38-%E2%80%90-03-06)
 - [sprint 20 ‐ ch39 ‐ 04 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch39-%E2%80%90-04-06)
-- [sprint 20 ‐ ch40 ‐ 05 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch40-%E2%80%90-05-06)
+- [sprint 20 ‐ ch40 ‐ 05 06](https://github.com/vsheo/i-love-web/wiki/sprint-20-%E2%80%90-ch40-%E2%80%90-05-06) protflow deadline -> zondag
 
 ## Week 9
 
