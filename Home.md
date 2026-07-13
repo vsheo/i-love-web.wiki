@@ -6,6 +6,7 @@ Noem drie dingen die je vandaag hebt geleerd.
 Schrijf op wat je nu gaat doen.
 
 
+
 I-love-web-site opdracht: Maak een lelijke website. Maak een website die lelijk is. Doe het met opzet. Breek regels. Bevrijd jezelf…
  
 Wil je eerst wat context? 
