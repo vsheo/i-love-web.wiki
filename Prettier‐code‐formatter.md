@@ -1,5 +1,5 @@
 # How to setup prettier for group projects
-In this gist, I will explain how I set up the Prettier code formatter for my group project.
+In this blog, I will explain how I set up the Prettier code formatter for my group project.
 
 
 ## [Install prettier](https://prettier.io/docs/install)
