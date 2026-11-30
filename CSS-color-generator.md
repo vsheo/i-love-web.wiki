@@ -2,7 +2,7 @@
 In this blog, I will explain how I use the CSS color function, [color()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/color) and relative values to generate a color palette.
 
 
-## Wat is color function en wat kan je ermee?
+## What is a color function and what can you do with it?
 [From this article](https://ishadeed.com/article/css-relative-colors/#hsl-colors) I learned how to use the color() function to modify colors.  
 What it does is take a color, and then you can adjust its individual values.  
 For the HSL color function, the syntax looks like this:  
