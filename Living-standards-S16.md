@@ -1,6 +1,6 @@
 # @function
 - [Hier voor het eerst gezien](https://frontendmasters.com/blog/what-you-need-to-know-about-modern-css-2025-edition/#what-is-this)
-- [@function op MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@function#:~:text=The%20%40function%20CSS%20at%2Drule,)%20)%20within%20any%20property%20value.)
+- [@function op MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@function#:~:text=The%20%40function%20CSS%20at%2Drule,)
 
 
 Met `@function` kun je in CSS je eigen functies definiëren binnen je stylesheet.  
